@@ -1,0 +1,76 @@
+/* Estilos do site Clube Gramado da Serra */
+:root{--navy:#174b2b;--blue:#287a43;--red:#d93636;--gold:#e5c65a;--ink:#183323;--muted:#647568;--paper:#f7faf7;--white:#fff}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:82px}
+    body{font-family:'DM Sans',sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+    a{color:inherit;text-decoration:none}
+    .topline{height:5px;background:linear-gradient(90deg,var(--blue) 0 25%,var(--white) 25% 50%,var(--red) 50% 75%,var(--gold) 75%)}
+    header{height:78px;background:rgba(13,36,67,.97);color:white;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);position:sticky;top:0;z-index:10;box-shadow:0 8px 28px #06172c22}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.04em}
+    .brand-mark{width:43px;height:43px;border:2px solid var(--gold);display:grid;place-items:center;clip-path:polygon(50% 0,100% 18%,88% 78%,50% 100%,12% 78%,0 18%);font-family:'Barlow Condensed';font-size:22px;color:var(--gold)}
+    .brand small{display:block;font-size:9px;letter-spacing:.2em;color:#b9c9dc;font-weight:600}
+    nav{display:flex;gap:27px;align-items:center;font-size:13px;font-weight:700;color:#e4ebf4}
+    nav a{transition:.2s}nav a:hover{color:var(--gold)}
+    .nav-cta{padding:10px 17px;border:1px solid #ffffff66;border-radius:4px}
+    .hero{min-height:660px;position:relative;display:flex;align-items:center;overflow:hidden;color:white;background:linear-gradient(90deg,rgba(7,24,46,.94) 0%,rgba(8,31,57,.78) 48%,rgba(8,31,57,.22) 100%),url('https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=2000&q=85') center 52%/cover}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:9px;background:linear-gradient(90deg,var(--blue) 0 25%,var(--white) 25% 50%,var(--red) 50% 75%,var(--gold) 75%)}
+    .hero-inner{width:min(1120px,90%);margin:auto;padding:80px 0;position:relative;z-index:1}
+    .eyebrow{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:700;display:flex;align-items:center;gap:12px}
+    .eyebrow:before{content:"";width:35px;height:2px;background:var(--gold)}
+    h1,h2,h3,.number{font-family:'Barlow Condensed',sans-serif;text-transform:uppercase}
+    h1{font-size:clamp(58px,9vw,112px);line-height:.88;letter-spacing:.015em;margin:25px 0 22px;max-width:760px}
+    h1 span{color:var(--gold);display:block}
+    .hero p{font-size:17px;color:#e0e8f2;max-width:490px;margin-bottom:32px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border-radius:3px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+    .btn-gold{background:var(--gold);color:#17263b}.btn-gold:hover{background:#ffd66a;transform:translateY(-2px)}
+    .btn-outline{border:1px solid #ffffff88;color:white}.btn-outline:hover{background:#ffffff18}
+    .hero-note{position:absolute;right:5vw;bottom:52px;z-index:1;color:#fff9;font-size:10px;letter-spacing:.18em;text-transform:uppercase;writing-mode:vertical-rl}
+    .stats{background:var(--navy);color:white;display:grid;grid-template-columns:repeat(3,1fr);padding:28px max(5vw,24px);gap:20px}
+    .stat{text-align:center;border-right:1px solid #ffffff26}.stat:last-child{border:0}.stat strong{font:700 36px 'Barlow Condensed';color:var(--gold);display:block}.stat span{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#c4d1e0}
+    section{padding:100px max(5vw,24px)}
+    .section-wrap{max-width:1120px;margin:auto}
+    .section-head{margin-bottom:45px}.section-head .eyebrow{color:var(--red)}.section-head h2{font-size:clamp(42px,6vw,64px);line-height:.98;margin-top:14px;color:var(--navy)}.section-head p{color:var(--muted);max-width:570px;margin-top:15px;font-size:15px}
+    .history-grid{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+    .history-art{min-height:410px;background:linear-gradient(145deg,#153b68,#0b203b);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;color:white;padding:35px}
+    .history-art:before,.history-art:after{content:"";position:absolute;border:1px solid #ffffff24;transform:rotate(45deg);width:330px;height:330px}
+    .history-art:after{width:250px;height:250px;border-color:#f2bd3866}
+    .history-art-content{position:relative;z-index:1;text-align:center}.history-art .year{font:800 clamp(75px,11vw,120px)/.9 'Barlow Condensed';color:var(--gold)}.history-art p{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#d8e2ee;margin-top:15px}
+    .history-copy h3{font-size:34px;color:var(--navy);margin-bottom:15px}.history-copy p{color:#526176;margin:0 0 15px;font-size:14px}.history-copy .highlight{border-left:4px solid var(--red);padding:14px 18px;background:white;color:var(--navy);font-weight:700;margin-top:24px}
+    .values{background:#eaf0f6}.values-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.value{background:white;padding:26px 22px;min-height:190px;border-top:4px solid var(--value);box-shadow:0 8px 25px #102c5209}.swatch{width:32px;height:32px;background:var(--value);border-radius:50%;margin-bottom:19px}.value h3{font-size:24px;color:var(--navy);margin-bottom:5px}.value p{font-size:12px;color:var(--muted)}
+    .activities-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.activity{background:white;padding:28px;border:1px solid #e4eaf1;transition:.2s}.activity:hover{transform:translateY(-5px);box-shadow:0 15px 35px #102c5212}.activity .icon{width:43px;height:43px;display:grid;place-items:center;background:#edf3fa;color:var(--blue);font-size:21px;margin-bottom:20px}.activity h3{font-size:25px;color:var(--navy);margin-bottom:8px}.activity p{font-size:13px;color:var(--muted)}
+    .purpose{background:var(--navy);color:white;position:relative;overflow:hidden}.purpose:before{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff12;border-radius:50%;right:-120px;top:-170px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}.purpose .section-head h2{color:white}.purpose .section-head p{color:#c1cddd}.purpose-quote{max-width:850px;font:600 clamp(29px,5vw,49px)/1.12 'Barlow Condensed';text-transform:uppercase;position:relative;z-index:1}.purpose-quote span{color:var(--gold)}
+    .team-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.person{background:white;padding:23px 20px;border-bottom:3px solid var(--gold)}.person .initial{width:42px;height:42px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:700 20px 'Barlow Condensed';margin-bottom:15px}.person h3{font-size:21px;color:var(--navy)}.person p{font-size:11px;color:var(--muted);margin-top:3px}
+    .contact{background:#eaf0f6}.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px}.contact-card{background:var(--navy);color:white;padding:35px}.contact-card h3{font-size:32px;margin-bottom:18px}.contact-row{padding:14px 0;border-bottom:1px solid #ffffff24}.contact-row:last-child{border:0}.contact-row small{display:block;color:#aebed1;font-size:10px;letter-spacing:.15em;text-transform:uppercase}.contact-row strong{font-size:14px}.contact-text{align-self:center}.contact-text h3{font:700 35px 'Barlow Condensed';color:var(--navy);margin-bottom:12px}.contact-text p{font-size:14px;color:var(--muted);margin-bottom:20px}
+    footer{background:#091b31;color:#aab9cb;padding:28px max(5vw,24px);display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:11px}footer strong{color:white;letter-spacing:.08em}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:800px){nav{gap:13px}nav a:not(.nav-cta){display:none}.hero{min-height:610px;background-position:58% center}.history-grid,.contact-grid{grid-template-columns:1fr;gap:30px}.values-grid,.team-grid{grid-template-columns:repeat(2,1fr)}.activities-grid{grid-template-columns:1fr 1fr}.history-art{min-height:300px}}
+    @media(max-width:520px){header{height:68px}.brand{font-size:12px}.brand-mark{width:37px;height:37px}.hero-inner{padding:65px 0}.hero p{font-size:15px}.stats{padding:22px 12px;gap:5px}.stat strong{font-size:29px}.stat span{font-size:8px;letter-spacing:.1em}section{padding:72px 22px}.values-grid,.activities-grid,.team-grid{grid-template-columns:1fr 1fr}.value{padding:19px 15px;min-height:175px}.activity{padding:20px 16px}.person{padding:18px 14px}.contact-card{padding:26px 22px}.hero-note{display:none}}
+
+    /* Identidade visual do Gramado da Serra: verde e branco */
+    body{background:#f7faf7;color:#183323}
+    .topline,.hero:after{background:linear-gradient(90deg,#174b2b 0 50%,#fff 50% 100%)}
+    header{background:#fff;color:#174b2b;box-shadow:0 5px 24px #174b2b12}
+    .brand{color:#174b2b}
+    .brand small{color:#718675}
+    .club-logo{width:54px;height:54px;object-fit:contain;border-radius:50%;background:#fff;border:1px solid #e1ebe2}
+    nav{color:#365b40} nav a:hover{color:#287a43}
+    .nav-cta{border-color:#287a43;color:#174b2b}
+    .hero{background:linear-gradient(90deg,rgba(10,49,27,.93) 0%,rgba(15,65,34,.76) 48%,rgba(15,65,34,.18) 100%),url('https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&fit=crop&w=2000&q=85') center 52%/cover}
+    .eyebrow{color:#d6e9d8}
+    h1 span{color:#b9e0bd}
+    .btn-gold{background:#287a43;color:#fff}.btn-gold:hover{background:#1d6335}
+    .stats{background:#174b2b}.stat strong{color:#c5e2c8}
+    .section-head .eyebrow{color:#287a43}.section-head h2,.history-copy h3,.activity h3,.contact-text h3{color:#174b2b}
+    .history-art{background:linear-gradient(145deg,#287a43,#123b22)}
+    .history-art .year{color:#d3ebd5}
+    .history-copy .highlight{border-left-color:#287a43;color:#174b2b;background:#edf5ee}
+    .values{background:#edf5ee}
+    .value{box-shadow:0 8px 25px #174b2b0b;border-top-color:var(--value)}
+    .activity{border-color:#e0ebe1}.activity .icon{background:#edf5ee;color:#287a43}
+    .purpose{background:#174b2b}.purpose-quote span{color:#c5e2c8}
+    .person{border-bottom-color:#287a43}.person .initial{background:#e8f2e9;color:#174b2b}
+    .contact{background:#edf5ee}.contact-card{background:#174b2b}
+    footer{background:#10351e}
+    .hero-logo{width:112px;height:112px;object-fit:contain;background:#fff;border-radius:50%;padding:7px;margin-bottom:28px;box-shadow:0 12px 35px #061b0e55}
+    @media(max-width:520px){.club-logo{width:43px;height:43px}.hero-logo{width:88px;height:88px}}
