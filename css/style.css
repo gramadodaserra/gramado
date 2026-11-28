@@ -1141,3 +1141,250 @@ section:has(.team-grid) p,
         );
     }
 }
+
+/* ==========================================
+   GRAMADO DA SERRA — FLORESTA PREMIUM V2
+========================================== */
+
+/* FUNDO GERAL */
+body {
+    background: linear-gradient(
+        135deg,
+        #0b2819,
+        #17472e,
+        #0d3321
+    );
+}
+
+/* MENU — MANTER O DEGRADÊ */
+header,
+header nav {
+    background: linear-gradient(
+        110deg,
+        #082719,
+        #174b30,
+        #28633f,
+        #103a26
+    );
+}
+
+header,
+.brand,
+.brand small,
+nav,
+nav a,
+.menu-toggle {
+    color: #ffffff;
+}
+
+/* DEGRADÊS DAS ÁREAS ESCURAS */
+.stats,
+.values,
+.purpose,
+.contact {
+    background: linear-gradient(
+        115deg,
+        #09291a 0%,
+        #174b30 35%,
+        #28633f 70%,
+        #103522 100%
+    ) !important;
+    color: #ffffff;
+}
+
+/* TÍTULOS E TEXTOS NAS ÁREAS ESCURAS */
+.values .section-head h2,
+.purpose .section-head h2,
+.contact .section-head h2,
+.values h3,
+.purpose h3,
+.contact h3,
+.purpose-quote {
+    color: #ffffff !important;
+}
+
+.values p,
+.purpose p,
+.contact p {
+    color: #e0ece2 !important;
+}
+
+/* ÁREAS CLARAS COM DEGRADÊ */
+section:has(.history-grid),
+section:has(.activities-grid),
+section:has(.team-grid),
+.albums-section,
+.library-section {
+    background: linear-gradient(
+        125deg,
+        #e5eee5 0%,
+        #ffffff 48%,
+        #eaf2e9 100%
+    ) !important;
+    color: #183323 !important;
+}
+
+/* TÍTULOS NAS ÁREAS CLARAS */
+section:has(.history-grid) h2,
+section:has(.history-grid) h3,
+section:has(.activities-grid) h2,
+section:has(.activities-grid) h3,
+section:has(.team-grid) h2,
+section:has(.team-grid) h3,
+.albums-section h2,
+.albums-section h3,
+.library-section h2,
+.library-section h3 {
+    color: #174b2b !important;
+}
+
+/* TEXTOS NAS ÁREAS CLARAS */
+section:has(.history-grid) p,
+section:has(.activities-grid) p,
+section:has(.team-grid) p,
+.albums-section p,
+.library-section p {
+    color: #425b49 !important;
+}
+
+/* SUBTÍTULOS DAS ÁREAS CLARAS */
+section:has(.history-grid) .eyebrow,
+section:has(.activities-grid) .eyebrow,
+section:has(.team-grid) .eyebrow,
+.albums-section .eyebrow,
+.library-section .eyebrow {
+    color: #28633f !important;
+}
+
+/* CARDS CLAROS */
+.value,
+.activity,
+.person,
+.album-card,
+.library-card {
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #f0f5ef
+    ) !important;
+    color: #183323 !important;
+    border-color: #d5e4d6;
+}
+
+.value h3,
+.activity h3,
+.person h3,
+.album-info h3,
+.library-card h3 {
+    color: #174b2b !important;
+}
+
+.value p,
+.activity p,
+.person p,
+.album-info p,
+.library-card p {
+    color: #52675a !important;
+}
+
+/* DESTAQUES DOS CARDS */
+.activity .icon,
+.library-icon {
+    background: linear-gradient(
+        135deg,
+        #dcebdd,
+        #bcd8c1
+    );
+    color: #174b2b;
+}
+
+/* CONTATO */
+.contact-text h3,
+.contact-text p {
+    color: #ffffff !important;
+}
+
+.contact-card {
+    background: linear-gradient(
+        135deg,
+        #082719,
+        #28633f,
+        #123d27
+    ) !important;
+}
+
+/* DESBRAVATECA */
+.material-category > h2,
+.material-card h3 {
+    color: #174b2b !important;
+}
+
+.material-card p {
+    color: #52675a !important;
+}
+
+/* CONTAGEM REGRESSIVA — FUNDO CLARO */
+.contagem-campori {
+    background: linear-gradient(
+        120deg,
+        #ffffff 0%,
+        #edf4ed 45%,
+        #ffffff 100%
+    ) !important;
+    color: #174b2b !important;
+}
+
+.contagem-campori h2,
+.contagem-campori p {
+    color: #174b2b !important;
+}
+
+.contagem-campori .eyebrow {
+    color: #28633f !important;
+}
+
+.contagem-campori .eyebrow:before {
+    background: #28633f;
+}
+
+/* CAIXAS DO CONTADOR */
+.contador div {
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #e3eee4
+    );
+    border: 1px solid #cbdccc;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(23,75,43,.10);
+}
+
+.contador span {
+    color: #174b2b;
+}
+
+.contador small {
+    color: #52675a;
+}
+
+/* LOGO DO CAMPORI */
+.logo-campori {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 5px;
+}
+
+/* RODAPÉ */
+footer {
+    background: linear-gradient(
+        110deg,
+        #071d12,
+        #174b30,
+        #0b2819
+    );
+    color: #e0ece2;
+}
+
+footer strong {
+    color: #ffffff;
+}
