@@ -1864,3 +1864,10 @@ body:has(nav a.active[href="galeria.html"]) .album-card {
     line-height: 22px;
     overflow: hidden;
 }
+.logo-campori {
+    width: 220px;
+    max-width: 70%;
+    height: auto;
+    display: block;
+    margin: 0 auto 20px;
+}
