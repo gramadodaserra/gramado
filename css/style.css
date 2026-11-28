@@ -678,3 +678,7 @@ body:has(nav a.active[href="sobre.html"]) .hero {
             url('../img/sobre.jpg') !important;
     }
 }
+/* Galeria: banner sem imagem de fundo */
+body:has(nav a.active[href="galeria.html"]) .hero {
+    background: linear-gradient(135deg, #174b2b, #287a43);
+}
