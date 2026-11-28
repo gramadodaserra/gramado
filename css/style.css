@@ -550,3 +550,8 @@ nav a.active::after {
         padding: 65px 0;
     }
 }
+@media (max-width: 520px) {
+    .hero:after {
+        display: none;
+    }
+}
