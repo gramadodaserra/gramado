@@ -25,3 +25,31 @@ if (menuToggle && menuNav) {
         });
     });
 }
+// CONTAGEM REGRESSIVA PARA O CAMPORI 2027
+function atualizarContagem() {
+    const destino = new Date("2027-01-05T00:00:00-03:00").getTime();
+    const agora = Date.now();
+    const diferenca = destino - agora;
+
+    const dias = document.getElementById("dias");
+    const horas = document.getElementById("horas");
+    const minutos = document.getElementById("minutos");
+    const segundos = document.getElementById("segundos");
+
+    // Só executa se os elementos existirem na página
+    if (!dias || !horas || !minutos || !segundos) return;
+
+    if (diferenca <= 0) {
+        document.querySelector(".contador").innerHTML =
+            "<h2>O Campori chegou!</h2>";
+        return;
+    }
+
+    dias.textContent = Math.floor(diferenca / 86400000);
+    horas.textContent = Math.floor((diferenca % 86400000) / 3600000);
+    minutos.textContent = Math.floor((diferenca % 3600000) / 60000);
+    segundos.textContent = Math.floor((diferenca % 60000) / 1000);
+}
+
+atualizarContagem();
+setInterval(atualizarContagem, 1000);
