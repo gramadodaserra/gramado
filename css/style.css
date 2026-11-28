@@ -627,3 +627,14 @@ nav a.active::after {
         min-height: 600px;
     }
 }
+@media (max-width: 520px) {
+    .hero {
+        min-height: 420px !important;
+        background-size: cover !important;
+        background-position: center center !important;
+    }
+
+    .hero-inner {
+        padding: 45px 0 !important;
+    }
+}
