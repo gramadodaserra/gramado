@@ -2072,3 +2072,54 @@ body.saindo {
     transform: translateY(-8px);
     transition: opacity 0.25s ease, transform 0.25s ease;
 }
+
+/* CONTATO — CONTRASTE FINAL */
+
+.contact {
+    background: linear-gradient(
+        135deg,
+        #e8f0e8,
+        #f7faf7
+    ) !important;
+}
+
+.contact-card {
+    background: linear-gradient(
+        135deg,
+        #082719,
+        #174b30,
+        #123d27
+    ) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(0,0,0,.18);
+}
+
+.contact-card h3 {
+    color: #ffffff !important;
+}
+
+.contact-card .contact-row {
+    border-bottom: 1px solid rgba(255,255,255,.18);
+}
+
+.contact-card .contact-row small {
+    color: #b9d6bf !important;
+}
+
+.contact-card .contact-row strong {
+    color: #ffffff !important;
+}
+
+.contact .contact-text h3 {
+    color: #174b30 !important;
+}
+
+.contact .contact-text p {
+    color: #52675a !important;
+}
+
+.contact .contact-text .eyebrow {
+    color: #287a43 !important;
+}
