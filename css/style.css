@@ -51,7 +51,7 @@ h1 span{color:var(--gold);display:inline}    .hero p{font-size:17px;color:#e0e8f
     .values-grid,.team-grid{grid-template-columns:repeat(2,1fr)}
     .activities-grid{grid-template-columns:1fr 1fr}
     .history-art{min-height:300px}
-}    @media(max-width:520px){header{height:68px}.brand{font-size:12px}.brand-mark{width:37px;height:37px}.hero-inner{padding:65px 0}.hero p{font-size:15px}.stats{padding:22px 12px;gap:5px}.stat strong{font-size:29px}.stat span{font-size:8px;letter-spacing:.1em}section{padding:72px 22px}.values-grid,.activities-grid,.team-grid{grid-template-columns:1fr 1fr}.value{padding:19px 15px;min-height:175px}.activity{padding:20px 16px}.person{padding:18px 14px}.contact-card{padding:26px 22px}.hero-note{display:none}}
+}    @media(max-width:520px){header{height:68px}.brand{font-size:12px}.brand-mark{width:37px;height:37px}.hero-inner{padding:65px 0}.hero{min-height:420px !important}.hero p{font-size:15px}.stats{padding:22px 12px;gap:5px}.stat strong{font-size:29px}.stat span{font-size:8px;letter-spacing:.1em}section{padding:72px 22px}.values-grid,.activities-grid,.team-grid{grid-template-columns:1fr 1fr}.value{padding:19px 15px;min-height:175px}.activity{padding:20px 16px}.person{padding:18px 14px}.contact-card{padding:26px 22px}.hero-note{display:none}}
 
     /* Identidade visual do Gramado da Serra: verde e branco */
     body{background:#f7faf7;color:#183323}
