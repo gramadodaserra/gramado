@@ -53,3 +53,45 @@ function atualizarContagem() {
 
 atualizarContagem();
 setInterval(atualizarContagem, 1000);
+// JANELA DE ACESSO AOS PDFs DAS CLASSES
+
+document.addEventListener("DOMContentLoaded", () => {
+    const modal = document.getElementById("materialModal");
+
+    if (!modal) return;
+
+    const cards = document.querySelectorAll("#classes .material-card[data-pdf]");
+    const title = document.getElementById("modalTitle");
+    const readButton = document.getElementById("readMaterial");
+    const downloadButton = document.getElementById("downloadMaterial");
+
+    function abrirModal(card) {
+        const pdf = card.dataset.pdf;
+
+        title.textContent = card.dataset.title;
+        readButton.href = pdf;
+        downloadButton.href = pdf;
+
+        modal.classList.add("is-open");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("modal-open");
+    }
+
+    function fecharModal() {
+        modal.classList.remove("is-open");
+        modal.setAttribute("aria-hidden", "true");
+        document.body.classList.remove("modal-open");
+    }
+
+    cards.forEach(card => {
+        card.addEventListener("click", () => abrirModal(card));
+    });
+
+    modal.querySelectorAll("[data-close-modal]").forEach(element => {
+        element.addEventListener("click", fecharModal);
+    });
+
+    document.addEventListener("keydown", event => {
+        if (event.key === "Escape") fecharModal();
+    });
+});

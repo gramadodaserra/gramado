@@ -1918,3 +1918,121 @@ body:has(nav a.active[href="galeria.html"]) .album-card {
 .stats .stat-item small {
     color: #ffffff !important;
 }
+/* JANELA DOS MATERIAIS */
+
+.material-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.material-modal.is-open {
+    display: flex;
+}
+
+.material-modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.75);
+    backdrop-filter: blur(5px);
+}
+
+.material-modal-dialog {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 18px;
+    background: #f7f5ed;
+    color: #173b29;
+    text-align: center;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    animation: modalEntrada 0.2s ease;
+}
+
+.material-modal-dialog h2 {
+    margin: 12px 0;
+    font-size: 28px;
+    color: #174b30;
+}
+
+.material-modal-dialog p {
+    color: #526458;
+    margin-bottom: 25px;
+}
+
+.modal-close {
+    position: absolute;
+    top: 12px;
+    right: 17px;
+    border: none;
+    background: transparent;
+    color: #174b30;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.modal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.modal-actions a {
+    display: block;
+    padding: 14px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: 700;
+    background: #174b30;
+    color: white;
+    transition: 0.2s;
+}
+
+.modal-actions a:hover {
+    background: #236b43;
+    transform: translateY(-2px);
+}
+
+.modal-actions a:last-child {
+    background: #e2e9e1;
+    color: #174b30;
+}
+
+.modal-actions a:last-child:hover {
+    background: #d0dfd0;
+}
+
+.material-card[data-pdf] {
+    cursor: pointer;
+}
+
+.material-card[data-pdf]:hover {
+    transform: translateY(-5px);
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+@keyframes modalEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 480px) {
+    .material-modal-dialog {
+        padding: 30px 22px;
+    }
+}
