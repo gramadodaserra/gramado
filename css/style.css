@@ -1890,3 +1890,31 @@ body:has(nav a.active[href="galeria.html"]) .album-card {
         color: #ffffff !important;
     }
 }
+/* ANO DE FUNDAÇÃO DO CLUBE */
+.stats {
+    background: linear-gradient(
+        135deg,
+        #174b30 0%,
+        #21633e 50%,
+        #103b27 100%
+    ) !important;
+    border: none !important;
+}
+
+.stats > div {
+    background: rgba(255, 255, 255, 0.10) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+}
+
+.stats,
+.stats strong,
+.stats span,
+.stats p,
+.stats small {
+    color: #ffffff !important;
+}
+.stats .stat-item p,
+.stats .stat-item span,
+.stats .stat-item small {
+    color: #ffffff !important;
+}
