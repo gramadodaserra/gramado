@@ -780,4 +780,34 @@ body:has(nav a.active[href="galeria.html"]) .hero {
         width: 270px;
     }
 }
+@media (max-width: 600px) {
 
+    .logo-campori {
+        width: 190px;
+        max-width: 65%;
+        margin-bottom: 20px;
+    }
+
+    .contador {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        width: 100%;
+        gap: 5px;
+        padding: 0 5px;
+        box-sizing: border-box;
+    }
+
+    .contador div {
+        flex: 1;
+        min-width: 0;
+        padding: 15px 2px;
+    }
+
+    .contador span {
+        font-size: 28px;
+    }
+
+    .contador small {
+        font-size: 10px;
+    }
+}
