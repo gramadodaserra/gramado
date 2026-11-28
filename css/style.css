@@ -541,18 +541,14 @@ nav a.active::after {
 /* AJUSTE DA FOTO INICIAL NO CELULAR */
 @media (max-width: 520px) {
     .hero {
-        background-position: 65% center;
-        background-size: auto 100%;
-        min-height: 600px;
+        min-height: 420px !important;
+        background-size: cover !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
     }
 
     .hero-inner {
-        padding: 65px 0;
-    }
-}
-@media (max-width: 520px) {
-    .hero:after {
-        display: none;
+        padding: 40px 0 !important;
     }
 }
 /* CAPAS DA DESBRAVATECA NO CELULAR */
