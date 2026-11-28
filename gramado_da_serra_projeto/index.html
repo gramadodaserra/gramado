@@ -1,44 +1,54 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#174b2b" />
-  <meta name="description" content="Clube de Desbravadores Gramado da Serra — Miraguaí, Rio Grande do Sul." />
-  <title>Gramado da Serra | Clube de Desbravadores</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#174b2b">
+    <meta name="description" content="Clube de Desbravadores Gramado da Serra — Miraguaí, Rio Grande do Sul.">
+    <title>Gramado da Serra | Clube de Desbravadores</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-  <div class="topline"></div>
   <header>
     <a class="brand" href="#inicio" aria-label="Gramado da Serra - início"><img class="club-logo" src="https://app.desbravai.com.br/api/community/external-clubs/12519/logo" alt="Logo oficial do Clube Gramado da Serra"><span>GRAMADO DA SERRA<small>CLUBE DE DESBRAVADORES</small></span></a>
-    <nav aria-label="Navegação principal"><a href="#historia">Nossa história</a><a href="#atividades">Atividades</a><a href="#equipe">Diretoria</a><a class="nav-cta" href="#contato">Fale conosco</a></nav>
-  </header>
+
+<nav aria-label="Navegação principal">
+    <a href="index.html" class="active">Início</a>
+    <a href="sobre.html">Sobre</a>
+    <a href="galeria.html">Galeria</a>
+    <a href="desbravateca.html">Desbravateca</a>
+    <a class="nav-cta" href="https://wa.me/555599553139" target="_blank">Fale com a diretoria</a>
+</nav>
+</header>
+
 
   <main>
     <section class="hero" id="inicio">
       <div class="hero-inner">
         <img class="hero-logo" src="https://app.desbravai.com.br/api/community/external-clubs/12519/logo" alt="Emblema do Clube Gramado da Serra">
         <div class="eyebrow">Miraguaí · Rio Grande do Sul</div>
-        <h1>Uma história<br><span>de aventura</span><br>e propósito.</h1>
-        <p>Há gerações formando amizade, desenvolvendo talentos e ensinando jovens a caminhar com Jesus.</p>
+<h1>Uma história<br><span>de aventura<br>e propósito.</span></h1>        <p>Há gerações formando amizade, desenvolvendo talentos e ensinando jovens a caminhar com Jesus.</p>
         <div class="actions"><a class="btn btn-gold" href="#historia">Conheça nossa história</a><a class="btn btn-outline" href="#contato">Conheça o clube</a></div>
       </div>
       <div class="hero-note">Salvando do pecado · Guiando no serviço</div>
     </section>
 
     <div class="stats">
-      <div class="stat"><strong>1988</strong><span>Ano de fundação</span></div>
+      <div class="stat"><strong>1982</strong><span>Ano de fundação</span></div>
       <div class="stat"><strong>Miraguaí</strong><span>Nossa cidade</span></div>
       <div class="stat"><strong>Desde sempre</strong><span>Prontos para servir</span></div>
     </div>
 
     <section id="historia">
       <div class="section-wrap history-grid">
-        <div class="history-art reveal"><div class="history-art-content"><div class="year">1988</div><p>Uma história que continua</p></div></div>
+        <div class="history-art reveal"><div class="history-art-content"><div class="year">1982</div><p>Uma história que continua</p></div></div>
         <div class="history-copy reveal">
           <div class="eyebrow">De onde viemos</div>
           <h3>Uma história que carrega o nome da nossa cidade.</h3>
@@ -88,7 +98,11 @@
         <div class="section-head reveal"><div class="eyebrow">Quem conduz a caminhada</div><h2>Nossa diretoria<br>2026.</h2><p>Liderança e dedicação para que cada desbravador tenha espaço para aprender, servir e crescer.</p></div>
         <div class="team-grid">
           <article class="person reveal"><div class="initial">ST</div><h3>Simone Tubias</h3><p>Diretora</p></article>
-          <article class="person reveal"><div class="initial">LV</div><h3>Leonardo Patrick Ventura</h3><p>Diretor associado</p></article>
+          <article class="person reveal">
+    <img src="img/diretoria/leonardo.jpg" alt="Leonardo Patrick Ventura" class="person-photo">
+    <h3>Leonardo Patrick Ventura</h3>
+    <p>Diretor associado</p>
+</article>  
           <article class="person reveal"><div class="initial">AV</div><h3>Ana Carolina Leites Ventura</h3><p>Diretora associada</p></article>
           <article class="person reveal"><div class="initial">VB</div><h3>Venancio Belarmino</h3><p>Secretário</p></article>
         </div>
@@ -109,7 +123,7 @@
     </section>
   </main>
 
-  <footer><span><strong>GRAMADO DA SERRA</strong> · Clube de Desbravadores</span><span>Miraguaí – RS · Sempre prontos para servir</span><span>© <span id="year"></span></span></footer>
+  <footer><span><strong>GRAMADO DA SERRA</strong> · Clube de Desbravadores</span><span>Miraguaí – RS · Sempre prontos para servir</span></span><p class="creditos">Desenvolvido por João Batista <span>© <span id="year"</p></footer>
   <script src="js/script.js" defer></script>
 </body>
 </html>

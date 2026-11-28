@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Álbum | Gramado da Serra</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <a class="brand" href="index.html">
+        <img class="club-logo"
+             src="https://app.desbravai.com.br/api/community/external-clubs/12519/logo"
+             alt="Logo do Clube Gramado da Serra">
+        <span>GRAMADO DA SERRA
+            <small>CLUBE DE DESBRAVADORES</small>
+        </span>
+    </a>
+
+    <nav aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">Sobre</a>
+        <a href="galeria.html" class="active">Galeria</a>
+        <a href="desbravateca.html">Desbravateca</a>
+        <a class="nav-cta" href="https://wa.me/555599553139" target="_blank">Fale com a diretoria</a>
+    </nav>
+</header>
+
+<main class="album-page">
+    <div class="section-wrap">
+
+        <a class="back-link" href="galeria.html">← Voltar para a galeria</a>
+
+        <div class="eyebrow">Clube Gramado da Serra</div>
+
+        <h1 id="album-title">Carregando álbum...</h1>
+        <p id="album-date" class="albums-intro"></p>
+
+        <div id="album-photos" class="album-photos"></div>
+    </div>
+</main>
+
+<footer>
+    <p>Desenvolvido por João Batista · 2026</p>
+</footer>
+
+<script>
+const albuns = {
+    "caminhada-acamp": {
+        nome: "Caminhada de 20 km + Acampamento",
+        data: "31/10/2026 – 01/11/2026",
+        pasta: "caminhada-acamp"
+    },
+    "campori-jornada": {
+        nome: "Campori de Áreas – A Jornada: Fase Final",
+        data: "09/10/2026 – 12/10/2026",
+        pasta: "campori-jornada"
+    },
+    "investidura-set": {
+        nome: "Investidura Gramado da Serra",
+        data: "27/09/2026",
+        pasta: "investidura-set"
+    },
+    "desfile": {
+        nome: "Desfile Cívico – 7 de Setembro",
+        data: "06/09/2026",
+        pasta: "desfile"
+    },
+    "acantonamento": {
+        nome: "Acantonamento Gramado da Serra",
+        data: "28/08/2026 – 30/08/2026",
+        pasta: "acantonamento"
+    },
+    "investidura-maio": {
+        nome: "Investidura Gramado da Serra",
+        data: "23/05/2026",
+        pasta: "investidura-maio"
+    },
+    "quebrandosilencio-tp": {
+        nome: "Quebrando o Silêncio – Tenente Portela",
+        data: "28/03/2026",
+        pasta: "quebrandosilencio-tp"
+    },
+    "caminhada-circuito": {
+        nome: "Caminhada + Circuito",
+        data: "15/03/2026",
+        pasta: "caminhada-circuito"
+    },
+    "investidura-dez2025": {
+        nome: "Investidura Gramado da Serra",
+        data: "20/12/2025",
+        pasta: "investidura-dez2025"
+    },
+    "campori-herdeiros": {
+        nome: "Campori – Herdeiros",
+        data: "20/11/2025 – 23/11/2025",
+        pasta: "campori-herdeiros"
+    },
+    "investidura10-2024": {
+        nome: "Investidura Gramado da Serra",
+        data: "05/10/2024",
+        pasta: "investidura10-2024"
+    },
+    "campori-usb": {
+        nome: "XI Campori USB – Filho do Rei",
+        data: "11/10/2023 – 15/10/2023",
+        pasta: "campori-usb"
+    },
+    "campori-anrs2022": {
+        nome: "Campori ANRS – Lealdade à Toda Prova",
+        data: "11/11/2022 – 14/11/2022",
+        pasta: "campori-anrs2022"
+    }
+};
+
+const parametros = new URLSearchParams(window.location.search);
+const evento = parametros.get("evento");
+const album = albuns[evento];
+
+if (album) {
+    document.title = album.nome + " | Gramado da Serra";
+    document.getElementById("album-title").textContent = album.nome;
+    document.getElementById("album-date").textContent = album.data;
+    const galeria = document.getElementById("album-photos");
+
+for (let i = 1; i <= 10; i++) {
+    const espaco = document.createElement("div");
+    espaco.className = "photo-placeholder";
+    espaco.textContent = "Foto " + i;
+    galeria.appendChild(espaco);
+}
+} else {
+    document.getElementById("album-title").textContent = "Álbum não encontrado";
+    document.getElementById("album-date").textContent = "Volte para a galeria e escolha um evento.";
+}
+</script>
+
+</body>
+</html>
