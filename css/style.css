@@ -811,3 +811,156 @@ body:has(nav a.active[href="galeria.html"]) .hero {
         font-size: 10px;
     }
 }
+
+/* ========================================
+   NOVA IDENTIDADE — FLORESTA PREMIUM
+======================================== */
+
+:root {
+    --forest-dark: #0b2819;
+    --forest: #123d27;
+    --forest-mid: #1d5938;
+    --forest-light: #34784b;
+    --forest-glow: #4b9360;
+    --text-light: #f5f8f3;
+    --text-muted: #c2d3c5;
+}
+
+/* Fundo geral */
+body {
+    background: linear-gradient(
+        135deg,
+        #0b2819 0%,
+        #123d27 35%,
+        #174a30 70%,
+        #0d3321 100%
+    );
+    color: var(--text-light);
+}
+
+/* Barra superior */
+.topline {
+    background: linear-gradient(
+        90deg,
+        #0b2819,
+        #34784b,
+        #8caf91,
+        #34784b,
+        #0b2819
+    );
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(
+        100deg,
+        rgba(8, 34, 21, .98),
+        rgba(20, 69, 43, .97),
+        rgba(10, 43, 27, .98)
+    );
+    color: white;
+    border-bottom: 1px solid rgba(255,255,255,.10);
+    box-shadow: 0 8px 30px rgba(0,0,0,.2);
+}
+
+.brand,
+.brand small {
+    color: white;
+}
+
+.brand small {
+    opacity: .7;
+}
+
+.brand-mark {
+    border-color: #dcebdd;
+    color: white;
+}
+
+nav {
+    color: #e7f0e8;
+}
+
+nav a:hover,
+nav a.active {
+    color: white !important;
+}
+
+.nav-cta {
+    border-color: rgba(255,255,255,.45);
+    color: white;
+}
+
+/* Fundo principal das páginas */
+main {
+    background: linear-gradient(
+        180deg,
+        #123d27 0%,
+        #174a30 30%,
+        #205b3a 65%,
+        #123d27 100%
+    );
+}
+
+/* Transição entre seções */
+section:not(.hero):not(.contagem-campori) {
+    background: linear-gradient(
+        145deg,
+        rgba(24, 77, 48, .96),
+        rgba(16, 57, 36, .98)
+    );
+    color: var(--text-light);
+}
+
+/* Títulos */
+.section-head h2,
+.history-copy h3,
+.activity h3,
+.contact-text h3,
+.library-intro h2,
+.material-category > h2 {
+    color: white;
+}
+
+.section-head p,
+.history-copy p,
+.contact-text p,
+.library-intro p {
+    color: var(--text-muted);
+}
+
+/* Pequenos destaques */
+.section-head .eyebrow {
+    color: #b8d9be;
+}
+
+/* Rodapé */
+footer {
+    background: linear-gradient(
+        100deg,
+        #071d12,
+        #103b25,
+        #071d12
+    );
+    color: #d5e3d7;
+}
+
+/* Menu mobile */
+@media (max-width: 768px) {
+    header nav {
+        background: linear-gradient(
+            160deg,
+            #123d27,
+            #0b2819
+        );
+        color: white;
+    }
+
+    header nav a {
+        color: white;
+    }
+
+    .menu-toggle {
+        color: white;
+    }
+}
