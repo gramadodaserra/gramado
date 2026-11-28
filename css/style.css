@@ -671,3 +671,10 @@ body:has(nav a.active[href="sobre.html"]) .hero {
         linear-gradient(90deg, rgba(10,49,27,.80), rgba(15,65,34,.25)),
         url('../img/sobre.jpg') center 52%/cover;
 }
+@media (max-width: 800px) {
+    body:has(nav a.active[href="sobre.html"]) .hero {
+        background-image:
+            linear-gradient(90deg, rgba(10,49,27,.80), rgba(15,65,34,.25)),
+            url('../img/sobre.jpg') !important;
+    }
+}
