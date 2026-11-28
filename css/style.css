@@ -1388,3 +1388,42 @@ footer {
 footer strong {
     color: #ffffff;
 }
+/* GALERIA — FUNDO VERDE EM DEGRADÊ */
+.albums-section {
+    background: linear-gradient(
+        120deg,
+        #0b2819 0%,
+        #174b2e 35%,
+        #286640 70%,
+        #103522 100%
+    ) !important;
+
+    color: #f5f8f3 !important;
+}
+
+.albums-section h2,
+.albums-section p,
+.albums-section .eyebrow {
+    color: #f5f8f3 !important;
+}
+
+/* MENU — DEGRADÊ EM TODA A BARRA */
+header {
+    background: linear-gradient(
+        100deg,
+        #092719 0%,
+        #174b2e 45%,
+        #286640 75%,
+        #092719 100%
+    ) !important;
+    width: 100%;
+}
+
+header nav {
+    background: transparent !important;
+}
+
+header nav a,
+header .menu-toggle {
+    background: transparent !important;
+}
