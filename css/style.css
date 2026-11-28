@@ -635,3 +635,33 @@ nav a.active::after {
         padding: 45px 0 !important;
     }
 }
+/* BANNER MENOR NO CELULAR */
+@media (max-width: 520px) {
+    .hero {
+        height: 480px !important;
+        min-height: 480px !important;
+        background-size: auto 100% !important;
+        background-position: center center !important;
+        background-repeat: no-repeat !important;
+    }
+
+    .hero-inner {
+        padding: 25px 0 !important;
+    }
+
+    .hero-logo {
+        width: 65px !important;
+        height: 65px !important;
+        margin-bottom: 12px !important;
+    }
+
+    .hero h1 {
+        font-size: 48px !important;
+        margin: 14px 0 !important;
+    }
+
+    .hero p {
+        font-size: 13px !important;
+        margin-bottom: 18px !important;
+    }
+}
