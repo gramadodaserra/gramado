@@ -538,3 +538,15 @@ nav a.active::after {
         padding: 8px 0;
     }
 }
+/* AJUSTE DA FOTO INICIAL NO CELULAR */
+@media (max-width: 520px) {
+    .hero {
+        background-position: 65% center;
+        background-size: auto 100%;
+        min-height: 600px;
+    }
+
+    .hero-inner {
+        padding: 65px 0;
+    }
+}
