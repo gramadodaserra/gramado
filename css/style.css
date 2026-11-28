@@ -247,7 +247,6 @@ nav a.active::after {
     border-radius: 10px;
     box-shadow: 0 2px 8px rgba(57, 168, 82, 0.7);
 }
-}
 /* DESBRAVATECA */
 .library-section {
     background: #f7faf7;
@@ -606,5 +605,13 @@ nav a.active::after {
 @media (max-width: 520px) {
     .hero:after {
         display: none !important;
+    }
+}
+@media (max-width: 520px) {
+    .hero {
+        background-size: cover !important;
+        background-position: 65% center !important;
+        min-height: 600px;
+        width: 100%;
     }
 }
