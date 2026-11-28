@@ -665,3 +665,9 @@ nav a.active::after {
         margin-bottom: 18px !important;
     }
 }
+/* Imagem exclusiva da página Sobre */
+body:has(nav a.active[href="sobre.html"]) .hero {
+    background:
+        linear-gradient(90deg, rgba(10,49,27,.80), rgba(15,65,34,.25)),
+        url('../img/sobre.jpg') center 52%/cover;
+}
