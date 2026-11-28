@@ -484,3 +484,50 @@ nav a.active::after {
     aspect-ratio: auto;
     object-fit: cover;
 }
+/* MENU RESPONSIVO PARA CELULAR */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #174b2b;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    header {
+        position: relative;
+        z-index: 1000;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 18px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        padding: 20px;
+        box-shadow: 0 8px 15px #174b2b20;
+        flex-direction: column;
+        gap: 18px;
+        align-items: flex-start;
+    }
+
+    header nav.open {
+        display: flex;
+    }
+
+    header nav a {
+        width: 100%;
+        padding: 8px 0;
+    }
+}
