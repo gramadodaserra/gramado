@@ -1552,3 +1552,74 @@ body:has(nav a.active[href="galeria.html"]) .album-card {
     border: 1px solid #ffffff !important;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06) !important;
 }
+/* RODAPÉ PREMIUM */
+.site-footer {
+    background: linear-gradient(
+        120deg,
+        #071f14,
+        #123d27 50%,
+        #1d5938 100%
+    );
+    color: #f5f8f3;
+    padding: 55px 7% 20px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 45px;
+}
+
+.site-footer h3 {
+    color: #ffffff;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.site-footer h4 {
+    color: #d4e8d6;
+    margin-bottom: 16px;
+}
+
+.site-footer p,
+.site-footer a {
+    color: #c4d6c7;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.site-footer a {
+    display: block;
+    text-decoration: none;
+    transition: color .2s, transform .2s;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+    transform: translateX(4px);
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding-top: 18px;
+    border-top: 1px solid rgba(255,255,255,.18);
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 28px 18px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
