@@ -1849,3 +1849,11 @@ body:has(nav a.active[href="galeria.html"]) .album-card {
         grid-column: auto;
     }
 }
+.facebook-letter {
+    color: #fff;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1;
+    margin-top: 7px;
+}
