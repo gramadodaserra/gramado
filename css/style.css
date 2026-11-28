@@ -579,3 +579,31 @@ nav a.active::after {
         object-fit: contain;
     }
 }
+@media (max-width: 520px) {
+    #classes,
+    #livros,
+    #manuais {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    }
+
+    #classes .material-card,
+    #livros .material-card,
+    #manuais .material-card {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #classes .material-cover,
+    #livros .material-cover,
+    #manuais .material-cover {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 2 / 3;
+        object-fit: contain;
+    }
+}
+@media (max-width: 520px) {
+    .hero:after {
+        display: none !important;
+    }
+}
