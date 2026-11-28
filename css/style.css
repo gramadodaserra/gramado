@@ -1681,3 +1681,171 @@ body:has(nav a.active[href="galeria.html"]) .album-card {
     fill: #ffffff;
     stroke: none;
 }
+
+/* RODAPÉ PRINCIPAL */
+.site-footer {
+    background: linear-gradient(
+        135deg,
+        #102f20 0%,
+        #174b30 55%,
+        #0d291c 100%
+    );
+    color: #f4f8f3;
+    padding: 55px 8% 20px;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 55px;
+    padding-bottom: 40px;
+}
+
+.footer-brand h3 {
+    font-size: 23px;
+    letter-spacing: 1.5px;
+    margin: 0 0 4px;
+    color: #fff;
+}
+
+.footer-brand span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #a9cbb2;
+}
+
+.footer-brand p {
+    max-width: 300px;
+    margin-top: 18px;
+    color: #d0dfd3;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.footer-links h4,
+.footer-social h4 {
+    color: #fff;
+    font-size: 16px;
+    margin: 0 0 18px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.footer-links a {
+    color: #d0dfd3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: .25s ease;
+}
+
+.footer-links a:hover {
+    color: #8ed5a5;
+    transform: translateX(4px);
+}
+
+/* REDES SOCIAIS */
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.social-icons a {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: linear-gradient(145deg, #286b46, #174b30);
+    border: 1px solid rgba(255,255,255,.16);
+    transition: .3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-4px);
+    background: #347e50;
+    box-shadow: 0 5px 18px rgba(55,140,85,.3);
+}
+
+.social-icons svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #fff;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.social-icons a:nth-child(2) svg {
+    fill: #fff;
+    stroke: none;
+}
+
+.social-icons svg .fill {
+    fill: #fff;
+    stroke: none;
+}
+
+/* CRÉDITOS */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #b9cdbd;
+    font-size: 12px;
+}
+
+.footer-bottom strong {
+    color: #fff;
+}
+
+/* CELULAR */
+@media (max-width: 700px) {
+    .site-footer {
+        padding: 40px 7% 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px 20px;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+    }
+}
+
+@media (max-width: 380px) {
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-brand {
+        grid-column: auto;
+    }
+}
