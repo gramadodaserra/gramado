@@ -1623,3 +1623,61 @@ body:has(nav a.active[href="galeria.html"]) .album-card {
         grid-column: 1 / -1;
     }
 }
+
+/* ÍCONES SOCIAIS DO RODAPÉ */
+.social-icons {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin-top: 18px;
+}
+
+.social-icons a {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    background: linear-gradient(
+        145deg,
+        #286b46,
+        #174b30
+    );
+    border: 1px solid rgba(255,255,255,.16);
+    transition: .3s ease;
+}
+
+.social-icons a:hover {
+    transform: translateY(-4px);
+    background: linear-gradient(
+        145deg,
+        #39865a,
+        #205d3b
+    );
+    box-shadow: 0 5px 18px rgba(55,140,85,.3);
+}
+
+.social-icons svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: #ffffff;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.social-icons svg path {
+    fill: none;
+}
+
+.social-icons a:nth-child(2) svg {
+    fill: #ffffff;
+    stroke: none;
+}
+
+.social-icons svg .fill {
+    fill: #ffffff;
+    stroke: none;
+}
