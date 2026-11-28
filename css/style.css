@@ -996,3 +996,148 @@ footer {
         color: white;
     }
 }
+
+/* =====================================
+   EQUILÍBRIO VISUAL — FLORESTA PREMIUM
+===================================== */
+
+/* Fundo geral */
+body {
+    background: #102f20;
+}
+
+/* Fundo principal sem pintar tudo de verde */
+main {
+    background: #102f20;
+}
+
+/* ÁREAS CLARAS */
+section:has(.history-grid),
+section:has(.activities-grid),
+section:has(.team-grid),
+.albums-section,
+.library-section {
+    background: linear-gradient(
+        135deg,
+        #edf4ed,
+        #ffffff,
+        #e3eee4
+    ) !important;
+    color: #183323 !important;
+}
+
+/* Textos das áreas claras */
+section:has(.history-grid) h2,
+section:has(.history-grid) h3,
+section:has(.activities-grid) h2,
+section:has(.activities-grid) h3,
+section:has(.team-grid) h2,
+section:has(.team-grid) h3,
+.albums-section h2,
+.albums-section h3,
+.library-section h2,
+.library-section h3,
+.library-card h3,
+.material-category > h2 {
+    color: #174b2b !important;
+}
+
+section:has(.history-grid) p,
+section:has(.activities-grid) p,
+section:has(.team-grid) p,
+.albums-section p,
+.library-section p {
+    color: #52675a !important;
+}
+
+/* DEGRADÊS VERDES — NO ESTILO DO MENU */
+.values,
+.purpose,
+.contact-card,
+.stats {
+    background: linear-gradient(
+        110deg,
+        #082719,
+        #174b30,
+        #28633f,
+        #103a26
+    ) !important;
+    color: white;
+}
+
+/* Textos das áreas escuras */
+.values h2,
+.values h3,
+.purpose h2,
+.contact-card h3 {
+    color: white !important;
+}
+
+.values p,
+.purpose p {
+    color: #d6e5d8 !important;
+}
+
+/* Cards claros */
+.value,
+.activity,
+.person,
+.album-card,
+.library-card {
+    background: rgba(255,255,255,.94);
+    color: #183323;
+    border-color: #dce9dd;
+}
+
+.value h3,
+.activity h3,
+.person h3,
+.album-info h3 {
+    color: #174b2b;
+}
+
+.value p,
+.activity p,
+.person p,
+.album-info p {
+    color: #52675a;
+}
+
+/* Desbravateca */
+.material-card h3 {
+    color: #174b2b;
+}
+
+.material-card p {
+    color: #52675a;
+}
+
+/* Contagem do Campori */
+.contagem-campori {
+    background: linear-gradient(
+        110deg,
+        #082719,
+        #174b30,
+        #28633f,
+        #103a26
+    );
+    color: white;
+}
+
+.contagem-campori h2,
+.contagem-campori p {
+    color: white;
+}
+
+/* Botão do menu no celular */
+@media (max-width: 768px) {
+    header nav {
+        background: linear-gradient(
+            110deg,
+            #082719,
+            #174b30,
+            #28633f,
+            #103a26
+        );
+    }
+}
