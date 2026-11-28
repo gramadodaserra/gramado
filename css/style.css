@@ -740,15 +740,44 @@ body:has(nav a.active[href="galeria.html"]) .hero {
     margin-top: 8px;
 }
 
+
 @media (max-width: 600px) {
     .contador {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        max-width: 350px;
-        gap: 12px;
+        display: flex;
+        flex-wrap: nowrap;
+        width: 100%;
+        gap: 6px;
+        padding: 0 4px;
+        box-sizing: border-box;
     }
 
     .contador div {
-        max-width: none;
+        flex: 1;
+        min-width: 0;
+        padding: 18px 2px;
+    }
+
+    .contador span {
+        font-size: clamp(30px, 9vw, 42px);
+    }
+
+    .contador small {
+        font-size: 11px;
     }
 }
+
+.logo-campori {
+    display: block;
+    width: 320px;
+    max-width: 85%;
+    height: auto;
+    margin: 0 auto 25px;
+    object-fit: contain;
+}
+
+@media (max-width: 600px) {
+    .logo-campori {
+        width: 270px;
+    }
+}
+
