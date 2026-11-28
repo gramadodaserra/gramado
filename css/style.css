@@ -682,3 +682,73 @@ body:has(nav a.active[href="sobre.html"]) .hero {
 body:has(nav a.active[href="galeria.html"]) .hero {
     background: linear-gradient(135deg, #174b2b, #287a43);
 }
+
+/* CONTAGEM REGRESSIVA - AJUSTE */
+.contagem-campori {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.contagem-campori .eyebrow {
+    text-align: center;
+    font-size: 16px;
+}
+
+.contagem-campori h2 {
+    font-size: clamp(36px, 5vw, 54px);
+    text-align: center;
+    margin: 15px 0;
+}
+
+.contagem-campori p {
+    font-size: 19px;
+    text-align: center;
+}
+
+.contador {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 40px auto 0;
+}
+
+.contador div {
+    flex: 1;
+    max-width: 170px;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+.contador span {
+    font-size: clamp(42px, 6vw, 65px);
+    display: block;
+    font-weight: 800;
+}
+
+.contador small {
+    display: block;
+    font-size: 16px;
+    margin-top: 8px;
+}
+
+@media (max-width: 600px) {
+    .contador {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 350px;
+        gap: 12px;
+    }
+
+    .contador div {
+        max-width: none;
+    }
+}
