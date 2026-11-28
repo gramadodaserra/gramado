@@ -95,3 +95,32 @@ document.addEventListener("DOMContentLoaded", () => {
         if (event.key === "Escape") fecharModal();
     });
 });
+// TRANSIÇÃO ENTRE PÁGINAS
+
+document.addEventListener("DOMContentLoaded", () => {
+    const links = document.querySelectorAll(
+        'a[href$=".html"]:not([target="_blank"])'
+    );
+
+    links.forEach(link => {
+        link.addEventListener("click", event => {
+            const destino = link.href;
+
+            if (
+                event.ctrlKey ||
+                event.metaKey ||
+                event.shiftKey ||
+                event.altKey ||
+                link.target === "_blank"
+            ) return;
+
+            event.preventDefault();
+
+            document.body.classList.add("saindo");
+
+            setTimeout(() => {
+                window.location.href = destino;
+            }, 250);
+        });
+    });
+});

@@ -2049,3 +2049,26 @@ body.modal-open {
 #classes .material-card {
     overflow: hidden;
 }
+/* TRANSIÇÃO ENTRE PÁGINAS */
+
+body {
+    animation: entradaPagina 0.45s ease;
+}
+
+@keyframes entradaPagina {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+body.saindo {
+    opacity: 0;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease;
+}
