@@ -1498,3 +1498,38 @@ header .menu-toggle {
     color: #174b2b !important;
     box-shadow: 0 5px 18px rgba(15, 55, 30, 0.08);
 }
+/* GALERIA — CABEÇALHO VERDE PREMIUM */
+body:has(nav a.active[href="galeria.html"]) .hero {
+    background: linear-gradient(
+        115deg,
+        #092719 0%,
+        #12452c 30%,
+        #237047 65%,
+        #0b3020 100%
+    ) !important;
+    color: #ffffff !important;
+}
+
+body:has(nav a.active[href="galeria.html"]) .hero h1,
+body:has(nav a.active[href="galeria.html"]) .hero p {
+    color: #ffffff !important;
+}
+
+/* GALERIA — FUNDO BRANCO NOS ÁLBUNS */
+.albums-section {
+    background: #ffffff !important;
+    color: #183323 !important;
+}
+
+.albums-section h2,
+.albums-section h3,
+.albums-section p,
+.albums-section .eyebrow {
+    color: #183323 !important;
+}
+
+.album-card {
+    background: #f7faf7 !important;
+    color: #183323 !important;
+    border: 1px solid #dce8dc !important;
+}
