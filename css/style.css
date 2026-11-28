@@ -1533,3 +1533,22 @@ body:has(nav a.active[href="galeria.html"]) .hero p {
     color: #183323 !important;
     border: 1px solid #dce8dc !important;
 }
+/* GALERIA — ÁREA DOS ÁLBUNS TOTALMENTE BRANCA */
+body:has(nav a.active[href="galeria.html"]) .albums-section {
+    background: #ffffff !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    color: #183323 !important;
+}
+
+body:has(nav a.active[href="galeria.html"]) .albums-section::before,
+body:has(nav a.active[href="galeria.html"]) .albums-section::after {
+    background: #ffffff !important;
+    border: none !important;
+}
+
+body:has(nav a.active[href="galeria.html"]) .album-card {
+    border: 1px solid #ffffff !important;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06) !important;
+}
