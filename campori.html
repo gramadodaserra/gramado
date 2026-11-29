@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 
@@ -652,6 +651,20 @@
                 width: 100%;
             }
         }
+
+        /* CORREÇÃO DE CONTRASTE — SELO DA EDIÇÃO ALPHA */
+        .cp-page .cp-dark .cp-card.hl .cp-tag {
+            background: #101416 !important;
+            color: #a4f05b !important;
+        }
+
+        /* Mantém os textos do cartão Alpha escuros, sem afetar o selo */
+        .cp-page .cp-dark .cp-card.hl h3,
+        .cp-page .cp-dark .cp-card.hl p,
+        .cp-page .cp-dark .cp-card.hl strong {
+            color: #101416 !important;
+        }
+
     </style>
 </head>
 
