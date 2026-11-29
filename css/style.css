@@ -3049,3 +3049,108 @@ footer a:hover::after {
     background: #267b48;
     transform: translateY(-2px);
 }
+
+/* EFEITO DE BRILHO NAS CAPAS */
+
+.material-cover-wrap {
+    position: relative;
+    display: block;
+    overflow: visible;
+    isolation: isolate;
+    border-radius: inherit;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Imagem da capa */
+.material-cover-wrap .material-cover {
+    display: block;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+
+/* Brilho ao redor e sombra na parte inferior */
+.material-card.has-pdf .material-cover-wrap::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    pointer-events: none;
+    border-radius: inherit;
+    box-shadow:
+        inset 0 -22px 18px -12px rgba(0, 0, 0, 0.42);
+    transition: box-shadow 0.3s ease;
+}
+
+/* Painel transparente: sem escurecer a capa */
+.material-actions-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Botões */
+.material-actions-overlay a {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    padding: 11px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 8px;
+    color: white;
+    background: rgba(5, 18, 30, 0.78);
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.material-actions-overlay a:hover {
+    background: #267b48;
+    transform: translateY(-2px);
+}
+
+/* PC: brilho e opções ao passar o mouse */
+@media (hover: hover) and (pointer: fine) {
+    .material-card.has-pdf:hover .material-cover-wrap {
+        box-shadow:
+            0 0 7px rgba(255, 255, 255, 0.9),
+            0 0 16px rgba(90, 190, 255, 0.8),
+            0 0 28px rgba(40, 130, 255, 0.5);
+    }
+
+    .material-card.has-pdf:hover .material-cover-wrap::after {
+        box-shadow:
+            inset 0 -25px 20px -10px rgba(0, 0, 0, 0.55);
+    }
+
+    .material-card.has-pdf:hover .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* Celular: opções ao tocar */
+@media (hover: none) {
+    .material-card.is-open .material-cover-wrap {
+        box-shadow:
+            0 0 7px rgba(255, 255, 255, 0.9),
+            0 0 16px rgba(90, 190, 255, 0.8),
+            0 0 28px rgba(40, 130, 255, 0.5);
+    }
+
+    .material-card.is-open .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}

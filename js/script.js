@@ -53,6 +53,7 @@ function atualizarContagem() {
 
 atualizarContagem();
 setInterval(atualizarContagem, 1000);
+
 // ACESSO AOS MATERIAIS DIRETAMENTE NAS CAPAS
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -102,14 +103,20 @@ document.addEventListener("DOMContentLoaded", () => {
         const caminhoImagem = imagem.getAttribute("src");
         let pdf = card.dataset.pdf || pdfs[caminhoImagem];
 
-        // Corrige o nome do arquivo da classe Guia
         if (card.dataset.title === "Guia") {
             pdf = "materiais/classes/guia.pdf/guia,pdf.pdf";
         }
 
-        // Não cria opções para materiais sem PDF
         if (!pdf) return;
 
+        // Cria uma área exclusiva para a capa
+        const moldura = document.createElement("div");
+        moldura.className = "material-cover-wrap";
+
+        imagem.parentNode.insertBefore(moldura, imagem);
+        moldura.appendChild(imagem);
+
+        // Cria os botões
         const painel = document.createElement("div");
         painel.className = "material-actions-overlay";
 
@@ -131,11 +138,18 @@ document.addEventListener("DOMContentLoaded", () => {
         });
 
         painel.append(ler, baixar);
-        card.appendChild(painel);
+        moldura.appendChild(painel);
 
         card.classList.add("has-pdf");
 
-        card.addEventListener("click", () => {
+        // No celular, abre ao tocar
+        card.addEventListener("click", event => {
+            if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+                return;
+            }
+
+            if (event.target.closest(".material-actions-overlay")) return;
+
             const estavaAberto = card.classList.contains("is-open");
 
             document.querySelectorAll(".material-card.is-open")
@@ -147,13 +161,15 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    // Fecha ao tocar fora das capas no celular
     document.addEventListener("click", event => {
-        if (!event.target.closest(".material-card")) {
-            document.querySelectorAll(".material-card.is-open")
-                .forEach(card => card.classList.remove("is-open"));
-        }
+        if (event.target.closest(".material-card")) return;
+
+        document.querySelectorAll(".material-card.is-open")
+            .forEach(card => card.classList.remove("is-open"));
     });
 });
+
 // TRANSIÇÃO ENTRE PÁGINAS
 
 document.addEventListener("DOMContentLoaded", () => {
