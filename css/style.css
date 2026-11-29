@@ -2885,3 +2885,118 @@ footer a:hover::after {
         transition: none;
     }
 }
+
+/* ==========================================
+   CAMPORI 2027 — CORREÇÃO GLOBAL DE CORES
+   Escopo exclusivo da página campori.html
+========================================== */
+
+/* HERO */
+.cp-page .cp-hero,
+.cp-page .cp-hero p,
+.cp-page .cp-hero h1 {
+    color: #ffffff !important;
+}
+
+.cp-page .cp-hero h1 span,
+.cp-page .cp-hero .cp-eyebrow {
+    color: #a4f05b !important;
+}
+
+/* SEÇÕES CLARAS */
+.cp-page .cp-light h2,
+.cp-page .cp-light h3,
+.cp-page .cp-light h4 {
+    color: #202629 !important;
+}
+
+.cp-page .cp-light p,
+.cp-page .cp-light li {
+    color: #344139 !important;
+}
+
+.cp-page .cp-light .cp-eyebrow {
+    color: #4b9f20 !important;
+}
+
+/* CARTÕES CLAROS */
+.cp-page .cp-light .cp-card b,
+.cp-page .cp-light .cp-card h3 {
+    color: #202629 !important;
+}
+
+.cp-page .cp-light .cp-card span,
+.cp-page .cp-light .cp-card p {
+    color: #596660 !important;
+}
+
+/* SEÇÕES ESCURAS */
+.cp-page .cp-dark h2,
+.cp-page .cp-dark h3,
+.cp-page .cp-dark h4 {
+    color: #ffffff !important;
+}
+
+.cp-page .cp-dark p,
+.cp-page .cp-dark li {
+    color: #e0e8e2 !important;
+}
+
+.cp-page .cp-dark .cp-eyebrow,
+.cp-page .cp-dark .cp-card b {
+    color: #a4f05b !important;
+}
+
+/* CARTÃO DESTACADO ALPHA */
+.cp-page .cp-dark .cp-card.hl h3,
+.cp-page .cp-dark .cp-card.hl p,
+.cp-page .cp-dark .cp-card.hl strong,
+.cp-page .cp-dark .cp-card.hl span {
+    color: #101416 !important;
+}
+
+/* ETIQUETA */
+.cp-page .cp-tag {
+    background: #101416 !important;
+    color: #a4f05b !important;
+}
+
+/* MAPA E ENDEREÇO */
+.cp-page .cp-addr,
+.cp-page .cp-addr strong {
+    color: #202629 !important;
+}
+
+/* DICAS */
+.cp-page .cp-list li {
+    background: #ffffff !important;
+    color: #344139 !important;
+}
+
+.cp-page .cp-list li::before {
+    color: #4b9f20 !important;
+}
+
+/* RODAPÉ */
+.cp-page .site-footer,
+.cp-page .site-footer h3,
+.cp-page .site-footer h4,
+.cp-page .site-footer p,
+.cp-page .site-footer a,
+.cp-page .site-footer span {
+    color: #f7faf8 !important;
+}
+
+/* BOTÕES */
+.cp-page .cp-actions .btn-gold {
+    background: #70d92b !important;
+    color: #101416 !important;
+}
+
+.cp-page .cp-actions .btn-dark-outline {
+    color: #202629 !important;
+}
+
+.cp-page .cp-dark .cp-actions .btn-dark-outline {
+    color: #ffffff !important;
+}
