@@ -2742,3 +2742,146 @@ body:has(nav a.active[href="galeria.html"]) .hero p {
         transition-duration: .01ms !important;
     }
 }
+/* CORRIGIR CONTRASTE DA PÁGINA SOBRE */
+
+body:has(nav a.active[href="sobre.html"])
+section:has(.history-grid),
+body:has(nav a.active[href="sobre.html"])
+section:has(.activities-grid),
+body:has(nav a.active[href="sobre.html"])
+section:has(.team-grid) {
+    color: #202629 !important;
+}
+
+body:has(nav a.active[href="sobre.html"])
+section:has(.history-grid) h1,
+body:has(nav a.active[href="sobre.html"])
+section:has(.history-grid) h2,
+body:has(nav a.active[href="sobre.html"])
+section:has(.history-grid) h3,
+body:has(nav a.active[href="activities-grid"]) h2,
+body:has(nav a.active[href="sobre.html"])
+section:has(.activities-grid) h2,
+body:has(nav a.active[href="sobre.html"])
+section:has(.activities-grid) h3,
+body:has(nav a.active[href="sobre.html"])
+section:has(.team-grid) h2,
+body:has(nav a.active[href="sobre.html"])
+section:has(.team-grid) h3 {
+    color: #202629 !important;
+}
+
+body:has(nav a.active[href="sobre.html"])
+section:has(.history-grid) p,
+body:has(nav a.active[href="sobre.html"])
+section:has(.activities-grid) p,
+body:has(nav a.active[href="sobre.html"])
+section:has(.team-grid) p {
+    color: #52615a !important;
+}
+
+body:has(nav a.active[href="sobre.html"])
+section:has(.history-grid) .eyebrow,
+body:has(nav a.active[href="sobre.html"])
+section:has(.activities-grid) .eyebrow,
+body:has(nav a.active[href="sobre.html"])
+section:has(.team-grid) .eyebrow {
+    color: #4b9f20 !important;
+}
+/* DESBRAVATECA — PADRONIZAR TODAS AS CAPAS */
+
+#classes .material-card,
+#livros .material-card,
+#manuais .material-card {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+}
+
+#classes .material-cover,
+#livros .material-cover,
+#manuais .material-cover {
+    display: block;
+    width: 100% !important;
+    height: 220px !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    margin: 0 auto;
+}
+
+/* CELULAR */
+@media (max-width: 520px) {
+    #classes .material-cover,
+    #livros .material-cover,
+    #manuais .material-cover {
+        height: 180px !important;
+    }
+}
+/* ANIMAÇÃO DOS MENUS DO SITE */
+
+/* MENU DO TOPO */
+nav a {
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 2px;
+    background: #70d92b;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+nav a:hover {
+    color: #70d92b;
+    transform: translateY(-3px);
+}
+
+nav a:hover::after {
+    transform: scaleX(1);
+}
+
+/* LINKS DO RODAPÉ */
+footer a {
+    display: inline-block;
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+footer a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 100%;
+    height: 2px;
+    background: #70d92b;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s ease;
+}
+
+footer a:hover {
+    color: #70d92b;
+    transform: translateX(4px);
+}
+
+footer a:hover::after {
+    transform: scaleX(1);
+}
+
+/* ACESSIBILIDADE: RESPEITA QUEM PREFERE MENOS ANIMAÇÕES */
+@media (prefers-reduced-motion: reduce) {
+    nav a,
+    nav a::after,
+    footer a,
+    footer a::after {
+        transition: none;
+    }
+}
