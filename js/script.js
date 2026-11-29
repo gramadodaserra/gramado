@@ -53,46 +53,105 @@ function atualizarContagem() {
 
 atualizarContagem();
 setInterval(atualizarContagem, 1000);
-// JANELA DE ACESSO AOS PDFs DAS CLASSES
+// ACESSO AOS MATERIAIS DIRETAMENTE NAS CAPAS
 
 document.addEventListener("DOMContentLoaded", () => {
-    const modal = document.getElementById("materialModal");
+    const cards = document.querySelectorAll(
+        "#classes .material-card, #livros .material-card, #manuais .material-card"
+    );
 
-    if (!modal) return;
+    const pdfs = {
+        "materiais/livros/alemdamagia.jpg/capa.jpg":
+            "materiais/livros/alemdamagia.pdf/alemdamagia.pdf",
 
-    const cards = document.querySelectorAll("#classes .material-card[data-pdf]");
-    const title = document.getElementById("modalTitle");
-    const readButton = document.getElementById("readMaterial");
-    const downloadButton = document.getElementById("downloadMaterial");
+        "materiais/livros/cienciadobomviver.jpg/capa.jpg":
+            "materiais/livros/cienciadobomviver.pdf/cienciadobomviver.pdf",
 
-    function abrirModal(card) {
-        const pdf = card.dataset.pdf;
+        "materiais/livros/expedicao.jpg/capa.jpg":
+            "materiais/livros/expedicao.pdf/expedicao.pdf",
 
-        title.textContent = card.dataset.title;
-        readButton.href = pdf;
-        downloadButton.href = pdf;
+        "materiais/livros/fimdocomeco.jpg/capa.jpg":
+            "materiais/livros/fimdocomeco.pdf/fimdocomeco.pdf",
 
-        modal.classList.add("is-open");
-        modal.setAttribute("aria-hidden", "false");
-        document.body.classList.add("modal-open");
-    }
+        "materiais/livros/libertador.jpg/capa.jpg":
+            "materiais/livros/libertador.pdf/libertador.pdf",
 
-    function fecharModal() {
-        modal.classList.remove("is-open");
-        modal.setAttribute("aria-hidden", "true");
-        document.body.classList.remove("modal-open");
-    }
+        "materiais/livros/livroamargo.jpg/capa.jpg":
+            "materiais/livros/livroamargo.pdf/livroamargo.pdf",
+
+        "materiais/livros/nistocremos.jpg/capa.jpg":
+            "materiais/livros/nistocremos.pdf/nistocremos.pdf",
+
+        "materiais/livros/servodedeus.jpg/capa.jpg":
+            "materiais/livros/servodedeus.pdf/servodedeus.pdf",
+
+        "materiais/livros/simpleslanche.jpg/capa.jpg":
+            "materiais/livros/simpleslanche.pdf/simpleslanche.pdf",
+
+        "materiais/livros/vasodebarro.jpg/capa.jpg":
+            "materiais/livros/vasodebarro.pdf/vasodebarro.pdf",
+
+        "materiais/manuais/manualadministrativo.jpg/capa.jpg":
+            "materiais/manuais/manualadministrativo.pdf/manualadministrativo.pdf"
+    };
 
     cards.forEach(card => {
-        card.addEventListener("click", () => abrirModal(card));
+        const imagem = card.querySelector(".material-cover");
+        if (!imagem) return;
+
+        const caminhoImagem = imagem.getAttribute("src");
+        let pdf = card.dataset.pdf || pdfs[caminhoImagem];
+
+        // Corrige o nome do arquivo da classe Guia
+        if (card.dataset.title === "Guia") {
+            pdf = "materiais/classes/guia.pdf/guia,pdf.pdf";
+        }
+
+        // Não cria opções para materiais sem PDF
+        if (!pdf) return;
+
+        const painel = document.createElement("div");
+        painel.className = "material-actions-overlay";
+
+        const ler = document.createElement("a");
+        ler.href = pdf;
+        ler.target = "_blank";
+        ler.rel = "noopener noreferrer";
+        ler.textContent = "↗ Ler online";
+
+        const baixar = document.createElement("a");
+        baixar.href = pdf;
+        baixar.download = "";
+        baixar.textContent = "↓ Baixar em PDF";
+
+        [ler, baixar].forEach(botao => {
+            botao.addEventListener("click", event => {
+                event.stopPropagation();
+            });
+        });
+
+        painel.append(ler, baixar);
+        card.appendChild(painel);
+
+        card.classList.add("has-pdf");
+
+        card.addEventListener("click", () => {
+            const estavaAberto = card.classList.contains("is-open");
+
+            document.querySelectorAll(".material-card.is-open")
+                .forEach(item => item.classList.remove("is-open"));
+
+            if (!estavaAberto) {
+                card.classList.add("is-open");
+            }
+        });
     });
 
-    modal.querySelectorAll("[data-close-modal]").forEach(element => {
-        element.addEventListener("click", fecharModal);
-    });
-
-    document.addEventListener("keydown", event => {
-        if (event.key === "Escape") fecharModal();
+    document.addEventListener("click", event => {
+        if (!event.target.closest(".material-card")) {
+            document.querySelectorAll(".material-card.is-open")
+                .forEach(card => card.classList.remove("is-open"));
+        }
     });
 });
 // TRANSIÇÃO ENTRE PÁGINAS

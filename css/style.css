@@ -3000,3 +3000,52 @@ footer a:hover::after {
 .cp-page .cp-dark .cp-actions .btn-dark-outline {
     color: #ffffff !important;
 }
+/* AÇÕES DIRETAMENTE SOBRE A CAPA */
+
+.material-card.has-pdf {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.material-actions-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    background: rgba(5, 12, 20, 0.86);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.material-card.is-open .material-actions-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+.material-actions-overlay a {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    padding: 11px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    color: white;
+    background: rgba(255, 255, 255, 0.12);
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.material-actions-overlay a:hover {
+    background: #267b48;
+    transform: translateY(-2px);
+}
