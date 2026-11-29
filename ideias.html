@@ -16,228 +16,394 @@
     <link rel="stylesheet" href="css/style.css">
 
     <style>
-       
-.ideais-hero {
-    min-height: 430px;
-    padding: 100px 24px 80px;
+
+/* =========================================
+   IDENTIDADE VISUAL - PÁGINA NOSSOS IDEAIS
+   GRAMADO DA SERRA
+========================================= */
+
+.pagina-ideais {
+    background: #080c09 !important;
+    color: #f5f7f5 !important;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* FUNDO PRINCIPAL */
+
+.pagina-ideais main {
+    background: #080c09;
+    color: #f5f7f5;
+}
+
+.pagina-ideais main section {
+    scroll-margin-top: 85px;
+}
+
+/* CABEÇALHO - MESMO PADRÃO DO SITE */
+
+.pagina-ideais header {
+    background: #ffffff;
+    color: #174b2b;
+}
+
+.pagina-ideais header .brand {
+    color: #174b2b;
+}
+
+.pagina-ideais header .brand small {
+    color: #718675;
+}
+
+.pagina-ideais header nav {
+    color: #365b40;
+}
+
+.pagina-ideais header nav a {
+    color: #365b40;
+}
+
+.pagina-ideais header nav a:hover {
+    color: #287a43;
+}
+
+.pagina-ideais header .nav-cta {
+    color: #174b2b;
+    border-color: #287a43;
+}
+
+/* ABERTURA */
+
+.pagina-ideais .ideais-hero {
+    min-height: 470px;
+    padding: 100px 24px 85px;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    color: #fff;
+    color: #ffffff;
+
     background:
-        linear-gradient(120deg, rgba(0,0,0,.96), rgba(10,45,25,.90), rgba(0,0,0,.94)),
+        linear-gradient(
+            120deg,
+            rgba(0,0,0,.97),
+            rgba(12,55,28,.91),
+            rgba(0,0,0,.96)
+        ),
         url('img/capa.jpg') center/cover;
 }
 
-.ideais-hero-content {
+.pagina-ideais .ideais-hero-content {
     max-width: 850px;
 }
 
-.ideais-hero .eyebrow {
-    color: #75c98b;
+.pagina-ideais .ideais-hero .eyebrow {
+    color: #83d99a;
     letter-spacing: 3px;
     font-size: 12px;
     font-weight: 700;
+    justify-content: center;
 }
 
-.ideais-hero h1 {
+.pagina-ideais .ideais-hero h1 {
     font-family: 'Barlow Condensed', sans-serif;
-    font-size: clamp(48px, 8vw, 82px);
-    line-height: .98;
-    margin: 20px 0;
+    font-size: clamp(52px, 8vw, 88px);
+    line-height: 1;
+    margin: 22px 0;
     font-weight: 800;
-    color: #fff;
+    color: #ffffff;
 }
 
-.ideais-hero h1 span {
-    color: #70c987;
+.pagina-ideais .ideais-hero h1 span {
+    color: #65c982;
 }
 
-.ideais-hero p {
+.pagina-ideais .ideais-hero p {
     max-width: 650px;
     margin: 0 auto;
-    line-height: 1.8;
-    color: #e0e8e2;
-    font-size: 16px;
+    color: #e2e9e3;
+    font-size: 17px;
+    line-height: 1.9;
 }
 
-.ideais-nav {
-    background: #101510;
+/* NAVEGAÇÃO DOS IDEAIS */
+
+.pagina-ideais .ideais-nav {
+    background: #101812;
     padding: 22px 16px;
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 10px;
-    border-bottom: 1px solid #26392b;
+    gap: 12px;
+    border-top: 1px solid #284432;
+    border-bottom: 1px solid #284432;
 }
 
-.ideais-nav a {
-    text-decoration: none;
-    color: #e8f0e9;
-    border: 1px solid #36533d;
+.pagina-ideais .ideais-nav a {
+    display: inline-block;
+    color: #f0f5f0;
+    background: #17251a;
+    border: 1px solid #365c40;
     border-radius: 30px;
-    padding: 10px 17px;
+    padding: 11px 18px;
     font-size: 13px;
     font-weight: 700;
+    text-decoration: none;
     transition: .25s;
 }
 
-.ideais-nav a:hover {
+.pagina-ideais .ideais-nav a:hover {
     background: #287a43;
-    color: #fff;
     border-color: #287a43;
+    color: #ffffff;
+    transform: translateY(-2px);
 }
 
-.ideais-intro {
+/* INTRODUÇÃO */
+
+.pagina-ideais .ideais-intro {
     max-width: 850px;
     margin: auto;
-    padding: 75px 24px 30px;
+    padding: 85px 24px 35px;
     text-align: center;
 }
 
-.ideais-intro .eyebrow {
-    color: #70c987;
+.pagina-ideais .ideais-intro .eyebrow {
+    color: #75ce8d;
     font-weight: 700;
     letter-spacing: 2px;
     font-size: 12px;
+    justify-content: center;
 }
 
-.ideais-intro h2 {
+.pagina-ideais .ideais-intro h2 {
     font-family: 'Barlow Condensed', sans-serif;
-    color: #fff;
-    font-size: clamp(34px, 5vw, 48px);
-    margin: 12px 0;
+    color: #ffffff;
+    font-size: clamp(38px, 5vw, 54px);
+    margin: 15px 0;
 }
 
-.ideais-intro p {
-    color: #c2cdc4;
+.pagina-ideais .ideais-intro p {
+    color: #cbd5cd;
     line-height: 1.9;
+    font-size: 16px;
 }
 
-.ideais-container {
+/* CONTAINER */
+
+.pagina-ideais .ideais-container {
     max-width: 1050px;
     margin: auto;
-    padding: 20px 24px 90px;
+    padding: 25px 24px 90px;
 }
 
-.ideal-card {
-    background: linear-gradient(145deg, #151c17, #0b100d);
-    border: 1px solid #2b4932;
-    border-radius: 16px;
-    padding: 38px;
-    margin: 28px 0;
-    box-shadow: 0 12px 35px rgba(0,0,0,.25);
-    scroll-margin-top: 30px;
+/* CARTÕES */
+
+.pagina-ideais .ideal-card {
+    background:
+        linear-gradient(
+            145deg,
+            #17221a 0%,
+            #0e1510 55%,
+            #090e0a 100%
+        );
+
+    border: 1px solid #294532;
+    border-radius: 14px;
+    padding: 42px;
+    margin: 30px 0;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.28),
+        inset 0 1px 0 rgba(255,255,255,.025);
+
+    scroll-margin-top: 100px;
 }
 
-.ideal-number {
-    color: #70c987;
+.pagina-ideais .ideal-number {
+    color: #75cf8d;
     font-family: 'Barlow Condensed', sans-serif;
     font-size: 18px;
     font-weight: 700;
     letter-spacing: 2px;
 }
 
-.ideal-card h2 {
+.pagina-ideais .ideal-card h2 {
     font-family: 'Barlow Condensed', sans-serif;
-    color: #fff;
-    font-size: clamp(30px, 4vw, 40px);
-    margin: 8px 0 22px;
+    color: #ffffff;
+    font-size: clamp(34px, 4vw, 44px);
+    margin: 10px 0 25px;
+    line-height: 1.1;
 }
 
-.ideal-text {
-    background: linear-gradient(120deg, #1b3925, #122419);
-    border-left: 4px solid #48a965;
+/* TEXTO OFICIAL */
+
+.pagina-ideais .ideal-text {
+    background:
+        linear-gradient(
+            120deg,
+            #183d24,
+            #102b19
+        );
+
+    border-left: 5px solid #43ad63;
     border-radius: 5px;
-    padding: 24px 26px;
-    margin: 20px 0 26px;
+    padding: 27px 30px;
+    margin: 22px 0 30px;
 }
 
-.ideal-text h3,
-.ideal-meaning h3 {
-    color: #85d99a;
-    font-size: 13px;
-    letter-spacing: 1.5px;
+.pagina-ideais .ideal-text h3 {
+    color: #8bdda0;
+    font-size: 12px;
+    letter-spacing: 2px;
     text-transform: uppercase;
-    margin: 0 0 12px;
+    margin: 0 0 15px;
 }
 
-.ideal-text p {
-    color: #fff;
-    font-size: 16px;
-    line-height: 1.95;
+.pagina-ideais .ideal-text p {
+    color: #ffffff;
+    font-size: 17px;
+    line-height: 2;
     font-weight: 600;
     margin: 0;
     white-space: pre-line;
 }
 
-.ideal-meaning p {
-    color: #d0d9d2;
-    line-height: 1.95;
-    margin: 0;
-    font-size: 15px;
+/* SIGNIFICADO */
+
+.pagina-ideais .ideal-meaning {
+    padding-top: 4px;
 }
 
-.ideal-meaning strong {
-    color: #82d397;
-}
-
-.ideais-final {
-    background: linear-gradient(120deg, #050805, #174b2b, #050805);
-    color: #fff;
-    text-align: center;
-    padding: 70px 24px;
-}
-
-.ideais-final h2 {
-    font-family: 'Barlow Condensed', sans-serif;
-    font-size: clamp(34px, 5vw, 48px);
+.pagina-ideais .ideal-meaning h3 {
+    color: #83d99a;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
     margin: 0 0 15px;
-    color: #fff;
 }
 
-.ideais-final p {
-    color: #e0e8e2;
-    max-width: 650px;
-    margin: 0 auto 25px;
+.pagina-ideais .ideal-meaning p {
+    color: #d4ddd6;
+    font-size: 16px;
+    line-height: 2;
+    margin: 0;
+}
+
+.pagina-ideais .ideal-meaning strong {
+    color: #85d99a;
+    font-weight: 700;
+}
+
+/* ENCERRAMENTO */
+
+.pagina-ideais .ideais-final {
+    background:
+        linear-gradient(
+            120deg,
+            #050805,
+            #174b2b,
+            #071009
+        );
+
+    color: #ffffff;
+    text-align: center;
+    padding: 85px 24px;
+    border-top: 1px solid #315a3b;
+}
+
+.pagina-ideais .ideais-final h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(36px, 5vw, 52px);
+    margin: 0 0 18px;
+    color: #ffffff;
+}
+
+.pagina-ideais .ideais-final p {
+    color: #e0e9e2;
+    max-width: 680px;
+    margin: 0 auto 30px;
     line-height: 1.9;
+    font-size: 16px;
 }
 
-.ideais-final .btn {
-    display: inline-block;
-    text-decoration: none;
+.pagina-ideais .ideais-final .btn {
+    display: inline-flex;
+    background: #287a43;
+    color: #ffffff;
+    padding: 15px 25px;
+    border-radius: 4px;
 }
+
+.pagina-ideais .ideais-final .btn:hover {
+    background: #359653;
+    transform: translateY(-2px);
+}
+
+/* RODAPÉ */
+
+.pagina-ideais footer {
+    background: #071009;
+    color: #d0d9d1;
+}
+
+.pagina-ideais footer strong {
+    color: #ffffff;
+}
+
+/* CELULAR */
 
 @media (max-width: 600px) {
-    .ideais-hero {
-        min-height: 360px;
+
+    .pagina-ideais .ideais-hero {
+        min-height: 380px;
         padding: 80px 20px;
     }
 
-    .ideal-card {
-        padding: 25px 20px;
+    .pagina-ideais .ideais-hero p {
+        font-size: 15px;
     }
 
-    .ideal-text {
-        padding: 20px;
+    .pagina-ideais .ideais-container {
+        padding: 15px 16px 65px;
     }
 
-    .ideais-nav {
-        gap: 7px;
+    .pagina-ideais .ideal-card {
+        padding: 27px 21px;
+        margin: 22px 0;
     }
 
-    .ideais-nav a {
-        padding: 9px 12px;
+    .pagina-ideais .ideal-text {
+        padding: 21px 19px;
+    }
+
+    .pagina-ideais .ideal-text p {
+        font-size: 15px;
+    }
+
+    .pagina-ideais .ideal-meaning p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .pagina-ideais .ideais-nav {
+        gap: 8px;
+        padding: 18px 12px;
+    }
+
+    .pagina-ideais .ideais-nav a {
+        padding: 9px 13px;
         font-size: 12px;
+    }
+
+    .pagina-ideais .ideais-intro {
+        padding: 65px 20px 25px;
     }
 }
 
     </style>
 </head>
 
-<body>
-
+<body class="pagina-ideais">
 <header>
     <a class="brand" href="index.html" aria-label="Gramado da Serra - início">
         <img class="club-logo" src="https://app.desbravai.com.br/api/community/external-clubs/12519/logo" alt="Logo oficial do Clube Gramado da Serra">
