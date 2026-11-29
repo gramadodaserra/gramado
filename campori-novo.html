@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101416">
+    <meta name="description" content="VI Campori Sul-Americano em Barretos/SP: datas, localização e a área de acampamento do Clube Gramado da Serra.">
+
+    <title>Campori de Barretos 2027 | Gramado da Serra</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        :root {
+            --cp-black: #101416;
+            --cp-dark: #202629;
+            --cp-gray: #343b3e;
+            --cp-green: #70d92b;
+            --cp-light-green: #a4f05b;
+            --cp-white: #f7faf8;
+            --cp-muted: #b8c3bd;
+        }
+
+        /* BASE */
+
+        .cp-page {
+            overflow: hidden;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .cp-page section {
+            position: relative;
+            padding: 100px 22px;
+        }
+
+        .cp-page .section-wrap {
+            width: min(1120px, 100%);
+            margin: 0 auto;
+        }
+
+        .cp-page .cp-eyebrow {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .22em;
+            text-transform: uppercase;
+            color: #4b9f20 !important;
+        }
+
+        .cp-page .cp-eyebrow::before {
+            content: "";
+            width: 32px;
+            height: 2px;
+            background: var(--cp-green);
+        }
+
+        /* HERO */
+
+        .cp-page .cp-hero {
+            min-height: 610px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white !important;
+            padding: 85px 22px 105px;
+            background:
+                radial-gradient(ellipse at 50% 100%, rgba(112,217,43,.13), transparent 55%),
+                linear-gradient(125deg, #101416 0%, #202629 48%, #343b3e 100%);
+            isolation: isolate;
+        }
+
+        .cp-page .cp-hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            z-index: -1;
+            opacity: .16;
+            background-image:
+                linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
+            background-size: 55px 55px;
+            mask-image: linear-gradient(to bottom, black, transparent);
+        }
+
+        .cp-page .cp-hero::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 7px;
+            background: linear-gradient(90deg, #101416, #343b3e, #70d92b, #a4f05b, #101416);
+        }
+
+        .cp-page .cp-hero img {
+            width: min(340px, 75%);
+            height: auto;
+            border-radius: 16px;
+            box-shadow: 0 20px 55px rgba(0,0,0,.4);
+            background: white;
+        }
+
+        .cp-page .cp-hero .cp-eyebrow {
+            justify-content: center;
+            color: var(--cp-light-green) !important;
+            margin-top: 32px;
+        }
+
+        .cp-page .cp-hero h1 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(58px, 9vw, 110px);
+            font-weight: 800;
+            line-height: .88;
+            text-transform: uppercase;
+            letter-spacing: -.025em;
+            margin: 22px 0 0;
+            color: white !important;
+        }
+
+        .cp-page .cp-hero h1 span {
+            display: block;
+            color: var(--cp-light-green) !important;
+        }
+
+        .cp-page .cp-hero p {
+            max-width: 690px;
+            margin: 26px auto 0;
+            font-size: 16px;
+            line-height: 1.8;
+            color: #dce4df !important;
+        }
+
+        .cp-page .cp-hero-label {
+            margin-top: 32px;
+            padding: 10px 20px;
+            border: 1px solid rgba(164,240,91,.35);
+            border-radius: 999px;
+            background: rgba(112,217,43,.08);
+            color: var(--cp-light-green) !important;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: .14em;
+            text-transform: uppercase;
+        }
+
+        /* TÍTULOS */
+
+        .cp-page .cp-head {
+            margin-bottom: 42px;
+        }
+
+        .cp-page .cp-head h2 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(44px, 6vw, 70px);
+            font-weight: 800;
+            line-height: .95;
+            text-transform: uppercase;
+            letter-spacing: -.02em;
+            margin: 17px 0 0;
+        }
+
+        .cp-page .cp-head p {
+            max-width: 720px;
+            margin: 18px 0 0;
+            font-size: 15px;
+            line-height: 1.85;
+        }
+
+        /* SEÇÕES CLARAS */
+
+        .cp-page .cp-light {
+            background: linear-gradient(135deg, #f7faf8 0%, #e9efeb 100%);
+            color: #202629 !important;
+        }
+
+        .cp-page .cp-light .cp-head h2 {
+            color: #202629 !important;
+        }
+
+        .cp-page .cp-light .cp-head p {
+            color: #596660 !important;
+        }
+
+        .cp-page .cp-light .cp-eyebrow {
+            color: #4b9f20 !important;
+        }
+
+        /* SEÇÕES ESCURAS */
+
+        .cp-page .cp-dark {
+            background:
+                radial-gradient(ellipse at 90% 10%, rgba(112,217,43,.07), transparent 35%),
+                linear-gradient(125deg, #101416 0%, #202629 55%, #17221b 100%);
+            color: white !important;
+        }
+
+        .cp-page .cp-dark .cp-head h2 {
+            color: white !important;
+        }
+
+        .cp-page .cp-dark .cp-head p {
+            color: #c5d0c9 !important;
+        }
+
+        .cp-page .cp-dark .cp-eyebrow {
+            color: var(--cp-light-green) !important;
+        }
+
+        /* CARTÕES */
+
+        .cp-page .cp-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 18px;
+        }
+
+        .cp-page .cp-card {
+            position: relative;
+            padding: 28px 24px;
+            border-radius: 14px;
+            overflow: hidden;
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
+
+        .cp-page .cp-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cp-page .cp-card b {
+            display: block;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(32px, 4vw, 43px);
+            font-weight: 800;
+            line-height: 1;
+            text-transform: uppercase;
+        }
+
+        .cp-page .cp-card span {
+            display: block;
+            margin-top: 10px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .cp-page .cp-card h3 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 34px;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin: 0 0 12px;
+        }
+
+        .cp-page .cp-card p {
+            font-size: 14px;
+            line-height: 1.7;
+            margin: 0 0 7px;
+        }
+
+        .cp-page .cp-light .cp-card {
+            background: linear-gradient(145deg, #fff, #f0f4f1);
+            border: 1px solid #dce4df;
+            border-top: 4px solid var(--cp-green);
+            box-shadow: 0 10px 28px rgba(16,24,20,.07);
+        }
+
+        .cp-page .cp-light .cp-card b,
+        .cp-page .cp-light .cp-card h3 {
+            color: var(--cp-dark) !important;
+        }
+
+        .cp-page .cp-light .cp-card span,
+        .cp-page .cp-light .cp-card p {
+            color: #596660 !important;
+        }
+
+        .cp-page .cp-dark .cp-card {
+            background: linear-gradient(145deg, rgba(255,255,255,.09), rgba(255,255,255,.035));
+            border: 1px solid rgba(255,255,255,.12);
+            border-top: 4px solid var(--cp-green);
+            box-shadow: 0 10px 30px rgba(0,0,0,.15);
+        }
+
+        .cp-page .cp-dark .cp-card b {
+            color: var(--cp-light-green) !important;
+        }
+
+        .cp-page .cp-dark .cp-card h3 {
+            color: white !important;
+        }
+
+        .cp-page .cp-dark .cp-card p,
+        .cp-page .cp-dark .cp-card span {
+            color: #d4ded8 !important;
+        }
+
+        /* CARTÃO ALPHA */
+
+        .cp-page .cp-dark .cp-card.hl {
+            background: linear-gradient(135deg, #a4f05b, #70d92b 65%, #55b51c);
+            border: 1px solid var(--cp-light-green);
+            box-shadow: 0 12px 35px rgba(112,217,43,.2);
+        }
+
+        .cp-page .cp-dark .cp-card.hl h3,
+        .cp-page .cp-dark .cp-card.hl p,
+        .cp-page .cp-dark .cp-card.hl strong,
+        .cp-page .cp-dark .cp-card.hl span {
+            color: var(--cp-black) !important;
+        }
+
+        .cp-page .cp-tag {
+            display: inline-block;
+            background: var(--cp-black);
+            color: var(--cp-light-green) !important;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .13em;
+            text-transform: uppercase;
+            border-radius: 999px;
+            padding: 7px 12px;
+            margin-bottom: 15px;
+        }
+
+        .cp-page .cp-note {
+            margin-top: 22px;
+            font-size: 12px;
+            line-height: 1.7;
+        }
+
+        .cp-page .cp-light .cp-note {
+            color: #68756e !important;
+        }
+
+        .cp-page .cp-dark .cp-note {
+            color: #aebbb3 !important;
+        }
+
+        /* LOCALIZAÇÃO */
+
+        .cp-page .cp-map {
+            border: 1px solid #d2ddd6;
+            border-radius: 16px;
+            overflow: hidden;
+            background: #e8edeb;
+            box-shadow: 0 15px 40px rgba(16,24,20,.12);
+        }
+
+        .cp-page .cp-map iframe {
+            display: block;
+            width: 100%;
+            height: 440px;
+            border: 0;
+        }
+
+        .cp-page .cp-addr {
+            margin-top: 18px;
+            color: #344139 !important;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        /* MAPA DO CAMPING */
+
+        .cp-page .cp-camp {
+            margin-top: 35px;
+            border: 2px solid var(--cp-green);
+            border-radius: 16px;
+            overflow: hidden;
+            background: var(--cp-black);
+            box-shadow: 0 15px 45px rgba(0,0,0,.25);
+        }
+
+        .cp-page .cp-camp .bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            background: linear-gradient(110deg, #101416, #303a3d);
+            color: white !important;
+            padding: 17px 22px;
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+        }
+
+        .cp-page .cp-camp .bar span {
+            color: var(--cp-light-green) !important;
+        }
+
+        .cp-page .cp-camp iframe {
+            display: block;
+            width: 100%;
+            height: min(82vh, 760px);
+            min-height: 540px;
+            border: 0;
+            background: #f8faf9;
+        }
+
+        /* BOTÕES */
+
+        .cp-page .cp-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 13px;
+            margin-top: 28px;
+        }
+
+        .cp-page .cp-actions .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 12px 22px;
+            border-radius: 7px;
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            text-decoration: none;
+            transition: .25s ease;
+        }
+
+        .cp-page .cp-actions .btn-gold {
+            background: var(--cp-green);
+            color: var(--cp-black) !important;
+            border: 1px solid var(--cp-green);
+        }
+
+        .cp-page .cp-actions .btn-gold:hover {
+            background: var(--cp-light-green);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(112,217,43,.2);
+        }
+
+        .cp-page .cp-actions .btn-dark-outline {
+            border: 1px solid #344139;
+            color: #202629 !important;
+            background: transparent;
+        }
+
+        .cp-page .cp-actions .btn-dark-outline:hover {
+            background: #202629;
+            color: white !important;
+        }
+
+        /* DICAS */
+
+        .cp-page .cp-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+            gap: 14px;
+        }
+
+        .cp-page .cp-list li {
+            position: relative;
+            min-height: 75px;
+            display: flex;
+            align-items: center;
+            padding: 18px 20px 18px 53px;
+            background: white;
+            border: 1px solid #dce4df;
+            border-radius: 11px;
+            color: #344139 !important;
+            font-size: 13px;
+            line-height: 1.7;
+            box-shadow: 0 5px 18px rgba(16,24,20,.04);
+        }
+
+        .cp-page .cp-list li::before {
+            content: "✓";
+            position: absolute;
+            left: 19px;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 23px;
+            height: 23px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: #e9f8df;
+            color: #4b9f20 !important;
+            font-weight: 900;
+        }
+
+        /* RODAPÉ E ÍCONES */
+
+        .cp-page .site-footer {
+            color: white;
+        }
+
+        .cp-page .site-footer h3,
+        .cp-page .site-footer h4,
+        .cp-page .site-footer p,
+        .cp-page .site-footer span,
+        .cp-page .site-footer a {
+            color: white !important;
+        }
+
+        .cp-page .social-icons {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .cp-page .social-icons a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cp-page .social-icons svg {
+            width: 24px;
+            height: 24px;
+            fill: none;
+            stroke: white;
+            stroke-width: 1.8;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .cp-page .social-icons svg .fill {
+            fill: white;
+            stroke: none;
+        }
+
+        .cp-page .social-icons svg .facebook-mark {
+            fill: white !important;
+            stroke: none !important;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media(max-width: 768px) {
+            .cp-page section {
+                padding: 75px 20px;
+            }
+
+            .cp-page .cp-hero {
+                min-height: 540px;
+                padding: 65px 20px 85px;
+            }
+
+            .cp-page .cp-hero img {
+                width: min(290px, 78%);
+            }
+
+            .cp-page .cp-hero p {
+                font-size: 14px;
+            }
+
+            .cp-page .cp-map iframe {
+                height: 350px;
+            }
+
+            .cp-page .cp-camp iframe {
+                min-height: 500px;
+                height: 65vh;
+            }
+
+            .cp-page .cp-head {
+                margin-bottom: 32px;
+            }
+        }
+
+        @media(max-width: 480px) {
+            .cp-page section {
+                padding: 62px 17px;
+            }
+
+            .cp-page .cp-hero {
+                min-height: 500px;
+                padding: 55px 17px 75px;
+            }
+
+            .cp-page .cp-hero h1 {
+                font-size: 58px;
+            }
+
+            .cp-page .cp-hero .cp-eyebrow {
+                font-size: 9px;
+                letter-spacing: .13em;
+            }
+
+            .cp-page .cp-hero-label {
+                font-size: 9px;
+            }
+
+            .cp-page .cp-card {
+                padding: 23px 19px;
+            }
+
+            .cp-page .cp-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 11px;
+            }
+
+            .cp-page .cp-card b {
+                font-size: 29px;
+            }
+
+            .cp-page .cp-card h3 {
+                font-size: 29px;
+            }
+
+            .cp-page .cp-card span {
+                font-size: 11px;
+            }
+
+            .cp-page .cp-card p {
+                font-size: 12px;
+            }
+
+            .cp-page .cp-list {
+                grid-template-columns: 1fr;
+            }
+
+            .cp-page .cp-map iframe {
+                height: 300px;
+            }
+
+            .cp-page .cp-camp iframe {
+                min-height: 450px;
+                height: 65vh;
+            }
+
+            .cp-page .cp-camp .bar {
+                padding: 14px;
+                font-size: 11px;
+            }
+
+            .cp-page .cp-actions {
+                flex-direction: column;
+            }
+
+            .cp-page .cp-actions .btn {
+                width: 100%;
+            }
+        }
+
+        /* CORREÇÃO DE CONTRASTE — SELO DA EDIÇÃO ALPHA */
+        .cp-page .cp-dark .cp-card.hl .cp-tag {
+            background: #101416 !important;
+            color: #a4f05b !important;
+        }
+
+        /* Mantém os textos do cartão Alpha escuros, sem afetar o selo */
+        .cp-page .cp-dark .cp-card.hl h3,
+        .cp-page .cp-dark .cp-card.hl p,
+        .cp-page .cp-dark .cp-card.hl strong {
+            color: #101416 !important;
+        }
+
+
+        /* =====================================================
+           IDENTIDADE VISUAL ESCURA — CAMPORI GRAMADO DA SERRA
+           Fundo preto/grafite com degradê verde, no padrão da
+           página inicial. Regras limitadas a esta página.
+        ===================================================== */
+
+        .cp-page {
+            background: #101416 !important;
+            color: #f7faf8 !important;
+        }
+
+        .cp-page main {
+            background:
+                radial-gradient(ellipse at 15% 18%, rgba(112,217,43,.10), transparent 32%),
+                radial-gradient(ellipse at 88% 58%, rgba(112,217,43,.07), transparent 35%),
+                linear-gradient(145deg, #101416 0%, #202629 42%, #17251b 72%, #101416 100%) !important;
+        }
+
+        /* Todas as seções passam a usar fundo escuro */
+        .cp-page main > section,
+        .cp-page main > section.cp-light,
+        .cp-page main > section.cp-dark {
+            background:
+                radial-gradient(ellipse at 90% 8%, rgba(112,217,43,.075), transparent 34%),
+                linear-gradient(125deg, #101416 0%, #202629 52%, #17251b 100%) !important;
+            color: #f7faf8 !important;
+            border-top: 1px solid rgba(164,240,91,.08);
+        }
+
+        .cp-page main > section:nth-of-type(even) {
+            background:
+                radial-gradient(ellipse at 8% 85%, rgba(112,217,43,.09), transparent 36%),
+                linear-gradient(115deg, #151b1d 0%, #252d30 48%, #142219 100%) !important;
+        }
+
+        /* Títulos, textos e pequenos rótulos */
+        .cp-page .cp-head h2,
+        .cp-page .cp-light .cp-head h2,
+        .cp-page .cp-dark .cp-head h2,
+        .cp-page section h3,
+        .cp-page section h4 {
+            color: #ffffff !important;
+        }
+
+        .cp-page .cp-head p,
+        .cp-page .cp-light .cp-head p,
+        .cp-page .cp-dark .cp-head p,
+        .cp-page section p,
+        .cp-page section li {
+            color: #dce4df !important;
+        }
+
+        .cp-page .cp-eyebrow,
+        .cp-page .cp-light .cp-eyebrow,
+        .cp-page .cp-dark .cp-eyebrow {
+            color: #a4f05b !important;
+        }
+
+        /* Cartões com superfície grafite e texto claro */
+        .cp-page .cp-light .cp-card,
+        .cp-page .cp-dark .cp-card {
+            background: linear-gradient(145deg, rgba(52,59,62,.94), rgba(20,26,28,.98)) !important;
+            border: 1px solid rgba(164,240,91,.18) !important;
+            border-top: 4px solid #70d92b !important;
+            box-shadow: 0 12px 32px rgba(0,0,0,.28) !important;
+        }
+
+        .cp-page .cp-card b,
+        .cp-page .cp-light .cp-card b,
+        .cp-page .cp-dark .cp-card b {
+            color: #a4f05b !important;
+        }
+
+        .cp-page .cp-card h3,
+        .cp-page .cp-light .cp-card h3,
+        .cp-page .cp-dark .cp-card h3 {
+            color: #ffffff !important;
+        }
+
+        .cp-page .cp-card p,
+        .cp-page .cp-card span,
+        .cp-page .cp-light .cp-card p,
+        .cp-page .cp-light .cp-card span,
+        .cp-page .cp-dark .cp-card p,
+        .cp-page .cp-dark .cp-card span {
+            color: #dce4df !important;
+        }
+
+        /* Destaque da edição Alpha: fundo verde, texto preto */
+        .cp-page .cp-dark .cp-card.hl,
+        .cp-page .cp-light .cp-card.hl {
+            background: linear-gradient(135deg, #a4f05b 0%, #70d92b 58%, #55b51c 100%) !important;
+            border: 1px solid #b7ff78 !important;
+            border-top: 4px solid #d0ffad !important;
+            box-shadow: 0 14px 38px rgba(112,217,43,.22) !important;
+        }
+
+        .cp-page .cp-card.hl h3,
+        .cp-page .cp-card.hl p,
+        .cp-page .cp-card.hl strong,
+        .cp-page .cp-card.hl span,
+        .cp-page .cp-card.hl b {
+            color: #101416 !important;
+        }
+
+        .cp-page .cp-card.hl .cp-tag {
+            display: inline-block;
+            background: #101416 !important;
+            color: #a4f05b !important;
+            border: 1px solid rgba(16,20,22,.2);
+        }
+
+        .cp-page .cp-note,
+        .cp-page .cp-light .cp-note,
+        .cp-page .cp-dark .cp-note {
+            color: #b8c3bd !important;
+        }
+
+        /* Endereço e localização */
+        .cp-page .cp-addr,
+        .cp-page .cp-addr strong {
+            color: #e8eee9 !important;
+        }
+
+        .cp-page .cp-map,
+        .cp-page .cp-camp {
+            border-color: #70d92b !important;
+            background: #101416 !important;
+        }
+
+        .cp-page .cp-camp .bar {
+            background: linear-gradient(110deg, #101416, #26372a) !important;
+            color: #ffffff !important;
+        }
+
+        .cp-page .cp-camp .bar span {
+            color: #a4f05b !important;
+        }
+
+        /* Lista de dicas */
+        .cp-page .cp-list li {
+            background: linear-gradient(145deg, #30383a, #171d1f) !important;
+            border: 1px solid rgba(164,240,91,.18) !important;
+            color: #e8eee9 !important;
+            box-shadow: 0 8px 22px rgba(0,0,0,.2) !important;
+        }
+
+        .cp-page .cp-list li::before {
+            background: #70d92b !important;
+            color: #101416 !important;
+        }
+
+        /* Botões: verde com texto escuro, alto contraste */
+        .cp-page .cp-actions .btn-gold,
+        .cp-page .cp-actions .btn-dark-outline {
+            background: linear-gradient(135deg, #a4f05b 0%, #70d92b 60%, #55b51c 100%) !important;
+            color: #101416 !important;
+            border: 1px solid #a4f05b !important;
+            box-shadow: 0 7px 22px rgba(112,217,43,.18);
+        }
+
+        .cp-page .cp-actions .btn-gold:hover,
+        .cp-page .cp-actions .btn-dark-outline:hover {
+            background: linear-gradient(135deg, #c0ff91, #83eb43) !important;
+            color: #101416 !important;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 26px rgba(112,217,43,.30);
+        }
+
+        .cp-page a:focus-visible,
+        .cp-page button:focus-visible {
+            outline: 3px solid #a4f05b !important;
+            outline-offset: 4px;
+        }
+
+        /* Rodapé e pequenos detalhes */
+        .cp-page .site-footer {
+            border-top: 1px solid rgba(112,217,43,.28);
+        }
+
+        @media (max-width: 480px) {
+            .cp-page .cp-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .cp-page .cp-actions .btn {
+                min-height: 50px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="cp-page">
+
+    <!-- CABEÇALHO -->
+    <header>
+        <a class="brand" href="index.html" aria-label="Gramado da Serra - início">
+            <img class="club-logo" src="https://app.desbravai.com.br/api/community/external-clubs/12519/logo" alt="Logo oficial do Clube Gramado da Serra">
+            <span>GRAMADO DA SERRA<small>CLUBE DE DESBRAVADORES</small></span>
+        </a>
+
+        <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav aria-label="Navegação principal">
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="desbravateca.html">Desbravateca</a>
+            <a class="nav-cta" href="https://wa.me/555599553139" target="_blank" rel="noopener">Fale com a diretoria</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <div class="cp-hero">
+
+            <img src="https://files.adventistas.org/downloads_v2/pt/2025/09/01115747/Selo_Campori_PT-480x270.jpeg"
+                 alt="Logo do VI Campori Sul-Americano, Barretos 2027">
+
+            <div class="cp-eyebrow">
+                VI Campori Sul-Americano · Janeiro de 2027
+            </div>
+
+            <h1>
+                Sempre
+                <span>Desbravador</span>
+            </h1>
+
+            <p>
+                O maior encontro de Desbravadores da América do Sul volta ao Parque do Peão, em Barretos (SP). Veja aqui as datas, como chegar e onde o Gramado da Serra vai acampar.
+            </p>
+
+            <div class="cp-hero-label">
+                Edição Alpha · Gramado da Serra
+            </div>
+
+        </div>
+
+        <!-- SOBRE -->
+        <section class="cp-light" id="sobre">
+            <div class="section-wrap">
+
+                <div class="cp-head">
+                    <div class="cp-eyebrow">O evento</div>
+                    <h2>Sobre o Campori de Barretos</h2>
+
+                    <p>
+                        O Campori é o grande acampamento dos Desbravadores: milhares de jovens de vários países reunidos para viver amizade, desafios, fé e missão. O VI Campori Sul-Americano tem o tema “Sempre Desbravador” e acontece em duas edições, Alpha e Ômega.
+                    </p>
+                </div>
+
+                <div class="cp-grid">
+
+                    <div class="cp-card">
+                        <b>~120 mil</b>
+                        <span>participantes esperados no total</span>
+                    </div>
+
+                    <div class="cp-card">
+                        <b>8 países</b>
+                        <span>Argentina, Bolívia, Brasil, Chile, Equador, Paraguai, Peru e Uruguai</span>
+                    </div>
+
+                    <div class="cp-card">
+                        <b>6 dias</b>
+                        <span>de evento em cada edição</span>
+                    </div>
+
+                    <div class="cp-card">
+                        <b>Pr. Jeferson Silva</b>
+                        <span>diretor do Campori</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- DATAS -->
+        <section class="cp-dark" id="datas">
+            <div class="section-wrap">
+
+                <div class="cp-head">
+                    <div class="cp-eyebrow">Calendário</div>
+                    <h2>Datas das edições</h2>
+                </div>
+
+                <div class="cp-grid" style="grid-template-columns:repeat(auto-fit,minmax(270px,1fr))">
+
+                    <div class="cp-card hl">
+                        <span class="cp-tag">Edição do Gramado da Serra</span>
+                        <h3>Edição Alpha</h3>
+                        <p><strong>5 a 10 de janeiro de 2027</strong></p>
+                        <p>Investidura: sexta-feira, 8 de janeiro.</p>
+                    </div>
+
+                    <div class="cp-card">
+                        <h3>Edição Ômega</h3>
+                        <p><strong>12 a 17 de janeiro de 2027</strong></p>
+                        <p>Investidura: sexta-feira, 15 de janeiro.</p>
+                    </div>
+
+                </div>
+
+                <p class="cp-note">
+                    As datas podem sofrer pequenos ajustes conforme a organização. Confira sempre os boletins oficiais da Divisão Sul-Americana.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- LOCALIZAÇÃO -->
+        <section class="cp-light" id="local">
+            <div class="section-wrap">
+
+                <div class="cp-head">
+                    <div class="cp-eyebrow">Como chegar</div>
+                    <h2>Localização</h2>
+
+                    <p>
+                        O Campori acontece no Parque do Peão, em Barretos, interior de São Paulo, o mesmo local do Campori de 2019. É um complexo com mais de 2 milhões de m², preparado para grandes eventos.
+                    </p>
+                </div>
+
+                <div class="cp-map">
+                    <iframe
+                        title="Mapa do Parque do Peão, Barretos/SP"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps?q=Parque+do+Pe%C3%A3o+Barretos+SP&amp;output=embed">
+                    </iframe>
+                </div>
+
+                <p class="cp-addr">
+                    <strong>Endereço:</strong> Parque do Peão, Rodovia Brigadeiro Faria Lima, km 428 · Barretos/SP
+                </p>
+
+                <div class="cp-actions">
+                    <a class="btn btn-gold"
+                       href="https://www.google.com/maps/search/?api=1&amp;query=Parque+do+Pe%C3%A3o+Barretos+SP"
+                       target="_blank" rel="noopener">
+                        Abrir no Google Maps
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CAMPING -->
+        <section class="cp-dark" id="camping">
+            <div class="section-wrap">
+
+                <div class="cp-head">
+                    <div class="cp-eyebrow">Onde vamos ficar</div>
+                    <h2>Nossa área de acampamento</h2>
+
+                    <p>
+                        Este é o lote do Gramado da Serra no camping do Parque do Peão. O mapa já abre destacando a nossa área. Você pode arrastar, aproximar e conhecer a vizinhança.
+                    </p>
+                </div>
+
+                <div class="cp-grid">
+
+                    <div class="cp-card">
+                        <b>ANRS - 47</b>
+                        <span>código do nosso lote</span>
+                    </div>
+
+                    <div class="cp-card">
+                        <b>40</b>
+                        <span>inscritos do clube</span>
+                    </div>
+
+                    <div class="cp-card">
+                        <b>228 m²</b>
+                        <span>área do lote</span>
+                    </div>
+
+                    <div class="cp-card">
+                        <b>9,0 × 25,2 m</b>
+                        <span>medidas do lote</span>
+                    </div>
+
+                </div>
+
+                <div class="cp-camp">
+
+                    <div class="bar">
+                        <span>Mapa do camping</span>
+                        Edição Alpha · União Sul-Brasileira
+                    </div>
+
+                    <iframe
+                        title="Mapa do camping com a área do Gramado da Serra"
+                        loading="lazy"
+                        src="camping-campori.html#anrs-47">
+                    </iframe>
+
+                </div>
+
+                <div class="cp-actions">
+                    <a class="btn btn-gold"
+                       href="camping-campori.html#anrs-47"
+                       target="_blank" rel="noopener">
+                        Abrir o mapa em tela cheia
+                    </a>
+                </div>
+
+                <p class="cp-note">
+                    Dados do mapa oficial do camping da União Sul-Brasileira. Medidas e posição podem sofrer ajustes da organização.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- DICAS -->
+        <section class="cp-light" id="dicas">
+            <div class="section-wrap">
+
+                <div class="cp-head">
+                    <div class="cp-eyebrow">Para ir preparado</div>
+                    <h2>Dicas rápidas</h2>
+                </div>
+
+                <ul class="cp-list">
+                    <li>Em janeiro o calor em Barretos pode chegar a 30–40 °C, com pancadas fortes de chuva. Leve capa de chuva, boné e protetor solar.</li>
+                    <li>Garrafa de água e hidratação constante durante todo o dia.</li>
+                    <li>Calçado confortável e fechado: o parque é grande e se anda muito.</li>
+                    <li>Uniforme completo e lenço, conforme o manual de orientações.</li>
+                    <li>Documentos e ficha de saúde de cada desbravador sempre à mão.</li>
+                    <li>Repelente e itens de higiene pessoal.</li>
+                </ul>
+
+                <p class="cp-note">
+                    Sugestões gerais do clube. A lista oficial de itens e regras está no Manual de Orientações do Campori.
+                </p>
+
+                <div class="cp-actions">
+                    <a class="btn btn-gold" href="index.html">
+                        ← Voltar ao site do clube
+                    </a>
+
+                    <a class="btn btn-dark-outline"
+                       href="https://wa.me/555599553139"
+                       target="_blank" rel="noopener">
+                        Falar com a diretoria
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="site-footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h3>GRAMADO DA SERRA</h3>
+                <span>CLUBE DE DESBRAVADORES</span>
+
+                <p>
+                    Unidos por um propósito, guiados por Deus
+                    e sempre prontos para servir.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <a href="index.html">Início</a>
+                <a href="sobre.html">Sobre</a>
+                <a href="galeria.html">Galeria</a>
+                <a href="desbravateca.html">Desbravateca</a>
+            </div>
+
+            <div class="footer-social">
+                <h4>Acompanhe o clube</h4>
+
+                <div class="social-icons">
+
+                    <a href="https://www.instagram.com/gramadodaserraoficial/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="Instagram">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1" class="fill"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://www.facebook.com/share/1DGgiWMqYZ/?mibextid=wwXIfr"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path class="facebook-mark" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.6V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.2v3h2.8v8h3.5z"/>
+                        </svg>
+                    </a>
+
+                    <a href="https://wa.me/555599553139"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/>
+                            <path d="M9 8.5c.5 3 2 4.5 5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2Z"/>
+                        </svg>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Clube Gramado da Serra. Todos os direitos reservados.</p>
+            <p>Desenvolvido por <strong>João Batista</strong> · 2026</p>
+        </div>
+
+    </footer>
+
+</div>
+
+<script src="js/script.js" defer></script>
+
+</body>
+</html>
