@@ -3154,3 +3154,125 @@ footer a:hover::after {
         visibility: visible;
     }
 }
+
+/* =====================================
+   DESBRAVATECA - VISUAL FINAL DAS CAPAS
+===================================== */
+
+/* Remove o cartão branco */
+.material-card {
+    background: transparent !important;
+    box-shadow: none !important;
+    border: none !important;
+    overflow: visible !important;
+}
+
+/* Área exclusiva da capa */
+.material-cover-wrap {
+    position: relative !important;
+    display: block;
+    width: 100%;
+    overflow: visible;
+    isolation: isolate;
+    border-radius: 8px;
+    box-shadow: none;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Imagem da capa */
+.material-cover-wrap .material-cover {
+    display: block;
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 1;
+    border-radius: 8px;
+}
+
+/* Sombra somente embaixo da capa */
+.material-cover-wrap::after {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 30%;
+    border-radius: 0 0 8px 8px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(0, 0, 0, 0.08) 35%,
+        rgba(0, 0, 0, 0.55)
+    );
+    pointer-events: none;
+}
+
+/* Painel dos botões */
+.material-actions-overlay {
+    position: absolute !important;
+    inset: 0;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+    background: transparent !important;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+/* Botões */
+.material-actions-overlay a {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    padding: 11px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    border-radius: 8px;
+    color: white !important;
+    background: rgba(5, 18, 30, 0.88) !important;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.material-actions-overlay a:hover {
+    background: #167a3c !important;
+    transform: translateY(-2px);
+}
+
+/* PC: neon verde ao passar o mouse */
+@media (hover: hover) and (pointer: fine) {
+    .material-card.has-pdf:hover .material-cover-wrap {
+        box-shadow:
+            0 0 4px #39ff14,
+            0 0 10px rgba(57, 255, 20, 0.9),
+            0 0 22px rgba(57, 255, 20, 0.65);
+    }
+
+    .material-card.has-pdf:hover .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* Celular: neon e botões ao tocar */
+@media (hover: none) {
+    .material-card.is-open .material-cover-wrap {
+        box-shadow:
+            0 0 4px #39ff14,
+            0 0 10px rgba(57, 255, 20, 0.9),
+            0 0 22px rgba(57, 255, 20, 0.65);
+    }
+
+    .material-card.is-open .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
