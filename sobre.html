@@ -17,60 +17,360 @@
 
     <style>
 
-/* CORREÇÃO DE CONTRASTE — PÁGINA SOBRE */
+/* =========================================
+   PÁGINA SOBRE — GRAMADO DA SERRA
+   Organização, identidade e contraste
+========================================= */
+
 main.sobre-page {
     background: #080d19 !important;
     color: #edf0f7 !important;
+    overflow: hidden;
 }
 
-.sobre-page .historia-section,
-.sobre-page .diretoria-section,
-.sobre-page .trajetoria-section {
-    background: #0c1422 !important;
-    color: #edf0f7 !important;
+.sobre-page section {
+    position: relative;
+    padding: 85px 8%;
+    box-sizing: border-box;
 }
+
+.sobre-page .sobre-intro {
+    max-width: 850px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.sobre-page .section-tag {
+    display: inline-block;
+    color: #80d49a !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.sobre-page section h2 {
+    color: #ffffff !important;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(32px, 5vw, 48px);
+    line-height: 1.1;
+    margin: 0 0 20px;
+}
+
+.sobre-page section p {
+    color: #b8c2d2 !important;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ABERTURA */
+
+.sobre-page > .hero {
+    min-height: 490px;
+    padding: 100px 8%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(5, 17, 12, .96), rgba(8, 35, 22, .78)),
+        linear-gradient(135deg, #102b1c, #174b2b) !important;
+    color: #ffffff !important;
+}
+
+.sobre-page .hero-inner {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.sobre-page .eyebrow {
+    color: #a5e6b5 !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.sobre-page .hero h1 {
+    color: #ffffff !important;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(48px, 7vw, 76px);
+    line-height: 1.02;
+    margin: 0 0 22px;
+    max-width: 750px;
+}
+
+.sobre-page .hero h1 span {
+    color: #8cdaa2 !important;
+}
+
+.sobre-page .hero p {
+    color: #e0e9e2 !important;
+    font-size: 18px;
+    max-width: 600px;
+}
+
+/* HISTÓRIA */
+
+.sobre-page .historia-section,
+.sobre-page .trajetoria-section,
+.sobre-page .diretoria-section {
+    background: #0d1726 !important;
+}
+
+.sobre-page .historia-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.4fr .8fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.sobre-page .historia-texto p {
+    margin: 0 0 20px;
+}
+
+.sobre-page .historia-destaque {
+    padding: 38px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #174b2b, #0e3020) !important;
+    border: 1px solid rgba(142, 218, 162, .25);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .2);
+}
+
+.sobre-page .historia-destaque strong {
+    display: block;
+    color: #a5e6b5 !important;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 65px;
+    line-height: 1;
+    margin-bottom: 15px;
+}
+
+.sobre-page .historia-destaque h3 {
+    color: #ffffff !important;
+    font-size: 22px;
+    margin: 0 0 12px;
+}
+
+.sobre-page .historia-destaque p {
+    color: #d5e6d9 !important;
+    margin: 0;
+}
+
+/* IDENTIDADE DO NOME */
 
 .sobre-page .nome-section,
 .sobre-page .atividades-section {
     background: #080d19 !important;
-    color: #edf0f7 !important;
 }
 
-.sobre-page .sobre-intro h2,
-.sobre-page section h2 {
-    color: #edf0f7 !important;
+.sobre-page .nome-box {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 35px 40px;
+    border-left: 4px solid #55a875;
+    border-radius: 0 14px 14px 0;
+    background: #111d2d !important;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, .15);
 }
 
-.sobre-page .sobre-intro p,
-.sobre-page section p {
-    color: #b8c2d2 !important;
+.sobre-page .nome-box p {
+    margin: 0 0 16px;
 }
 
-.sobre-page .historia-destaque,
-.sobre-page .nome-box,
-.sobre-page .info-card,
-.sobre-page .diretoria-card {
-    color: #edf0f7 !important;
+.sobre-page .nome-box p:last-child {
+    margin-bottom: 0;
 }
 
-.sobre-page .historia-destaque p,
-.sobre-page .nome-box p,
-.sobre-page .info-card p {
-    color: #b8c2d2 !important;
+.sobre-page .nome-box strong {
+    color: #91dba7 !important;
 }
 
-.sobre-page .historia-destaque h3,
+/* TRAJETÓRIA E ATIVIDADES */
+
+.sobre-page .trajetoria-grid,
+.sobre-page .atividades-grid {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.sobre-page .info-card {
+    padding: 30px 26px;
+    border-radius: 16px;
+    background: #111d2d !important;
+    border: 1px solid rgba(174, 194, 220, .12);
+    transition: transform .25s ease, border-color .25s ease;
+}
+
+.sobre-page .info-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(128, 212, 154, .5);
+}
+
+.sobre-page .card-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(76, 160, 105, .16);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
 .sobre-page .info-card h3 {
     color: #ffffff !important;
+    font-size: 19px;
+    margin: 0 0 12px;
 }
 
+.sobre-page .info-card p {
+    color: #b8c2d2 !important;
+    font-size: 14px;
+    line-height: 1.75;
+    margin: 0;
+}
+
+/* DIRETORIA */
+
+.sobre-page .diretoria-grid {
+    max-width: 1050px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.sobre-page .diretoria-card {
+    padding: 25px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    border-radius: 14px;
+    background: #111d2d !important;
+    border: 1px solid rgba(174, 194, 220, .12);
+    border-left: 4px solid #55a875;
+}
+
+.sobre-page .diretoria-card span {
+    color: #8cdaa2 !important;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.sobre-page .diretoria-card strong {
+    color: #ffffff !important;
+    font-size: 18px;
+}
+
+/* ENCERRAMENTO */
+
 .sobre-page .final-section {
+    padding: 90px 8%;
     background: linear-gradient(120deg, #07100b, #174b2b, #08120c) !important;
+    text-align: center;
+}
+
+.sobre-page .final-section .sobre-intro {
+    margin-bottom: 0;
 }
 
 .sobre-page .final-section h2,
 .sobre-page .final-section p {
     color: #ffffff !important;
+}
+
+.sobre-page .final-section p {
+    max-width: 680px;
+    margin: 0 auto 28px;
+    color: #dce9df !important;
+}
+
+.sobre-page .final-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 28px;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #174b2b !important;
+    font-weight: 800;
+    text-decoration: none;
+    transition: .2s ease;
+}
+
+.sobre-page .final-link:hover {
+    background: #a5e6b5;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 800px) {
+    .sobre-page .historia-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .sobre-page .trajetoria-grid,
+    .sobre-page .atividades-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .sobre-page section {
+        padding: 65px 6%;
+    }
+
+    .sobre-page > .hero {
+        min-height: 420px;
+        padding: 75px 6%;
+    }
+
+    .sobre-page .hero h1 {
+        font-size: 48px;
+    }
+
+    .sobre-page .hero p {
+        font-size: 15px;
+    }
+
+    .sobre-page .sobre-intro {
+        margin-bottom: 30px;
+    }
+
+    .sobre-page section h2 {
+        font-size: 34px;
+    }
+
+    .sobre-page .trajetoria-grid,
+    .sobre-page .atividades-grid,
+    .sobre-page .diretoria-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-page .historia-destaque {
+        padding: 28px;
+    }
+
+    .sobre-page .nome-box {
+        padding: 25px 22px;
+    }
+
+    .sobre-page .info-card {
+        padding: 25px 22px;
+    }
 }
 
     </style>
