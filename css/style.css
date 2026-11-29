@@ -2123,3 +2123,622 @@ body.saindo {
 .contact .contact-text .eyebrow {
     color: #287a43 !important;
 }
+/* =====================================================
+   IDENTIDADE VISUAL OFICIAL — GRAMADO DA SERRA
+   Inspirada na camiseta: grafite, preto, verde-limão e branco
+   ===================================================== */
+
+:root {
+    --navy: #171b1d;
+    --blue: #70d92b;
+    --red: #70d92b;
+    --gold: #a4f05b;
+    --ink: #202629;
+    --muted: #657078;
+    --paper: #f2f4f3;
+    --white: #ffffff;
+
+    --shirt-black: #101416;
+    --shirt-graphite: #202629;
+    --shirt-mid: #343b3e;
+    --shirt-green: #70d92b;
+    --shirt-green-light: #a4f05b;
+    --shirt-white: #f7faf8;
+}
+
+/* FUNDO GERAL */
+body {
+    background: #f1f3f2;
+    color: #202629;
+}
+
+/* BARRA SUPERIOR */
+.topline,
+.hero:after {
+    background: linear-gradient(
+        90deg,
+        #101416 0%,
+        #343b3e 28%,
+        #70d92b 52%,
+        #a4f05b 72%,
+        #101416 100%
+    ) !important;
+}
+
+/* CABEÇALHO */
+header {
+    background: linear-gradient(
+        105deg,
+        #101416 0%,
+        #202629 48%,
+        #343b3e 78%,
+        #151a1c 100%
+    ) !important;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(112, 217, 43, .35);
+    box-shadow: 0 8px 28px rgba(0, 0, 0, .28);
+}
+
+.brand,
+.brand small,
+nav,
+nav a,
+.menu-toggle {
+    color: #ffffff !important;
+}
+
+.brand-mark {
+    border-color: #70d92b !important;
+    color: #a4f05b !important;
+}
+
+nav a:hover,
+nav a.active {
+    color: #a4f05b !important;
+}
+
+nav a.active::after {
+    background: #70d92b !important;
+    box-shadow: 0 2px 10px rgba(112, 217, 43, .55) !important;
+}
+
+.nav-cta {
+    border-color: rgba(164, 240, 91, .65) !important;
+    color: #ffffff !important;
+}
+
+.nav-cta:hover {
+    background: rgba(112, 217, 43, .14) !important;
+}
+
+/* BANNER PRINCIPAL */
+.hero {
+    background-image:
+        linear-gradient(
+            100deg,
+            rgba(10, 14, 16, .96) 0%,
+            rgba(23, 29, 32, .84) 43%,
+            rgba(25, 35, 28, .34) 100%
+        ),
+        url('../img/capa.jpg') !important;
+}
+
+.hero .eyebrow,
+.hero-note {
+    color: #c8f5a5 !important;
+}
+
+.hero .eyebrow:before {
+    background: #70d92b !important;
+}
+
+h1 span {
+    color: #a4f05b !important;
+}
+
+/* BOTÕES */
+.btn-gold {
+    background: linear-gradient(
+        135deg,
+        #a4f05b 0%,
+        #70d92b 55%,
+        #55b51c 100%
+    ) !important;
+    color: #151b17 !important;
+    box-shadow: 0 7px 22px rgba(112, 217, 43, .20);
+}
+
+.btn-gold:hover {
+    background: linear-gradient(135deg, #b7ff78, #70d92b) !important;
+    color: #101416 !important;
+    box-shadow: 0 9px 26px rgba(112, 217, 43, .32);
+}
+
+.btn-outline {
+    border-color: rgba(255,255,255,.72) !important;
+    color: #ffffff !important;
+}
+
+/* ESTATÍSTICAS */
+.stats {
+    background: linear-gradient(
+        110deg,
+        #101416 0%,
+        #202629 42%,
+        #343b3e 72%,
+        #151a1c 100%
+    ) !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    color: #ffffff !important;
+}
+
+.stats > div,
+.stats .stat-item {
+    background: rgba(255,255,255,.055) !important;
+    border: 1px solid rgba(255,255,255,.10) !important;
+    color: #ffffff !important;
+}
+
+.stats strong,
+.stats .number {
+    color: #a4f05b !important;
+}
+
+.stats span,
+.stats p,
+.stats small {
+    color: #e0e6e2 !important;
+}
+
+/* SEÇÕES CLARAS */
+section:has(.history-grid),
+section:has(.activities-grid),
+section:has(.team-grid),
+.albums-section,
+.library-section {
+    background: linear-gradient(
+        135deg,
+        #f5f7f6 0%,
+        #e8edeb 52%,
+        #f8faf9 100%
+    ) !important;
+    color: #202629 !important;
+}
+
+.section-head h2,
+.history-copy h3,
+.activity h3,
+.contact-text h3,
+.library-intro h2,
+.material-category > h2 {
+    color: #202629 !important;
+}
+
+.section-head p,
+.history-copy p,
+.contact-text p,
+.library-intro p {
+    color: #59656a !important;
+}
+
+.section-head .eyebrow,
+.albums-section .eyebrow,
+.library-section .eyebrow {
+    color: #4b9f20 !important;
+}
+
+.section-head .eyebrow:before,
+.albums-section .eyebrow:before,
+.library-section .eyebrow:before {
+    background: #70d92b !important;
+}
+
+/* HISTÓRIA */
+.history-art {
+    background: linear-gradient(
+        135deg,
+        #101416 0%,
+        #252d30 52%,
+        #3b4742 100%
+    ) !important;
+}
+
+.history-art .year {
+    color: #a4f05b !important;
+}
+
+.history-art:after {
+    border-color: rgba(112, 217, 43, .38) !important;
+}
+
+.history-copy .highlight {
+    background: #e8f5df !important;
+    border-left-color: #70d92b !important;
+    color: #263329 !important;
+}
+
+/* VALORES E PROPÓSITO */
+.values,
+.purpose {
+    background: linear-gradient(
+        118deg,
+        #101416 0%,
+        #202629 32%,
+        #343b3e 62%,
+        #1b2a20 82%,
+        #101416 100%
+    ) !important;
+    color: #ffffff !important;
+}
+
+.values .section-head h2,
+.purpose .section-head h2,
+.values h3,
+.purpose h3,
+.purpose-quote {
+    color: #ffffff !important;
+}
+
+.values .section-head p,
+.purpose .section-head p,
+.values p,
+.purpose p {
+    color: #d9e1dc !important;
+}
+
+.purpose-quote span {
+    color: #a4f05b !important;
+}
+
+.purpose:before {
+    border-color: rgba(112, 217, 43, .18) !important;
+    box-shadow:
+        0 0 0 45px rgba(112, 217, 43, .06),
+        0 0 0 90px rgba(112, 217, 43, .035) !important;
+}
+
+/* CARTÕES */
+.value,
+.activity,
+.person,
+.album-card,
+.library-card {
+    background: linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #edf1ef 100%
+    ) !important;
+    color: #202629 !important;
+    border-color: #d8dfdb !important;
+    box-shadow: 0 8px 24px rgba(16, 24, 20, .08);
+}
+
+.value {
+    border-top-color: var(--value) !important;
+}
+
+.activity:hover,
+.album-card:hover,
+.library-card:hover {
+    box-shadow: 0 15px 32px rgba(16, 24, 20, .15);
+}
+
+.value h3,
+.activity h3,
+.person h3,
+.album-info h3,
+.library-card h3 {
+    color: #202629 !important;
+}
+
+.value p,
+.activity p,
+.person p,
+.album-info p,
+.library-card p {
+    color: #5b6661 !important;
+}
+
+.person {
+    border-bottom: 3px solid #70d92b !important;
+}
+
+.person .initial {
+    background: linear-gradient(135deg, #202629, #3b4548) !important;
+    color: #a4f05b !important;
+}
+
+.activity .icon,
+.library-icon {
+    background: linear-gradient(
+        135deg,
+        #e4f8d8,
+        #c9efa9
+    ) !important;
+    color: #347d16 !important;
+}
+
+/* CONTATO */
+.contact {
+    background: linear-gradient(
+        135deg,
+        #edf1ef 0%,
+        #f8faf9 52%,
+        #e4eae7 100%
+    ) !important;
+    color: #202629 !important;
+}
+
+.contact-card {
+    background: linear-gradient(
+        135deg,
+        #101416 0%,
+        #252d30 48%,
+        #344039 100%
+    ) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(112, 217, 43, .22) !important;
+    border-radius: 14px;
+    box-shadow: 0 14px 34px rgba(0,0,0,.20);
+}
+
+.contact-card h3,
+.contact-card .contact-row strong {
+    color: #ffffff !important;
+}
+
+.contact-card .contact-row {
+    border-bottom-color: rgba(255,255,255,.16) !important;
+}
+
+.contact-card .contact-row small {
+    color: #b7e99b !important;
+}
+
+.contact .contact-text h3 {
+    color: #202629 !important;
+}
+
+.contact .contact-text p {
+    color: #59656a !important;
+}
+
+.contact .contact-text .eyebrow {
+    color: #4b9f20 !important;
+}
+
+/* GALERIA E DESBRAVATECA */
+.albums-section h2,
+.albums-section h3,
+.albums-section p,
+.library-section h2,
+.library-section h3,
+.library-section p,
+.material-category > h2,
+.material-card h3 {
+    color: #202629 !important;
+}
+
+.album-cover {
+    background: linear-gradient(
+        135deg,
+        #101416,
+        #343b3e 58%,
+        #4d7b36
+    ) !important;
+}
+
+.album-card {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.library-card {
+    border-radius: 12px;
+}
+
+.library-card:hover {
+    border-color: #70d92b !important;
+}
+
+.library-icon {
+    border: 1px solid rgba(112, 217, 43, .25);
+}
+
+.material-category > h2 {
+    border-bottom-color: #cbd5cf !important;
+}
+
+.material-card {
+    color: #202629 !important;
+}
+
+.material-card p {
+    color: #657078 !important;
+}
+
+/* CONTAGEM REGRESSIVA */
+.contagem-campori {
+    background: linear-gradient(
+        115deg,
+        #101416 0%,
+        #202629 38%,
+        #343b3e 70%,
+        #17251b 100%
+    ) !important;
+    color: #ffffff !important;
+}
+
+.contagem-campori h2,
+.contagem-campori p {
+    color: #ffffff !important;
+}
+
+.contagem-campori .eyebrow {
+    color: #a4f05b !important;
+}
+
+.contagem-campori .eyebrow:before {
+    background: #70d92b !important;
+}
+
+.contador div {
+    background: linear-gradient(
+        145deg,
+        #30383a,
+        #1a2022
+    ) !important;
+    border: 1px solid rgba(164, 240, 91, .30) !important;
+    border-radius: 12px;
+    box-shadow: 0 8px 22px rgba(0,0,0,.20);
+}
+
+.contador span {
+    color: #a4f05b !important;
+}
+
+.contador small {
+    color: #e0e6e2 !important;
+}
+
+/* RODAPÉ */
+.site-footer,
+footer {
+    background: linear-gradient(
+        110deg,
+        #0b0f11 0%,
+        #1b2225 48%,
+        #303a3c 78%,
+        #101416 100%
+    ) !important;
+    color: #dce3df !important;
+    border-top: 1px solid rgba(112, 217, 43, .25);
+}
+
+.site-footer h3,
+.site-footer h4,
+.site-footer strong,
+footer strong {
+    color: #ffffff !important;
+}
+
+.site-footer p,
+.site-footer a {
+    color: #c4ceca !important;
+}
+
+.site-footer a:hover {
+    color: #a4f05b !important;
+}
+
+.social-icons a {
+    background: linear-gradient(
+        135deg,
+        #70d92b,
+        #4b9f20
+    ) !important;
+    color: #101416 !important;
+}
+
+/* MENU NO CELULAR */
+@media (max-width: 768px) {
+    header nav {
+        background: linear-gradient(
+            145deg,
+            #202629 0%,
+            #101416 72%,
+            #26372a 100%
+        ) !important;
+        border: 1px solid rgba(112, 217, 43, .22);
+        box-shadow: 0 12px 28px rgba(0,0,0,.30);
+    }
+
+    header nav a {
+        color: #ffffff !important;
+    }
+
+    header nav a:hover,
+    header nav a.active {
+        color: #a4f05b !important;
+    }
+
+    .menu-toggle {
+        color: #a4f05b !important;
+    }
+}
+
+/* MODAL DA DESBRAVATECA */
+.material-modal-dialog {
+    background: linear-gradient(
+        145deg,
+        #252d30,
+        #101416
+    ) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(112, 217, 43, .25);
+}
+
+.material-modal-dialog h2,
+.material-modal-dialog p {
+    color: #ffffff !important;
+}
+
+.modal-actions a {
+    background: linear-gradient(
+        135deg,
+        #a4f05b,
+        #70d92b
+    ) !important;
+    color: #101416 !important;
+}
+
+.modal-actions a:last-child {
+    background: #e7ece9 !important;
+    color: #202629 !important;
+}
+
+.modal-close {
+    color: #ffffff !important;
+}
+
+/* FUNDO DAS PÁGINAS */
+main {
+    background: linear-gradient(
+        180deg,
+        #f1f3f2 0%,
+        #e9eeeb 48%,
+        #f5f7f6 100%
+    ) !important;
+}
+
+/* BANNERS DAS PÁGINAS SOBRE E GALERIA */
+body:has(nav a.active[href="sobre.html"]) .hero,
+body:has(nav a.active[href="galeria.html"]) .hero {
+    background: linear-gradient(
+        115deg,
+        #101416 0%,
+        #202629 42%,
+        #343b3e 72%,
+        #18251b 100%
+    ) !important;
+    color: #ffffff !important;
+}
+
+body:has(nav a.active[href="sobre.html"]) .hero h1,
+body:has(nav a.active[href="sobre.html"]) .hero p,
+body:has(nav a.active[href="galeria.html"]) .hero h1,
+body:has(nav a.active[href="galeria.html"]) .hero p {
+    color: #ffffff !important;
+}
+
+/* ACESSIBILIDADE */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
