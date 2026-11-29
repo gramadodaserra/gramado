@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#174b2b">
+    <meta name="description" content="Conheça a história, a trajetória e o trabalho do Clube de Desbravadores Gramado da Serra, de Miraguaí/RS.">
     <title>Sobre | Clube Gramado da Serra</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -13,6 +14,216 @@
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .sobre-page {
+            background: #080d19;
+            color: #edf0f7;
+        }
+
+        .sobre-page section {
+            padding: 85px 8%;
+        }
+
+        .sobre-page .sobre-intro {
+            max-width: 850px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .sobre-page .section-tag {
+            color: #70c58a;
+            text-transform: uppercase;
+            font-size: .8rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            margin-bottom: 14px;
+        }
+
+        .sobre-page h2 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: clamp(2.3rem, 5vw, 3.6rem);
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .sobre-page p {
+            color: #b8c2d2;
+            line-height: 1.85;
+            font-size: 1.02rem;
+        }
+
+        .sobre-page .historia-section {
+            background: #0c1422;
+        }
+
+        .sobre-page .historia-grid {
+            max-width: 1100px;
+            margin: 45px auto 0;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+            align-items: center;
+        }
+
+        .sobre-page .historia-texto {
+            padding: 30px;
+            border-left: 3px solid #3b9b5b;
+        }
+
+        .sobre-page .historia-destaque {
+            background: linear-gradient(145deg, #183b29, #101c19);
+            padding: 35px;
+            border-radius: 16px;
+            border: 1px solid #315d40;
+        }
+
+        .sobre-page .historia-destaque strong {
+            display: block;
+            color: #83d99b;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 3.5rem;
+            line-height: 1;
+            margin-bottom: 12px;
+        }
+
+        .sobre-page .nome-section {
+            background: #080d19;
+        }
+
+        .sobre-page .nome-box {
+            max-width: 1000px;
+            margin: 35px auto 0;
+            padding: 35px;
+            background: linear-gradient(120deg, #142c20, #101827);
+            border: 1px solid #294b35;
+            border-radius: 16px;
+        }
+
+        .sobre-page .trajetoria-section {
+            background: #0c1422;
+        }
+
+        .sobre-page .trajetoria-grid,
+        .sobre-page .atividades-grid,
+        .sobre-page .diretoria-grid {
+            max-width: 1100px;
+            margin: 40px auto 0;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .sobre-page .info-card {
+            background: #111d2c;
+            border: 1px solid #25364a;
+            border-radius: 14px;
+            padding: 27px;
+            transition: .25s;
+        }
+
+        .sobre-page .info-card:hover {
+            transform: translateY(-5px);
+            border-color: #45965d;
+        }
+
+        .sobre-page .info-card .card-icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+        }
+
+        .sobre-page .info-card h3 {
+            color: #f2f5fa;
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .sobre-page .atividades-section {
+            background: #080d19;
+        }
+
+        .sobre-page .diretoria-section {
+            background: #0c1422;
+        }
+
+        .sobre-page .diretoria-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .sobre-page .diretoria-card {
+            background: #111d2c;
+            padding: 24px;
+            border-radius: 12px;
+            border: 1px solid #25364a;
+        }
+
+        .sobre-page .diretoria-card span {
+            display: block;
+            color: #77ca8d;
+            font-size: .78rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 7px;
+        }
+
+        .sobre-page .diretoria-card strong {
+            font-size: 1.08rem;
+            color: #f2f5fa;
+        }
+
+        .sobre-page .final-section {
+            text-align: center;
+            background: linear-gradient(120deg, #07100b, #174b2b, #08120c);
+        }
+
+        .sobre-page .final-section .sobre-intro {
+            max-width: 750px;
+        }
+
+        .sobre-page .final-section h2 {
+            color: white;
+        }
+
+        .sobre-page .final-section p {
+            color: #e0eee4;
+        }
+
+        .sobre-page .final-link {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 28px;
+            border-radius: 8px;
+            background: #f2f7f2;
+            color: #174b2b;
+            text-decoration: none;
+            font-weight: 700;
+            transition: .2s;
+        }
+
+        .sobre-page .final-link:hover {
+            transform: translateY(-3px);
+            background: white;
+        }
+
+        @media (max-width: 800px) {
+            .sobre-page section {
+                padding: 65px 6%;
+            }
+
+            .sobre-page .historia-grid,
+            .sobre-page .trajetoria-grid,
+            .sobre-page .atividades-grid,
+            .sobre-page .diretoria-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .sobre-page .historia-texto {
+                padding: 15px;
+            }
+        }
+    </style>
 </head>
 
 <body>
@@ -33,24 +244,244 @@
         <a href="ideias.html">Ideais</a>
         <a href="galeria.html">Galeria</a>
         <a href="desbravateca.html">Desbravateca</a>
-        <a class="nav-cta" href="https://wa.me/555599553139" target="_blank">Fale com a diretoria</a>
+        <a class="nav-cta" href="https://wa.me/555599553139" target="_blank" rel="noopener noreferrer">Fale com a diretoria</a>
     </nav>
 </header>
 
-<main>
+<main class="sobre-page">
+
     <section class="hero" id="inicio">
         <div class="hero-inner">
-            <div class="eyebrow">Miraguaí · Rio Grande do Sul</div>
-            <h1>Conheça o<br><span>Gramado da Serra.</span></h1>
-            <p>Uma história de fé, amizade, aventura e serviço.</p>
+            <div class="eyebrow">Miraguaí · Rio Grande do Sul · Desde 1988</div>
+            <h1>Uma história de<br><span>fé, coragem e serviço.</span></h1>
+            <p>Há gerações formando vidas, construindo amizades e levando esperança.</p>
         </div>
     </section>
 
-<section id="historia">
-    <h2>Nossa história</h2>
+    <section class="historia-section" id="historia">
+        <div class="sobre-intro">
+            <div class="section-tag">Nossa trajetória</div>
+            <h2>Uma história construída por gerações</h2>
+            <p>
+                O Clube de Desbravadores Gramado da Serra faz parte da história
+                de Miraguaí, no Rio Grande do Sul. Desde sua fundação, carrega
+                um propósito que vai muito além de reuniões e atividades:
+                contribuir para a formação de crianças e adolescentes,
+                aproximando-os de Deus e ensinando valores para a vida.
+            </p>
+        </div>
 
-    <p>Em breve, vamos contar a história do Clube Gramado da Serra.</p>
-</section>
+        <div class="historia-grid">
+            <div class="historia-texto">
+                <p>
+                    Nossa história começou em 4 de dezembro de 1988, quando
+                    Roberto Braga deu os primeiros passos para a fundação
+                    do clube, tornando-se também seu primeiro diretor.
+                </p>
+                <p>
+                    Desde então, muitas pessoas passaram por essa caminhada:
+                    desbravadores, diretores, conselheiros, instrutores,
+                    famílias e colaboradores que dedicaram seu tempo e
+                    seus talentos para manter vivo esse ministério.
+                </p>
+                <p>
+                    Cada geração deixou sua contribuição. E cada nova
+                    geração recebe a responsabilidade de continuar
+                    escrevendo essa história.
+                </p>
+            </div>
+
+            <div class="historia-destaque">
+                <strong>1988</strong>
+                <h3>O início de uma grande história</h3>
+                <p>
+                    Em 4 de dezembro de 1988, nascia o Clube de Desbravadores
+                    Gramado da Serra, em Miraguaí/RS.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="nome-section" id="nome">
+        <div class="sobre-intro">
+            <div class="section-tag">Nossa identidade</div>
+            <h2>Por que Gramado da Serra?</h2>
+        </div>
+
+        <div class="nome-box">
+            <p>
+                O nome do clube tem uma ligação especial com a história
+                do município onde nasceu. Antes de sua emancipação,
+                Miraguaí era conhecido como <strong>Gramado da Serra</strong>.
+            </p>
+            <p>
+                Ao escolher esse nome, o clube passou a carregar também
+                um pedaço da identidade e da memória da cidade.
+                Não é apenas um nome: é uma ligação com nossas raízes,
+                nossa comunidade e nossa história.
+            </p>
+        </div>
+    </section>
+
+    <section class="trajetoria-section" id="trajetoria">
+        <div class="sobre-intro">
+            <div class="section-tag">Nossa caminhada</div>
+            <h2>Uma trajetória de conquistas e experiências</h2>
+            <p>
+                Ao longo de sua história, o Gramado da Serra participou
+                de diferentes encontros e Camporis, levando sua identidade
+                e representando o clube em eventos de diferentes níveis.
+            </p>
+        </div>
+
+        <div class="trajetoria-grid">
+            <div class="info-card">
+                <div class="card-icon">🏕️</div>
+                <h3>Camporis distritais e regionais</h3>
+                <p>
+                    Encontros que fortalecem amizades, desenvolvem habilidades
+                    e proporcionam experiências marcantes para os desbravadores.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🌎</div>
+                <h3>Eventos de grandes dimensões</h3>
+                <p>
+                    O clube também já participou de Camporis da antiga MOSR,
+                    da União Sul-Brasileira e da Divisão Sul-Americana.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🤝</div>
+                <h3>Presença na comunidade</h3>
+                <p>
+                    Ao longo dos anos, o clube esteve à disposição da
+                    comunidade miraguaiense, colocando em prática o
+                    compromisso de servir.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="atividades-section" id="atividades">
+        <div class="sobre-intro">
+            <div class="section-tag">O que fazemos</div>
+            <h2>Muito além de um clube</h2>
+            <p>
+                Ser desbravador é aprender fazendo. Nossa rotina reúne
+                atividades que desenvolvem habilidades, fortalecem a fé
+                e ensinam a importância de trabalhar em equipe.
+            </p>
+        </div>
+
+        <div class="atividades-grid">
+            <div class="info-card">
+                <div class="card-icon">📚</div>
+                <h3>Especialidades</h3>
+                <p>
+                    Aprendizado de novas habilidades e conhecimentos
+                    em diferentes áreas, incentivando a curiosidade
+                    e o desenvolvimento pessoal.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">⛺</div>
+                <h3>Acampamentos</h3>
+                <p>
+                    Vivências ao ar livre, técnicas de acampamento,
+                    contato com a natureza e experiências de união.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🧭</div>
+                <h3>Ordem unida</h3>
+                <p>
+                    Disciplina, coordenação, respeito e trabalho em equipe
+                    desenvolvidos por meio de instruções e treinamentos.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🙏</div>
+                <h3>Espiritualidade</h3>
+                <p>
+                    Momentos de oração, estudo da Bíblia, classe bíblica
+                    e crescimento na caminhada com Jesus.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">❤️</div>
+                <h3>Serviço comunitário</h3>
+                <p>
+                    Ações que demonstram solidariedade, cidadania
+                    e disposição para ajudar quem precisa.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🏅</div>
+                <h3>Classes regulares</h3>
+                <p>
+                    Etapas de aprendizado e desenvolvimento que
+                    acompanham o crescimento de cada desbravador.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="diretoria-section" id="diretoria">
+        <div class="sobre-intro">
+            <div class="section-tag">Quem faz acontecer</div>
+            <h2>Diretoria 2026</h2>
+            <p>
+                Um trabalho construído por pessoas que dedicam tempo,
+                carinho e compromisso para orientar e acompanhar
+                cada desbravador.
+            </p>
+        </div>
+
+        <div class="diretoria-grid">
+            <div class="diretoria-card">
+                <span>Diretora</span>
+                <strong>Simone Tubias</strong>
+            </div>
+
+            <div class="diretoria-card">
+                <span>Diretor associado</span>
+                <strong>Leonardo Patrick Ventura</strong>
+            </div>
+
+            <div class="diretoria-card">
+                <span>Diretora associada</span>
+                <strong>Ana Carolina Leites Ventura</strong>
+            </div>
+
+            <div class="diretoria-card">
+                <span>Secretário</span>
+                <strong>Venancio Belarmino</strong>
+            </div>
+        </div>
+    </section>
+
+    <section class="final-section">
+        <div class="sobre-intro">
+            <div class="section-tag">Nosso propósito continua</div>
+            <h2>Uma história que ainda está sendo escrita.</h2>
+            <p>
+                Somos herdeiros de uma história iniciada por pessoas
+                que acreditaram no poder de transformar vidas.
+                Hoje, seguimos firmes no mesmo propósito:
+                salvar do pecado e guiar no serviço.
+            </p>
+            <a class="final-link" href="ideias.html">Conheça nossos ideais</a>
+        </div>
+    </section>
+
 </main>
 
 <footer class="site-footer">
@@ -70,7 +501,6 @@
             <a href="index.html">Início</a>
             <a href="sobre.html">Sobre</a>
             <a href="ideias.html">Ideais</a>
-
             <a href="galeria.html">Galeria</a>
             <a href="desbravateca.html">Desbravateca</a>
         </div>
@@ -79,7 +509,6 @@
             <h4>Acompanhe o clube</h4>
 
             <div class="social-icons">
-
                 <a href="https://www.instagram.com/gramadodaserraoficial/"
                    target="_blank" rel="noopener noreferrer"
                    aria-label="Instagram">
@@ -93,7 +522,8 @@
                 <a href="https://www.facebook.com/share/1DGgiWMqYZ/?mibextid=wwXIfr"
                    target="_blank" rel="noopener noreferrer"
                    aria-label="Facebook">
-<span class="facebook-icon">f</span>                </a>
+                    <span class="facebook-icon">f</span>
+                </a>
 
                 <a href="https://wa.me/555599553139"
                    target="_blank" rel="noopener noreferrer"
@@ -103,7 +533,6 @@
                         <path d="M9 8.5c.5 3 2 4.5 5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2Z"/>
                     </svg>
                 </a>
-
             </div>
         </div>
 
