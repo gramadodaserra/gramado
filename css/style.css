@@ -3371,3 +3371,131 @@ footer a:hover::after {
 .material-actions-overlay {
     background: transparent !important;
 }
+
+/* =========================================
+   DESBRAVATECA - AJUSTE DE CAPAS
+========================================= */
+
+/* Remove os cartões brancos */
+#classes .material-card,
+#livros .material-card,
+#manuais .material-card {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    overflow: visible !important;
+}
+
+/* Aumenta o tamanho das capas */
+#classes .material-card,
+#livros .material-card,
+#manuais .material-card {
+    max-width: 280px !important;
+    width: 100% !important;
+}
+
+/* Imagens sem retângulos, bordas ou fundos */
+#classes .material-cover,
+#livros .material-cover,
+#manuais .material-cover {
+    width: 100% !important;
+    height: 340px !important;
+    object-fit: contain !important;
+    display: block;
+    margin: 0 auto;
+    background: transparent !important;
+    border: none !important;
+    border-radius: 8px;
+    box-shadow: none !important;
+}
+
+/* Área exclusiva da capa */
+.material-cover-wrap {
+    position: relative !important;
+    width: 100%;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none;
+    overflow: visible !important;
+    border-radius: 8px;
+}
+
+/* Sombra exclusivamente na parte INFERIOR */
+.material-cover-wrap::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 28%;
+    z-index: 2;
+    opacity: 0;
+    pointer-events: none;
+    border-radius: 0 0 8px 8px;
+    background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(0, 0, 0, 0.12) 35%,
+        rgba(0, 0, 0, 0.72) 100%
+    );
+    transition: opacity 0.3s ease;
+}
+
+/* PC: efeito ao passar o mouse */
+@media (hover: hover) and (pointer: fine) {
+    .material-card.has-pdf:hover .material-cover-wrap::after {
+        opacity: 1;
+    }
+
+    .material-card.has-pdf:hover .material-cover-wrap {
+        box-shadow:
+            0 0 5px #39ff14,
+            0 0 13px rgba(57, 255, 20, 0.9),
+            0 0 25px rgba(57, 255, 20, 0.65);
+    }
+
+    .material-card.has-pdf:hover .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* Celular: efeito ao tocar */
+@media (hover: none) {
+    .material-card.is-open .material-cover-wrap::after {
+        opacity: 1;
+    }
+
+    .material-card.is-open .material-cover-wrap {
+        box-shadow:
+            0 0 5px #39ff14,
+            0 0 13px rgba(57, 255, 20, 0.9),
+            0 0 25px rgba(57, 255, 20, 0.65);
+    }
+
+    .material-card.is-open .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* Ajuste do painel dos botões */
+.material-actions-overlay {
+    background: transparent !important;
+}
+
+/* Ajuste para telas pequenas */
+@media (max-width: 520px) {
+    #classes .material-cover,
+    #livros .material-cover,
+    #manuais .material-cover {
+        height: 240px !important;
+    }
+
+    #classes .material-card,
+    #livros .material-card,
+    #manuais .material-card {
+        max-width: 100% !important;
+    }
+}
