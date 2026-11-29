@@ -3596,3 +3596,172 @@ footer a:hover::after {
         height: 240px !important;
     }
 }
+
+/* =====================================
+   NOVA ABERTURA — GRAMADO DA SERRA
+===================================== */
+
+.hero {
+    min-height: 720px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    color: #fff;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5, 25, 13, .94) 0%,
+            rgba(8, 39, 19, .78) 48%,
+            rgba(8, 39, 19, .20) 100%
+        ),
+        url('../img/capa.jpg') center 48% / cover no-repeat;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0;
+    height: 5px;
+    background: #287a43;
+}
+
+.hero-inner {
+    width: min(1180px, 88%);
+    margin: auto;
+    padding: 110px 0 125px;
+    position: relative;
+    z-index: 2;
+}
+
+.hero .eyebrow {
+    font-size: 11px;
+    letter-spacing: .22em;
+    color: #c5e2c8;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+.hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(65px, 9vw, 116px);
+    line-height: .91;
+    letter-spacing: -.015em;
+    font-weight: 800;
+    max-width: 950px;
+    margin: 0 0 28px;
+}
+
+.hero h1 span {
+    color: #a9d9b0;
+}
+
+.hero p {
+    max-width: 530px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: rgba(255,255,255,.84);
+    margin-bottom: 34px;
+}
+
+.hero .actions {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.hero .btn {
+    min-height: 52px;
+    padding: 0 25px;
+    border-radius: 5px;
+    font-size: 11px;
+    letter-spacing: .09em;
+}
+
+.hero .btn-gold {
+    background: #287a43;
+    color: white;
+    border: 1px solid #287a43;
+}
+
+.hero .btn-gold:hover {
+    background: #1d6335;
+    transform: translateY(-3px);
+}
+
+.hero .btn-outline {
+    border: 1px solid rgba(255,255,255,.55);
+    color: white;
+    background: rgba(255,255,255,.04);
+}
+
+.hero .btn-outline:hover {
+    background: rgba(255,255,255,.13);
+}
+
+.hero-founded {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 58px;
+    color: rgba(255,255,255,.65);
+    font-size: 11px;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.hero-founded span:first-child {
+    color: #c5e2c8;
+    font-weight: 800;
+}
+
+.hero-note {
+    position: absolute;
+    right: 6%;
+    bottom: 45px;
+    z-index: 2;
+    writing-mode: horizontal-tb;
+    color: rgba(255,255,255,.65);
+    font-size: 9px;
+    letter-spacing: .18em;
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 650px;
+        background-position: 58% center;
+    }
+
+    .hero-inner {
+        width: 88%;
+        padding: 85px 0 100px;
+    }
+
+    .hero h1 {
+        font-size: clamp(55px, 13vw, 78px);
+    }
+
+    .hero p {
+        font-size: 14px;
+        max-width: 100%;
+    }
+
+    .hero .actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero .btn {
+        width: 100%;
+    }
+
+    .hero-founded {
+        margin-top: 38px;
+        font-size: 9px;
+    }
+
+    .hero-note {
+        display: none;
+    }
+}
