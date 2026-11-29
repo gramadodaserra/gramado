@@ -3765,3 +3765,23 @@ footer a:hover::after {
         display: none;
     }
 }
+/* CORREÇÃO DEFINITIVA DO FUNDO */
+body.pagina-ideais,
+body.pagina-ideais main {
+    background: #080c09 !important;
+    color: #f5f7f5 !important;
+}
+
+body.pagina-ideais main section {
+    background-color: transparent !important;
+    color: #f5f7f5 !important;
+}
+
+body.pagina-ideais main .ideal-card {
+    background: linear-gradient(145deg, #17221a, #0e1510, #090e0a) !important;
+}
+
+body.pagina-ideais main .ideais-hero,
+body.pagina-ideais main .ideais-final {
+    background: linear-gradient(120deg, #050805, #174b2b, #071009) !important;
+}
