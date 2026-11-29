@@ -6,7 +6,155 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Álbum | Gramado da Serra</title>
     <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        .album-page {
+            min-height: 70vh;
+            padding: 50px 0 80px;
+        }
+
+        .album-photos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin-top: 35px;
+        }
+
+        .album-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 13px;
+            background: #101728;
+            aspect-ratio: 4 / 3;
+        }
+
+        .album-item img,
+        .album-item video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .album-item img {
+            cursor: pointer;
+            transition: transform .35s ease;
+        }
+
+        .album-item:hover img {
+            transform: scale(1.06);
+        }
+
+        .album-video {
+            aspect-ratio: 16 / 10;
+        }
+
+        .album-video video {
+            object-fit: contain;
+            background: #000;
+        }
+
+        .album-subtitle {
+            margin-top: 45px;
+            font-size: 1.4rem;
+        }
+
+        .album-lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 9999;
+            background: rgba(0, 0, 0, .94);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 25px;
+        }
+
+        .album-lightbox.active {
+            display: flex;
+        }
+
+        .album-lightbox img {
+            max-width: 90%;
+            max-height: 85vh;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .lightbox-close,
+        .lightbox-prev,
+        .lightbox-next {
+            position: absolute;
+            border: 0;
+            background: rgba(255,255,255,.12);
+            color: white;
+            cursor: pointer;
+            border-radius: 50%;
+            width: 45px;
+            height: 45px;
+            font-size: 25px;
+        }
+
+        .lightbox-close {
+            top: 20px;
+            right: 25px;
+        }
+
+        .lightbox-prev {
+            left: 20px;
+        }
+
+        .lightbox-next {
+            right: 20px;
+        }
+
+        .lightbox-counter {
+            position: absolute;
+            bottom: 18px;
+            color: white;
+            font-size: 14px;
+        }
+
+        @media (max-width: 800px) {
+            .album-photos {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 10px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .album-photos {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 8px;
+            }
+
+            .album-page {
+                padding: 30px 0 55px;
+            }
+
+            .album-item {
+                border-radius: 8px;
+            }
+
+            .album-lightbox {
+                padding: 10px;
+            }
+
+            .album-lightbox img {
+                max-width: 100%;
+            }
+
+            .lightbox-prev {
+                left: 5px;
+            }
+
+            .lightbox-next {
+                right: 5px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
 <header class="header">
@@ -38,12 +186,77 @@
         <h1 id="album-title">Carregando álbum...</h1>
         <p id="album-date" class="albums-intro"></p>
 
+        <h2 class="album-subtitle">📸 Fotos do evento</h2>
         <div id="album-photos" class="album-photos"></div>
+
+        <h2 class="album-subtitle">🎥 Vídeos do evento</h2>
+        <div id="album-videos" class="album-photos"></div>
+
     </div>
 </main>
 
-<footer>
-    <p>Desenvolvido por João Batista · 2026</p>
+<div class="album-lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Fechar">×</button>
+    <button class="lightbox-prev" id="lightbox-prev" aria-label="Foto anterior">‹</button>
+    <img id="lightbox-image" src="" alt="Foto ampliada">
+    <button class="lightbox-next" id="lightbox-next" aria-label="Próxima foto">›</button>
+    <div class="lightbox-counter" id="lightbox-counter"></div>
+</div>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h3>GRAMADO DA SERRA</h3>
+            <span>CLUBE DE DESBRAVADORES</span>
+            <p>
+                Unidos por um propósito, guiados por Deus
+                e sempre prontos para servir.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Navegação</h4>
+            <a href="index.html">Início</a>
+            <a href="sobre.html">Sobre</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="desbravateca.html">Desbravateca</a>
+        </div>
+
+        <div class="footer-social">
+            <h4>Acompanhe o clube</h4>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/gramadodaserraoficial/"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Instagram">
+                    <svg viewBox="0 0 24 24">
+                        <rect x="3" y="3" width="18" height="18" rx="5"/>
+                        <circle cx="12" cy="12" r="4"/>
+                        <circle cx="17.5" cy="6.5" r="1" class="fill"/>
+                    </svg>
+                </a>
+
+                <a href="https://www.facebook.com/share/1DGgiWMqYZ/?mibextid=wwXIfr"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Facebook">
+                    <span class="facebook-icon">f</span>
+                </a>
+
+                <a href="https://wa.me/555599553139"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="WhatsApp">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/>
+                        <path d="M9 8.5c.5 3 2 4.5 5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2Z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 Clube Gramado da Serra. Todos os direitos reservados.</p>
+        <p>Desenvolvido por <strong>João Batista</strong> · 2026</p>
+    </div>
 </footer>
 
 <script>
@@ -119,86 +332,108 @@ const parametros = new URLSearchParams(window.location.search);
 const evento = parametros.get("evento");
 const album = albuns[evento];
 
+const galeria = document.getElementById("album-photos");
+const videos = document.getElementById("album-videos");
+
 if (album) {
     document.title = album.nome + " | Gramado da Serra";
     document.getElementById("album-title").textContent = album.nome;
     document.getElementById("album-date").textContent = album.data;
-    const galeria = document.getElementById("album-photos");
 
-for (let i = 1; i <= 10; i++) {
-    const espaco = document.createElement("div");
-    espaco.className = "photo-placeholder";
-    espaco.textContent = "Foto " + i;
-    galeria.appendChild(espaco);
-}
+    const caminho = "img/galeria/" + album.pasta + "/";
+    const fotos = [];
+
+    // Fotos do primeiro álbum
+    if (evento === "caminhada-acamp") {
+        for (let i = 1; i <= 27; i++) {
+            const numero = String(i).padStart(2, "0");
+            fotos.push("foto" + numero + ".jpg");
+        }
+
+        for (const nome of fotos) {
+            const item = document.createElement("div");
+            item.className = "album-item";
+
+            const imagem = document.createElement("img");
+            imagem.src = caminho + nome;
+            imagem.alt = "Foto do evento " + nome;
+            imagem.loading = "lazy";
+
+            imagem.addEventListener("click", () => abrirFoto(fotos.indexOf(nome)));
+
+            item.appendChild(imagem);
+            galeria.appendChild(item);
+        }
+
+        for (let i = 1; i <= 3; i++) {
+            const numero = String(i).padStart(2, "0");
+            const item = document.createElement("div");
+            item.className = "album-item album-video";
+
+            const video = document.createElement("video");
+            video.src = caminho + "video" + numero + ".mp4";
+            video.controls = true;
+            video.preload = "metadata";
+            video.playsInline = true;
+
+            item.appendChild(video);
+            videos.appendChild(item);
+        }
+    } else {
+        galeria.textContent = "As fotos deste álbum ainda serão adicionadas.";
+        videos.textContent = "Os vídeos deste álbum ainda serão adicionados.";
+    }
 } else {
     document.getElementById("album-title").textContent = "Álbum não encontrado";
-    document.getElementById("album-date").textContent = "Volte para a galeria e escolha um evento.";
+    document.getElementById("album-date").textContent =
+        "Volte para a galeria e escolha um evento.";
 }
 
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightbox-image");
+const contador = document.getElementById("lightbox-counter");
+let fotoAtual = 0;
+const totalFotos = 27;
 
+function abrirFoto(indice) {
+    fotoAtual = indice;
+    atualizarFoto();
+    lightbox.classList.add("active");
+    document.body.style.overflow = "hidden";
+}
 
-<footer class="site-footer">
-    <div class="footer-content">
+function atualizarFoto() {
+    const numero = String(fotoAtual + 1).padStart(2, "0");
+    lightboxImage.src =
+        "img/galeria/caminhada-acamp/foto" + numero + ".jpg";
+    contador.textContent = (fotoAtual + 1) + " / " + totalFotos;
+}
 
-        <div class="footer-brand">
-            <h3>GRAMADO DA SERRA</h3>
-            <span>CLUBE DE DESBRAVADORES</span>
-            <p>
-                Unidos por um propósito, guiados por Deus
-                e sempre prontos para servir.
-            </p>
-        </div>
+function fecharFoto() {
+    lightbox.classList.remove("active");
+    document.body.style.overflow = "";
+}
 
-        <div class="footer-links">
-            <h4>Navegação</h4>
-            <a href="index.html">Início</a>
-            <a href="sobre.html">Sobre</a>
-            <a href="galeria.html">Galeria</a>
-            <a href="desbravateca.html">Desbravateca</a>
-        </div>
+function mudarFoto(direcao) {
+    fotoAtual = (fotoAtual + direcao + totalFotos) % totalFotos;
+    atualizarFoto();
+}
 
-        <div class="footer-social">
-            <h4>Acompanhe o clube</h4>
+document.getElementById("lightbox-close").addEventListener("click", fecharFoto);
+document.getElementById("lightbox-prev").addEventListener("click", () => mudarFoto(-1));
+document.getElementById("lightbox-next").addEventListener("click", () => mudarFoto(1));
 
-            <div class="social-icons">
+lightbox.addEventListener("click", (e) => {
+    if (e.target === lightbox) fecharFoto();
+});
 
-                <a href="https://www.instagram.com/gramadodaserraoficial/"
-                   target="_blank" rel="noopener noreferrer"
-                   aria-label="Instagram">
-                    <svg viewBox="0 0 24 24">
-                        <rect x="3" y="3" width="18" height="18" rx="5"/>
-                        <circle cx="12" cy="12" r="4"/>
-                        <circle cx="17.5" cy="6.5" r="1" class="fill"/>
-                    </svg>
-                </a>
+document.addEventListener("keydown", (e) => {
+    if (!lightbox.classList.contains("active")) return;
 
-                <a href="https://www.facebook.com/share/1DGgiWMqYZ/?mibextid=wwXIfr"
-                   target="_blank" rel="noopener noreferrer"
-                   aria-label="Facebook">
-<span class="facebook-icon">f</span>                </a>
-
-                <a href="https://wa.me/555599553139"
-                   target="_blank" rel="noopener noreferrer"
-                   aria-label="WhatsApp">
-                    <svg viewBox="0 0 24 24">
-                        <path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"/>
-                        <path d="M9 8.5c.5 3 2 4.5 5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2Z"/>
-                    </svg>
-                </a>
-
-            </div>
-        </div>
-
-    </div>
-
-    <div class="footer-bottom">
-        <p>© 2026 Clube Gramado da Serra. Todos os direitos reservados.</p>
-        <p>Desenvolvido por <strong>João Batista</strong> · 2026</p>
-    </div>
-</footer>
-
-
+    if (e.key === "Escape") fecharFoto();
+    if (e.key === "ArrowRight") mudarFoto(1);
+    if (e.key === "ArrowLeft") mudarFoto(-1);
+});
 </script>
 
 </body>
