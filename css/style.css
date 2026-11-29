@@ -3276,3 +3276,98 @@ footer a:hover::after {
         visibility: visible;
     }
 }
+
+/* CORREÇÃO DEFINITIVA DAS CAPAS DA DESBRAVATECA */
+
+/* Remove o fundo e a borda dos cartões */
+#classes .material-card,
+#livros .material-card,
+#manuais .material-card {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+}
+
+/* Remove o retângulo claro atrás das imagens */
+#classes .material-cover,
+#livros .material-cover,
+#manuais .material-cover {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* Área exclusiva da capa */
+.material-cover-wrap {
+    position: relative !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none;
+    overflow: visible !important;
+    border-radius: 8px;
+}
+
+/* Sombra inferior: escondida por padrão */
+.material-cover-wrap::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 35%;
+    z-index: 2;
+    opacity: 0;
+    pointer-events: none;
+    border-radius: 0 0 8px 8px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        rgba(0, 0, 0, 0.65)
+    );
+    transition: opacity 0.3s ease;
+}
+
+/* PC: sombra somente com o mouse sobre a capa */
+@media (hover: hover) and (pointer: fine) {
+    .material-card.has-pdf:hover .material-cover-wrap::after {
+        opacity: 1;
+    }
+
+    .material-card.has-pdf:hover .material-cover-wrap {
+        box-shadow:
+            0 0 5px #39ff14,
+            0 0 12px rgba(57, 255, 20, 0.9),
+            0 0 24px rgba(57, 255, 20, 0.65);
+    }
+
+    .material-card.has-pdf:hover .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* Celular: sombra e neon somente quando tocar */
+@media (hover: none) {
+    .material-card.is-open .material-cover-wrap::after {
+        opacity: 1;
+    }
+
+    .material-card.is-open .material-cover-wrap {
+        box-shadow:
+            0 0 5px #39ff14,
+            0 0 12px rgba(57, 255, 20, 0.9),
+            0 0 24px rgba(57, 255, 20, 0.65);
+    }
+
+    .material-card.is-open .material-actions-overlay {
+        opacity: 1;
+        visibility: visible;
+    }
+}
+
+/* Mantém o painel sem escurecer a capa inteira */
+.material-actions-overlay {
+    background: transparent !important;
+}
