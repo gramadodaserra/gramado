@@ -665,6 +665,196 @@
             color: #101416 !important;
         }
 
+
+        /* =====================================================
+           IDENTIDADE VISUAL ESCURA — CAMPORI GRAMADO DA SERRA
+           Fundo preto/grafite com degradê verde, no padrão da
+           página inicial. Regras limitadas a esta página.
+        ===================================================== */
+
+        .cp-page {
+            background: #101416 !important;
+            color: #f7faf8 !important;
+        }
+
+        .cp-page main {
+            background:
+                radial-gradient(ellipse at 15% 18%, rgba(112,217,43,.10), transparent 32%),
+                radial-gradient(ellipse at 88% 58%, rgba(112,217,43,.07), transparent 35%),
+                linear-gradient(145deg, #101416 0%, #202629 42%, #17251b 72%, #101416 100%) !important;
+        }
+
+        /* Todas as seções passam a usar fundo escuro */
+        .cp-page main > section,
+        .cp-page main > section.cp-light,
+        .cp-page main > section.cp-dark {
+            background:
+                radial-gradient(ellipse at 90% 8%, rgba(112,217,43,.075), transparent 34%),
+                linear-gradient(125deg, #101416 0%, #202629 52%, #17251b 100%) !important;
+            color: #f7faf8 !important;
+            border-top: 1px solid rgba(164,240,91,.08);
+        }
+
+        .cp-page main > section:nth-of-type(even) {
+            background:
+                radial-gradient(ellipse at 8% 85%, rgba(112,217,43,.09), transparent 36%),
+                linear-gradient(115deg, #151b1d 0%, #252d30 48%, #142219 100%) !important;
+        }
+
+        /* Títulos, textos e pequenos rótulos */
+        .cp-page .cp-head h2,
+        .cp-page .cp-light .cp-head h2,
+        .cp-page .cp-dark .cp-head h2,
+        .cp-page section h3,
+        .cp-page section h4 {
+            color: #ffffff !important;
+        }
+
+        .cp-page .cp-head p,
+        .cp-page .cp-light .cp-head p,
+        .cp-page .cp-dark .cp-head p,
+        .cp-page section p,
+        .cp-page section li {
+            color: #dce4df !important;
+        }
+
+        .cp-page .cp-eyebrow,
+        .cp-page .cp-light .cp-eyebrow,
+        .cp-page .cp-dark .cp-eyebrow {
+            color: #a4f05b !important;
+        }
+
+        /* Cartões com superfície grafite e texto claro */
+        .cp-page .cp-light .cp-card,
+        .cp-page .cp-dark .cp-card {
+            background: linear-gradient(145deg, rgba(52,59,62,.94), rgba(20,26,28,.98)) !important;
+            border: 1px solid rgba(164,240,91,.18) !important;
+            border-top: 4px solid #70d92b !important;
+            box-shadow: 0 12px 32px rgba(0,0,0,.28) !important;
+        }
+
+        .cp-page .cp-card b,
+        .cp-page .cp-light .cp-card b,
+        .cp-page .cp-dark .cp-card b {
+            color: #a4f05b !important;
+        }
+
+        .cp-page .cp-card h3,
+        .cp-page .cp-light .cp-card h3,
+        .cp-page .cp-dark .cp-card h3 {
+            color: #ffffff !important;
+        }
+
+        .cp-page .cp-card p,
+        .cp-page .cp-card span,
+        .cp-page .cp-light .cp-card p,
+        .cp-page .cp-light .cp-card span,
+        .cp-page .cp-dark .cp-card p,
+        .cp-page .cp-dark .cp-card span {
+            color: #dce4df !important;
+        }
+
+        /* Destaque da edição Alpha: fundo verde, texto preto */
+        .cp-page .cp-dark .cp-card.hl,
+        .cp-page .cp-light .cp-card.hl {
+            background: linear-gradient(135deg, #a4f05b 0%, #70d92b 58%, #55b51c 100%) !important;
+            border: 1px solid #b7ff78 !important;
+            border-top: 4px solid #d0ffad !important;
+            box-shadow: 0 14px 38px rgba(112,217,43,.22) !important;
+        }
+
+        .cp-page .cp-card.hl h3,
+        .cp-page .cp-card.hl p,
+        .cp-page .cp-card.hl strong,
+        .cp-page .cp-card.hl span,
+        .cp-page .cp-card.hl b {
+            color: #101416 !important;
+        }
+
+        .cp-page .cp-card.hl .cp-tag {
+            display: inline-block;
+            background: #101416 !important;
+            color: #a4f05b !important;
+            border: 1px solid rgba(16,20,22,.2);
+        }
+
+        .cp-page .cp-note,
+        .cp-page .cp-light .cp-note,
+        .cp-page .cp-dark .cp-note {
+            color: #b8c3bd !important;
+        }
+
+        /* Endereço e localização */
+        .cp-page .cp-addr,
+        .cp-page .cp-addr strong {
+            color: #e8eee9 !important;
+        }
+
+        .cp-page .cp-map,
+        .cp-page .cp-camp {
+            border-color: #70d92b !important;
+            background: #101416 !important;
+        }
+
+        .cp-page .cp-camp .bar {
+            background: linear-gradient(110deg, #101416, #26372a) !important;
+            color: #ffffff !important;
+        }
+
+        .cp-page .cp-camp .bar span {
+            color: #a4f05b !important;
+        }
+
+        /* Lista de dicas */
+        .cp-page .cp-list li {
+            background: linear-gradient(145deg, #30383a, #171d1f) !important;
+            border: 1px solid rgba(164,240,91,.18) !important;
+            color: #e8eee9 !important;
+            box-shadow: 0 8px 22px rgba(0,0,0,.2) !important;
+        }
+
+        .cp-page .cp-list li::before {
+            background: #70d92b !important;
+            color: #101416 !important;
+        }
+
+        /* Botões: verde com texto escuro, alto contraste */
+        .cp-page .cp-actions .btn-gold,
+        .cp-page .cp-actions .btn-dark-outline {
+            background: linear-gradient(135deg, #a4f05b 0%, #70d92b 60%, #55b51c 100%) !important;
+            color: #101416 !important;
+            border: 1px solid #a4f05b !important;
+            box-shadow: 0 7px 22px rgba(112,217,43,.18);
+        }
+
+        .cp-page .cp-actions .btn-gold:hover,
+        .cp-page .cp-actions .btn-dark-outline:hover {
+            background: linear-gradient(135deg, #c0ff91, #83eb43) !important;
+            color: #101416 !important;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 26px rgba(112,217,43,.30);
+        }
+
+        .cp-page a:focus-visible,
+        .cp-page button:focus-visible {
+            outline: 3px solid #a4f05b !important;
+            outline-offset: 4px;
+        }
+
+        /* Rodapé e pequenos detalhes */
+        .cp-page .site-footer {
+            border-top: 1px solid rgba(112,217,43,.28);
+        }
+
+        @media (max-width: 480px) {
+            .cp-page .cp-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+            .cp-page .cp-actions .btn {
+                min-height: 50px;
+            }
+        }
+
     </style>
 </head>
 
