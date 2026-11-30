@@ -234,8 +234,7 @@ if (album) {
 
     caminhoAlbum = "img/galeria/" + album.pasta + "/";
 
-    if (album.totalFotos && album.totalFotos > 0) {
-        for (let i = 0; i < album.totalFotos; i++) {
+galeria.textContent = "As fotos deste álbum ainda serão adicionadas.";        for (let i = 0; i < album.totalFotos; i++) {
             const numero = String(i + album.inicioFoto).padStart(2, "0");
             const nome = album.prefixoFoto + numero + ".jpg";
             const caminhoFoto = caminhoAlbum + nome;
