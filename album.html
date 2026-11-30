@@ -122,6 +122,7 @@
 </div>
 </footer>
 
+
 <script>
 const albuns = {
     "caminhada-acamp": {
@@ -146,70 +147,80 @@ const albuns = {
         inicioFoto: 0
     },
 
-"investidura-set": {
-    nome: "Investidura Gramado da Serra",
-    data: "27/09/2026",
-    pasta: "investidura-set",
-    prefixoFoto: "im",
-    totalFotos: 41,
-    prefixoVideo: "video",
-    totalVideos: 0,
-    inicioFoto: 0
-},
-"desfile": {
-    nome: "Desfile Cívico – 7 de Setembro",
-    data: "06/09/2026",
-    pasta: "desfile",
-    arquivosFotos: [
-        "1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg",
-        "6.jpg", "7.jpg", "8.jpg", "9.jpg",
-        "11.jpg", "12.jpg", "13.jpg", "14.jpg", "15.jpg",
-        "16.jpg", "17.jpg", "18.jpg", "19.jpg", "20.jpg",
-        "21.jpg", "22.jpg", "23.jpg", "24.jpg", "25.jpg",
-        "26.jpg", "27.jpg", "28.jpg", "29.jpg", "30.jpg",
-        "31.jpg", "32.jpg"
-    ]
-},
+    "investidura-set": {
+        nome: "Investidura Gramado da Serra",
+        data: "27/09/2026",
+        pasta: "investidura-set",
+        prefixoFoto: "im",
+        totalFotos: 41,
+        prefixoVideo: "video",
+        totalVideos: 0,
+        inicioFoto: 0
+    },
+
+    "desfile": {
+        nome: "Desfile Cívico – 7 de Setembro",
+        data: "06/09/2026",
+        pasta: "desfile",
+        arquivosFotos: [
+            "1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg",
+            "6.jpg", "7.jpg", "8.jpg", "9.jpg",
+            "11.jpg", "12.jpg", "13.jpg", "14.jpg", "15.jpg",
+            "16.jpg", "17.jpg", "18.jpg", "19.jpg", "20.jpg",
+            "21.jpg", "22.jpg", "23.jpg", "24.jpg", "25.jpg",
+            "26.jpg", "27.jpg", "28.jpg", "29.jpg", "30.jpg",
+            "31.jpg", "32.jpg"
+        ]
+    },
+
     "acantonamento": {
         nome: "Acantonamento Gramado da Serra",
         data: "28/08/2026 – 30/08/2026",
         pasta: "acantonamento"
     },
+
     "investidura-maio": {
         nome: "Investidura Gramado da Serra",
         data: "23/05/2026",
         pasta: "investidura-maio"
     },
+
     "quebrandosilencio-tp": {
         nome: "Quebrando o Silêncio – Tenente Portela",
         data: "28/03/2026",
         pasta: "quebrandosilencio-tp"
     },
+
     "caminhada-circuito": {
         nome: "Caminhada + Circuito",
         data: "15/03/2026",
         pasta: "caminhada-circuito"
     },
+
     "investidura-dez2025": {
         nome: "Investidura Gramado da Serra",
         data: "20/12/2025",
         pasta: "investidura-dez2025"
     },
+
     "campori-herdeiros": {
         nome: "Campori – Herdeiros",
         data: "20/11/2025 – 23/11/2025",
         pasta: "campori-herdeiros"
     },
+
     "investidura10-2024": {
         nome: "Investidura Gramado da Serra",
         data: "05/10/2024",
         pasta: "investidura10-2024"
     },
+
     "campori-usb": {
         nome: "XI Campori USB – Filho do Rei",
         data: "11/10/2023 – 15/10/2023",
         pasta: "campori-usb"
     },
+
     "campori-anrs2022": {
         nome: "Campori ANRS – Lealdade à Toda Prova",
         data: "11/11/2022 – 14/11/2022",
@@ -217,16 +228,22 @@ const albuns = {
     }
 };
 
+// ELEMENTOS DA PÁGINA
 const parametros = new URLSearchParams(window.location.search);
 const evento = parametros.get("evento");
 const album = albuns[evento];
 
 const galeria = document.getElementById("album-photos");
 const videos = document.getElementById("album-videos");
+const lightbox = document.getElementById("lightbox");
+const lightboxImage = document.getElementById("lightbox-image");
+const contador = document.getElementById("lightbox-counter");
 
 let fotosAlbum = [];
+let fotoAtual = 0;
 let caminhoAlbum = "";
 
+// ABRIR ÁLBUM
 if (album) {
     document.title = album.nome + " | Gramado da Serra";
     document.getElementById("album-title").textContent = album.nome;
@@ -234,9 +251,26 @@ if (album) {
 
     caminhoAlbum = "img/galeria/" + album.pasta + "/";
 
-galeria.textContent = "As fotos deste álbum ainda serão adicionadas.";        for (let i = 0; i < album.totalFotos; i++) {
-            const numero = String(i + album.inicioFoto).padStart(2, "0");
-            const nome = album.prefixoFoto + numero + ".jpg";
+    // LISTA DE FOTOS
+    let arquivosFotos = [];
+
+    if (album.arquivosFotos) {
+        arquivosFotos = album.arquivosFotos;
+    } else if (album.totalFotos && album.prefixoFoto) {
+        for (let i = 0; i < album.totalFotos; i++) {
+            const numero = String(
+                i + (album.inicioFoto || 0)
+            ).padStart(2, "0");
+
+            arquivosFotos.push(
+                album.prefixoFoto + numero + ".jpg"
+            );
+        }
+    }
+
+    // CARREGAR FOTOS
+    if (arquivosFotos.length > 0) {
+        arquivosFotos.forEach((nome, i) => {
             const caminhoFoto = caminhoAlbum + nome;
 
             fotosAlbum.push(caminhoFoto);
@@ -246,27 +280,49 @@ galeria.textContent = "As fotos deste álbum ainda serão adicionadas.";        
 
             const imagem = document.createElement("img");
             imagem.src = caminhoFoto;
-            imagem.alt = "Foto do evento " + (i + 1);
+            imagem.alt = "Foto " + (i + 1) + " - " + album.nome;
             imagem.loading = "lazy";
 
-            const indice = fotosAlbum.length - 1;
-            imagem.addEventListener("click", () => abrirFoto(indice));
+            imagem.onerror = () => {
+                item.remove();
+
+                fotosAlbum = fotosAlbum.filter(
+                    foto => foto !== caminhoFoto
+                );
+
+                if (galeria.children.length === 0) {
+                    galeria.textContent = "Nenhuma foto encontrada.";
+                }
+            };
+
+            imagem.addEventListener("click", () => {
+                const indice = fotosAlbum.indexOf(caminhoFoto);
+
+                if (indice !== -1) {
+                    abrirFoto(indice);
+                }
+            });
 
             item.appendChild(imagem);
             galeria.appendChild(item);
-        }
+        });
     } else {
-        galeria.textContent = "As fotos deste álbum ainda serão adicionadas.";
+        galeria.textContent =
+            "As fotos deste álbum ainda serão adicionadas.";
     }
 
-    if (album.totalVideos && album.totalVideos > 0) {
+    // CARREGAR VÍDEOS
+    if (album.totalVideos && album.prefixoVideo) {
         for (let i = 1; i <= album.totalVideos; i++) {
             const numero = String(i).padStart(2, "0");
+
             const item = document.createElement("div");
             item.className = "album-item album-video";
 
             const video = document.createElement("video");
-            video.src = caminhoAlbum + album.prefixoVideo + numero + ".mp4";
+            video.src = caminhoAlbum +
+                album.prefixoVideo + numero + ".mp4";
+
             video.controls = true;
             video.preload = "metadata";
             video.playsInline = true;
@@ -275,50 +331,71 @@ galeria.textContent = "As fotos deste álbum ainda serão adicionadas.";        
             videos.appendChild(item);
         }
     } else {
-        videos.textContent = "Os vídeos deste álbum ainda serão adicionados.";
+        videos.textContent =
+            "Os vídeos deste álbum ainda serão adicionados.";
     }
-    document.getElementById("album-title").textContent = "Álbum não encontrado";
+
+} else {
+    document.title = "Álbum não encontrado | Gramado da Serra";
+
+    document.getElementById("album-title").textContent =
+        "Álbum não encontrado";
+
     document.getElementById("album-date").textContent =
         "Volte para a galeria e escolha um evento.";
 
+    galeria.textContent = "Este álbum não existe.";
+    videos.textContent = "";
+}
 
-const lightbox = document.getElementById("lightbox");
-const lightboxImage = document.getElementById("lightbox-image");
-const contador = document.getElementById("lightbox-counter");
-let fotoAtual = 0;
-
+// LIGHTBOX
 function abrirFoto(indice) {
     if (!fotosAlbum.length) return;
 
     fotoAtual = indice;
     atualizarFoto();
+
     lightbox.classList.add("active");
     document.body.style.overflow = "hidden";
 }
 
 function atualizarFoto() {
     lightboxImage.src = fotosAlbum[fotoAtual];
-    contador.textContent = (fotoAtual + 1) + " / " + fotosAlbum.length;
+
+    contador.textContent =
+        (fotoAtual + 1) + " / " + fotosAlbum.length;
 }
 
 function fecharFoto() {
     lightbox.classList.remove("active");
+    lightboxImage.src = "";
     document.body.style.overflow = "";
 }
 
 function mudarFoto(direcao) {
     if (!fotosAlbum.length) return;
 
-    fotoAtual = (fotoAtual + direcao + fotosAlbum.length) % fotosAlbum.length;
+    fotoAtual =
+        (fotoAtual + direcao + fotosAlbum.length) %
+        fotosAlbum.length;
+
     atualizarFoto();
 }
 
-document.getElementById("lightbox-close").addEventListener("click", fecharFoto);
-document.getElementById("lightbox-prev").addEventListener("click", () => mudarFoto(-1));
-document.getElementById("lightbox-next").addEventListener("click", () => mudarFoto(1));
+// CONTROLES
+document.getElementById("lightbox-close")
+    .addEventListener("click", fecharFoto);
+
+document.getElementById("lightbox-prev")
+    .addEventListener("click", () => mudarFoto(-1));
+
+document.getElementById("lightbox-next")
+    .addEventListener("click", () => mudarFoto(1));
 
 lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) fecharFoto();
+    if (e.target === lightbox) {
+        fecharFoto();
+    }
 });
 
 document.addEventListener("keydown", (e) => {
@@ -329,6 +406,7 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "ArrowLeft") mudarFoto(-1);
 });
 </script>
+
 
 </body>
 </html>
