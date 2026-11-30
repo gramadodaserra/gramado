@@ -3846,3 +3846,91 @@ body.pagina-ideais main .ideais-final {
         </div>
     </section>
 </main>
+
+/* ==========================================
+   ABERTURAS MAIS COMPACTAS — GRAMADO DA SERRA
+========================================== */
+
+/* INÍCIO — redução leve */
+#pagina-inicial .hero {
+    min-height: 600px !important;
+}
+
+@media (max-width: 520px) {
+    #pagina-inicial .hero {
+        min-height: 400px !important;
+    }
+}
+
+/* SOBRE */
+main.sobre-page > .hero {
+    min-height: 360px !important;
+    padding: 60px 8% !important;
+}
+
+@media (max-width: 600px) {
+    main.sobre-page > .hero {
+        min-height: 320px !important;
+        padding: 50px 6% !important;
+    }
+}
+
+/* IDEAIS */
+.pagina-ideais .ideais-hero {
+    min-height: 340px !important;
+    padding: 55px 24px !important;
+}
+
+.pagina-ideais .ideais-hero h1 {
+    margin: 12px 0 !important;
+}
+
+.pagina-ideais .ideais-hero p {
+    line-height: 1.65 !important;
+}
+
+@media (max-width: 600px) {
+    .pagina-ideais .ideais-hero {
+        min-height: 300px !important;
+        padding: 45px 20px !important;
+    }
+}
+
+/* CAMPORI */
+.cp-page .cp-hero {
+    min-height: 470px !important;
+    padding: 55px 22px 65px !important;
+}
+
+@media (max-width: 768px) {
+    .cp-page .cp-hero {
+        min-height: 430px !important;
+        padding: 45px 20px 55px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .cp-page .cp-hero {
+        min-height: 410px !important;
+        padding: 40px 17px 50px !important;
+    }
+}
+
+/* GALERIA — remove a abertura duplicada */
+#pagina-galeria main > .hero {
+    display: none !important;
+}
+
+#pagina-galeria main .albums-section {
+    padding: 38px 0 70px !important;
+}
+
+#pagina-galeria main .albums-section .section-wrap {
+    padding-top: 0 !important;
+}
+
+@media (max-width: 600px) {
+    #pagina-galeria main .albums-section {
+        padding: 30px 0 50px !important;
+    }
+}
