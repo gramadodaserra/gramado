@@ -200,13 +200,56 @@ body:has(nav a.active[href="galeria.html"]) .albums-section .album-info .album-c
         padding: 19px;
     }
 }
+
+/* CORREÇÃO DEFINITIVA DO FUNDO DA GALERIA */
+#pagina-galeria main .albums-section {
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(40, 100, 55, .20), transparent 45%),
+        radial-gradient(ellipse at 85% 80%, rgba(30, 80, 45, .16), transparent 45%),
+        linear-gradient(135deg, #050706, #101713 50%, #050706) !important;
+    color: #fff !important;
+}
+
+#pagina-galeria main .albums-section h2,
+#pagina-galeria main .albums-section h3 {
+    color: #fff !important;
+}
+
+#pagina-galeria main .albums-section h2 span {
+    color: #a4e6a9 !important;
+}
+
+#pagina-galeria main .albums-section p {
+    color: #b8c2ba !important;
+}
+
+#pagina-galeria main .albums-section .eyebrow {
+    color: #a4e6a9 !important;
+}
+
+#pagina-galeria main .albums-section .album-card {
+    background: linear-gradient(145deg, #19221c, #0b100d) !important;
+    border: 1px solid #304b35 !important;
+}
+
+#pagina-galeria main .albums-section .album-info h3 {
+    color: #fff !important;
+}
+
+#pagina-galeria main .albums-section .album-info p {
+    color: #b8c2ba !important;
+}
+
+#pagina-galeria main .albums-section .album-info .album-count {
+    color: #a4e6a9 !important;
+}
+
 </style>
 
 </style>
 
 </head>
-<body>
-
+<body id="pagina-galeria">
 <header>
     <a class="brand" href="index.html" aria-label="Gramado da Serra - início">
         <img class="club-logo" src="https://app.desbravai.com.br/api/community/external-clubs/12519/logo" alt="Logo oficial do Clube Gramado da Serra">
