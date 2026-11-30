@@ -123,108 +123,136 @@
 </footer>
 
 
+
 <script>
+// FUNÇÃO PARA GERAR NOMES NUMERADOS
+function numeradas(inicio, fim, prefixo = "", digitos = 0, extensao = ".jpg") {
+    return Array.from({ length: fim - inicio + 1 }, (_, i) => {
+        const numero = String(inicio + i).padStart(digitos, "0");
+        return prefixo + numero + extensao;
+    });
+}
+
+// CADASTRO DOS ÁLBUNS
 const albuns = {
     "caminhada-acamp": {
         nome: "Caminhada de 20 km + Acampamento",
         data: "31/10/2026 – 01/11/2026",
         pasta: "caminhada-acamp",
-        prefixoFoto: "foto",
-        totalFotos: 27,
-        prefixoVideo: "video",
-        totalVideos: 3,
-        inicioFoto: 1
+        fotos: numeradas(1, 27, "foto", 2),
+        videos: numeradas(1, 3, "video", 2, ".mp4")
     },
 
     "campori-jornada": {
         nome: "Campori de Áreas – A Jornada: Fase Final",
         data: "09/10/2026 – 12/10/2026",
         pasta: "campori-jornada",
-        prefixoFoto: "ft",
-        totalFotos: 34,
-        prefixoVideo: "vd",
-        totalVideos: 6,
-        inicioFoto: 0
+        fotos: numeradas(0, 33, "ft", 2),
+        videos: numeradas(1, 6, "vd", 2, ".mp4")
     },
 
     "investidura-set": {
         nome: "Investidura Gramado da Serra",
         data: "27/09/2026",
         pasta: "investidura-set",
-        prefixoFoto: "im",
-        totalFotos: 41,
-        prefixoVideo: "video",
-        totalVideos: 0,
-        inicioFoto: 0
+        fotos: numeradas(0, 40, "im", 2),
+        videos: []
     },
 
     "desfile": {
         nome: "Desfile Cívico – 7 de Setembro",
         data: "06/09/2026",
         pasta: "desfile",
-        arquivosFotos: [
-            "1.jpg", "2.jpg", "3.jpg", "4.jpg", "5.jpg",
-            "6.jpg", "7.jpg", "8.jpg", "9.jpg",
-            "11.jpg", "12.jpg", "13.jpg", "14.jpg", "15.jpg",
-            "16.jpg", "17.jpg", "18.jpg", "19.jpg", "20.jpg",
-            "21.jpg", "22.jpg", "23.jpg", "24.jpg", "25.jpg",
-            "26.jpg", "27.jpg", "28.jpg", "29.jpg", "30.jpg",
-            "31.jpg", "32.jpg"
-        ]
+        fotos: [
+            ...numeradas(1, 9),
+            ...numeradas(11, 32)
+        ],
+        videos: []
     },
 
     "acantonamento": {
         nome: "Acantonamento Gramado da Serra",
         data: "28/08/2026 – 30/08/2026",
-        pasta: "acantonamento"
+        pasta: "acantonamento",
+        fotos: numeradas(1, 31),
+        videos: []
     },
 
     "investidura-maio": {
         nome: "Investidura Gramado da Serra",
         data: "23/05/2026",
-        pasta: "investidura-maio"
+        pasta: "investidura-maio",
+        fotos: numeradas(1, 27),
+        videos: []
     },
 
     "quebrandosilencio-tp": {
         nome: "Quebrando o Silêncio – Tenente Portela",
         data: "28/03/2026",
-        pasta: "quebrandosilencio-tp"
+        pasta: "quebrandosilencio-tp",
+        fotos: numeradas(1, 40),
+        videos: []
     },
 
     "caminhada-circuito": {
         nome: "Caminhada + Circuito",
         data: "15/03/2026",
-        pasta: "caminhada-circuito"
+        pasta: "caminhada-circuito",
+        fotos: [
+            "001.jpg",
+            "0002.jpg",
+            "0003.jpg",
+            "004.jpg",
+            ...numeradas(1, 34)
+        ],
+        videos: numeradas(1, 5, "", 0, ".mp4")
     },
 
     "investidura-dez2025": {
         nome: "Investidura Gramado da Serra",
         data: "20/12/2025",
-        pasta: "investidura-dez2025"
+        pasta: "investidura-dez2025",
+        fotos: [],
+        videos: []
     },
 
     "campori-herdeiros": {
         nome: "Campori – Herdeiros",
         data: "20/11/2025 – 23/11/2025",
-        pasta: "campori-herdeiros"
+        pasta: "campori-herdeiros",
+        fotos: numeradas(1, 44),
+        videos: []
     },
 
     "investidura10-2024": {
         nome: "Investidura Gramado da Serra",
         data: "05/10/2024",
-        pasta: "investidura10-2024"
+        pasta: "investidura10-2024",
+        fotos: [],
+        videos: []
     },
 
     "campori-usb": {
         nome: "XI Campori USB – Filho do Rei",
         data: "11/10/2023 – 15/10/2023",
-        pasta: "campori-usb"
+        pasta: "campori-usb",
+        fotos: [
+            "001.jpg",
+            "002.jpg",
+            ...numeradas(1, 46)
+        ],
+        videos: []
     },
 
     "campori-anrs2022": {
         nome: "Campori ANRS – Lealdade à Toda Prova",
         data: "11/11/2022 – 14/11/2022",
-        pasta: "campori-anrs2022"
+        pasta: "campori-anrs2022",
+        fotos: [
+            "003.jpg",
+            ...numeradas(1, 31)
+        ],
+        videos: ["1.mp4"]
     }
 };
 
@@ -246,34 +274,16 @@ let caminhoAlbum = "";
 // ABRIR ÁLBUM
 if (album) {
     document.title = album.nome + " | Gramado da Serra";
+
     document.getElementById("album-title").textContent = album.nome;
     document.getElementById("album-date").textContent = album.data;
 
     caminhoAlbum = "img/galeria/" + album.pasta + "/";
 
-    // LISTA DE FOTOS
-    let arquivosFotos = [];
-
-    if (album.arquivosFotos) {
-        arquivosFotos = album.arquivosFotos;
-    } else if (album.totalFotos && album.prefixoFoto) {
-        for (let i = 0; i < album.totalFotos; i++) {
-            const numero = String(
-                i + (album.inicioFoto || 0)
-            ).padStart(2, "0");
-
-            arquivosFotos.push(
-                album.prefixoFoto + numero + ".jpg"
-            );
-        }
-    }
-
     // CARREGAR FOTOS
-    if (arquivosFotos.length > 0) {
-        arquivosFotos.forEach((nome, i) => {
+    if (album.fotos.length > 0) {
+        album.fotos.forEach((nome, i) => {
             const caminhoFoto = caminhoAlbum + nome;
-
-            fotosAlbum.push(caminhoFoto);
 
             const item = document.createElement("div");
             item.className = "album-item";
@@ -285,7 +295,6 @@ if (album) {
 
             imagem.onerror = () => {
                 item.remove();
-
                 fotosAlbum = fotosAlbum.filter(
                     foto => foto !== caminhoFoto
                 );
@@ -295,13 +304,11 @@ if (album) {
                 }
             };
 
-            imagem.addEventListener("click", () => {
-                const indice = fotosAlbum.indexOf(caminhoFoto);
-
-                if (indice !== -1) {
-                    abrirFoto(indice);
+            imagem.onload = () => {
+                if (!fotosAlbum.includes(caminhoFoto)) {
+                    fotosAlbum.push(caminhoFoto);
                 }
-            });
+            };
 
             item.appendChild(imagem);
             galeria.appendChild(item);
@@ -312,24 +319,20 @@ if (album) {
     }
 
     // CARREGAR VÍDEOS
-    if (album.totalVideos && album.prefixoVideo) {
-        for (let i = 1; i <= album.totalVideos; i++) {
-            const numero = String(i).padStart(2, "0");
-
+    if (album.videos.length > 0) {
+        album.videos.forEach((nome) => {
             const item = document.createElement("div");
             item.className = "album-item album-video";
 
             const video = document.createElement("video");
-            video.src = caminhoAlbum +
-                album.prefixoVideo + numero + ".mp4";
-
+            video.src = caminhoAlbum + nome;
             video.controls = true;
             video.preload = "metadata";
             video.playsInline = true;
 
             item.appendChild(video);
             videos.appendChild(item);
-        }
+        });
     } else {
         videos.textContent =
             "Os vídeos deste álbum ainda serão adicionados.";
@@ -382,7 +385,20 @@ function mudarFoto(direcao) {
     atualizarFoto();
 }
 
-// CONTROLES
+// CLIQUE NAS FOTOS
+galeria.addEventListener("click", (e) => {
+    const imagem = e.target.closest("img");
+    if (!imagem) return;
+
+    const caminho = imagem.src.split("/").slice(-4).join("/");
+    const indice = fotosAlbum.findIndex(foto => {
+        return foto.endsWith(caminho.split("/").pop());
+    });
+
+    if (indice !== -1) abrirFoto(indice);
+});
+
+// CONTROLES DO LIGHTBOX
 document.getElementById("lightbox-close")
     .addEventListener("click", fecharFoto);
 
@@ -393,9 +409,7 @@ document.getElementById("lightbox-next")
     .addEventListener("click", () => mudarFoto(1));
 
 lightbox.addEventListener("click", (e) => {
-    if (e.target === lightbox) {
-        fecharFoto();
-    }
+    if (e.target === lightbox) fecharFoto();
 });
 
 document.addEventListener("keydown", (e) => {
@@ -406,6 +420,7 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "ArrowLeft") mudarFoto(-1);
 });
 </script>
+
 
 
 </body>
