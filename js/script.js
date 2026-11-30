@@ -181,8 +181,10 @@ document.addEventListener("DOMContentLoaded", () => {
         link.addEventListener("click", event => {
             const destino = link.href;
                     // O botão dos ideais abre diretamente, sem transição
-        if (link.closest("#inicio .actions")) return;
-
+if (link.closest("#inicio .actions")) {
+    window.location.href = destino;
+    return;
+}
             if (
                 event.ctrlKey ||
                 event.metaKey ||
