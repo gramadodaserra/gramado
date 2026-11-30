@@ -3817,3 +3817,49 @@ body.pagina-ideais main .ideais-final {
         letter-spacing: .06em;
     }
 }
+
+/* CORREÇÃO EXCLUSIVA — BOTÕES DA ABERTURA DO INDEX */
+@media (max-width: 600px) {
+    #inicio.hero .hero-inner {
+        position: relative;
+        z-index: 10;
+        overflow: visible;
+    }
+
+    #inicio.hero .actions {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        justify-content: flex-start !important;
+        gap: 14px !important;
+        width: 100% !important;
+        height: auto !important;
+        overflow: visible !important;
+    }
+
+    #inicio.hero .actions a.btn {
+        display: flex !important;
+        position: relative !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+        min-height: 54px !important;
+        height: auto !important;
+        box-sizing: border-box !important;
+        align-items: center !important;
+        justify-content: center !important;
+        padding: 14px 12px !important;
+        white-space: normal !important;
+        text-align: center !important;
+        line-height: 1.4 !important;
+        z-index: 10 !important;
+    }
+
+    #inicio.hero .actions .btn-outline {
+        border: 1px solid #ffffff !important;
+        color: #ffffff !important;
+        background: rgba(255,255,255,.10) !important;
+    }
+}
