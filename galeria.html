@@ -11,6 +11,186 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
+
+<style>
+/* =================================
+   GALERIA — TEMA PRETO E DEGRADÊ
+================================= */
+
+.albums-section {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 90px 0 110px;
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(31, 91, 54, .22), transparent 42%),
+        radial-gradient(ellipse at 85% 75%, rgba(25, 75, 48, .20), transparent 40%),
+        linear-gradient(135deg, #080b0a 0%, #101713 48%, #070a08 100%);
+}
+
+/* Relevos e textura no fundo */
+.albums-section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        repeating-linear-gradient(
+            135deg,
+            transparent 0,
+            transparent 75px,
+            rgba(255,255,255,.012) 76px,
+            transparent 78px
+        ),
+        radial-gradient(circle at 50% 0%, rgba(105, 164, 112, .08), transparent 55%);
+}
+
+/* Brilho suave na parte inferior */
+.albums-section::after {
+    content: "";
+    position: absolute;
+    width: 650px;
+    height: 650px;
+    right: -300px;
+    bottom: -350px;
+    z-index: -1;
+    border-radius: 50%;
+    border: 1px solid rgba(117, 176, 124, .08);
+    box-shadow:
+        0 0 0 35px rgba(117, 176, 124, .018),
+        0 0 0 75px rgba(117, 176, 124, .014),
+        0 0 100px rgba(36, 112, 61, .12);
+    pointer-events: none;
+}
+
+.albums-section .section-wrap {
+    position: relative;
+    z-index: 1;
+}
+
+.albums-section .eyebrow {
+    color: #83b88c;
+}
+
+.albums-section h2 {
+    color: #f1f5f1;
+}
+
+.albums-section h2 span {
+    color: #78ad80;
+}
+
+.albums-section .albums-intro {
+    color: #a6b0a8;
+}
+
+/* Grade dos álbuns */
+.albums-section .albums-grid {
+    gap: 28px;
+}
+
+/* Cards */
+.albums-section .album-card {
+    position: relative;
+    background: linear-gradient(145deg, #19221c, #101612 75%);
+    border: 1px solid rgba(132, 174, 137, .17);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, .28),
+        inset 0 1px 0 rgba(255, 255, 255, .035);
+    transition:
+        transform .3s ease,
+        border-color .3s ease,
+        box-shadow .3s ease;
+}
+
+.albums-section .album-card:hover {
+    transform: translateY(-7px);
+    border-color: rgba(128, 190, 137, .55);
+    box-shadow:
+        0 18px 38px rgba(0, 0, 0, .42),
+        0 0 24px rgba(65, 135, 77, .12);
+}
+
+/* Área da capa */
+.albums-section .album-cover {
+    position: relative;
+    height: 205px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #101b13, #263b2b);
+}
+
+.albums-section .album-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+        180deg,
+        transparent 55%,
+        rgba(0, 0, 0, .22)
+    );
+}
+
+.albums-section .album-cover img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .45s ease;
+}
+
+.albums-section .album-card:hover .album-cover img {
+    transform: scale(1.06);
+}
+
+/* Informações */
+.albums-section .album-info {
+    padding: 23px 22px 25px;
+    background: transparent;
+}
+
+.albums-section .album-info h3 {
+    color: #edf3ed;
+    font-size: 21px;
+    line-height: 1.25;
+    margin: 0 0 12px;
+}
+
+.albums-section .album-info p {
+    color: #a2ada4;
+}
+
+.albums-section .album-info .album-count {
+    margin-top: 11px;
+    color: #83b98b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .04em;
+}
+
+/* Ajustes para celular */
+@media (max-width: 768px) {
+    .albums-section {
+        padding: 65px 0 80px;
+    }
+
+    .albums-section .albums-grid {
+        gap: 20px;
+    }
+
+    .albums-section .album-cover {
+        height: 190px;
+    }
+
+    .albums-section .album-info {
+        padding: 19px;
+    }
+}
+</style>
+
 </head>
 <body>
 
