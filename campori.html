@@ -550,6 +550,112 @@
             stroke: none !important;
         }
 
+/* CRONOGRAMA DO CAMPORI */
+
+.cp-page .schedule-section {
+    background: linear-gradient(125deg, #101416, #202629 55%, #17221b);
+    color: white;
+}
+
+.cp-page .schedule-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.cp-page .schedule-tab {
+    padding: 12px 22px;
+    border: 1px solid rgba(164,240,91,.3);
+    border-radius: 8px;
+    background: rgba(255,255,255,.06);
+    color: #dce4df;
+    font: 700 14px 'DM Sans', sans-serif;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.cp-page .schedule-tab:hover,
+.cp-page .schedule-tab.active {
+    background: #70d92b;
+    color: #101416;
+    border-color: #70d92b;
+}
+
+.cp-page .schedule-day {
+    display: none;
+}
+
+.cp-page .schedule-day.active {
+    display: block;
+}
+
+.cp-page .schedule-item {
+    display: grid;
+    grid-template-columns: 95px 1fr;
+    gap: 18px;
+    align-items: center;
+    padding: 20px 22px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255,255,255,.1);
+    border-left: 4px solid #70d92b;
+    border-radius: 10px;
+    background: rgba(255,255,255,.055);
+}
+
+.cp-page .schedule-time {
+    color: #a4f05b;
+    font: 800 25px 'Barlow Condensed', sans-serif;
+}
+
+.cp-page .schedule-activity {
+    color: #f7faf8;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.cp-page .schedule-observation {
+    color: #a4f05b;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    margin-top: 5px;
+}
+
+.cp-page .schedule-day-title {
+    color: #a4f05b;
+    font: 800 30px 'Barlow Condensed', sans-serif;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+}
+
+@media(max-width: 480px) {
+    .cp-page .schedule-tabs {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .cp-page .schedule-tab {
+        padding: 12px 8px;
+        font-size: 12px;
+    }
+
+    .cp-page .schedule-item {
+        grid-template-columns: 65px 1fr;
+        gap: 12px;
+        padding: 16px 13px;
+    }
+
+    .cp-page .schedule-time {
+        font-size: 22px;
+    }
+
+    .cp-page .schedule-activity {
+        font-size: 13px;
+    }
+}
+
         /* RESPONSIVIDADE */
 
         @media(max-width: 768px) {
@@ -1029,6 +1135,109 @@
             </div>
         </section>
 
+<!-- CRONOGRAMA -->
+<section class="schedule-section" id="cronograma">
+    <div class="section-wrap">
+
+        <div class="cp-head">
+            <div class="cp-eyebrow">Programação oficial</div>
+            <h2>Cronograma do Campori</h2>
+            <p>Confira os horários e as atividades de cada dia do VI Campori Sul-Americano.</p>
+        </div>
+
+        <div class="schedule-tabs">
+            <button class="schedule-tab active" data-day="terca">Terça-feira</button>
+            <button class="schedule-tab" data-day="quarta">Quarta-feira</button>
+            <button class="schedule-tab" data-day="quinta">Quinta-feira</button>
+            <button class="schedule-tab" data-day="sexta">Sexta-feira</button>
+            <button class="schedule-tab" data-day="sabado">Sábado</button>
+            <button class="schedule-tab" data-day="domingo">Domingo</button>
+        </div>
+
+        <div class="schedule-day active" id="terca">
+            <h3 class="schedule-day-title">Terça-feira</h3>
+            <div class="schedule-item"><span class="schedule-time">00h</span><div class="schedule-activity">Abertura dos portões e check-in<br>Montagem do acampamento</div></div>
+            <div class="schedule-item"><span class="schedule-time">12h</span><div class="schedule-activity">Almoço</div></div>
+            <div class="schedule-item"><span class="schedule-time">17h</span><div class="schedule-activity">Banho</div></div>
+            <div class="schedule-item"><span class="schedule-time">18h</span><div class="schedule-activity">Jantar</div></div>
+            <div class="schedule-item"><span class="schedule-time">19h</span><div class="schedule-activity">Tô na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">19h30</span><div class="schedule-activity">Programa na Arena (Abertura)</div></div>
+            <div class="schedule-item"><span class="schedule-time">23h</span><div class="schedule-activity">Silêncio</div></div>
+        </div>
+
+        <div class="schedule-day" id="quarta">
+            <h3 class="schedule-day-title">Quarta-feira</h3>
+            <div class="schedule-item"><span class="schedule-time">04h30</span><div class="schedule-activity">Reunião geral com os diretores de clubes</div></div>
+            <div class="schedule-item"><span class="schedule-time">06h</span><div class="schedule-activity">Despertar<div class="schedule-observation">Somente quarta-feira</div></div></div>
+            <div class="schedule-item"><span class="schedule-time">06h30</span><div class="schedule-activity">Desjejum</div></div>
+            <div class="schedule-item"><span class="schedule-time">07h30</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">09h</span><div class="schedule-activity">Carrossel de atividades</div></div>
+            <div class="schedule-item"><span class="schedule-time">12h</span><div class="schedule-activity">Almoço</div></div>
+            <div class="schedule-item"><span class="schedule-time">13h30</span><div class="schedule-activity">Carrossel de atividades</div></div>
+            <div class="schedule-item"><span class="schedule-time">17h</span><div class="schedule-activity">Banho</div></div>
+            <div class="schedule-item"><span class="schedule-time">18h</span><div class="schedule-activity">Jantar</div></div>
+            <div class="schedule-item"><span class="schedule-time">19h30</span><div class="schedule-activity">Tô na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">20h</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">23h</span><div class="schedule-activity">Silêncio</div></div>
+        </div>
+
+        <div class="schedule-day" id="quinta">
+            <h3 class="schedule-day-title">Quinta-feira</h3>
+            <div class="schedule-item"><span class="schedule-time">04h30</span><div class="schedule-activity">Reunião geral com os diretores de clubes</div></div>
+            <div class="schedule-item"><span class="schedule-time">06h30</span><div class="schedule-activity">Desjejum</div></div>
+            <div class="schedule-item"><span class="schedule-time">07h30</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">09h</span><div class="schedule-activity">Carrossel de atividades</div></div>
+            <div class="schedule-item"><span class="schedule-time">12h</span><div class="schedule-activity">Almoço</div></div>
+            <div class="schedule-item"><span class="schedule-time">13h30</span><div class="schedule-activity">Carrossel de atividades</div></div>
+            <div class="schedule-item"><span class="schedule-time">17h</span><div class="schedule-activity">Banho</div></div>
+            <div class="schedule-item"><span class="schedule-time">18h</span><div class="schedule-activity">Jantar</div></div>
+            <div class="schedule-item"><span class="schedule-time">19h30</span><div class="schedule-activity">Tô na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">20h</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">23h</span><div class="schedule-activity">Silêncio</div></div>
+        </div>
+
+        <div class="schedule-day" id="sexta">
+            <h3 class="schedule-day-title">Sexta-feira</h3>
+            <div class="schedule-item"><span class="schedule-time">04h30</span><div class="schedule-activity">Reunião geral com os diretores de clubes</div></div>
+            <div class="schedule-item"><span class="schedule-time">06h30</span><div class="schedule-activity">Desjejum</div></div>
+            <div class="schedule-item"><span class="schedule-time">07h30</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">09h</span><div class="schedule-activity">Carrossel de atividades</div></div>
+            <div class="schedule-item"><span class="schedule-time">12h</span><div class="schedule-activity">Almoço</div></div>
+            <div class="schedule-item"><span class="schedule-time">13h30</span><div class="schedule-activity">Carrossel de atividades</div></div>
+            <div class="schedule-item"><span class="schedule-time">17h</span><div class="schedule-activity">Banho</div></div>
+            <div class="schedule-item"><span class="schedule-time">18h</span><div class="schedule-activity">Jantar</div></div>
+            <div class="schedule-item"><span class="schedule-time">19h30</span><div class="schedule-activity">Tô na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">20h</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">23h</span><div class="schedule-activity">Silêncio</div></div>
+        </div>
+
+        <div class="schedule-day" id="sabado">
+            <h3 class="schedule-day-title">Sábado</h3>
+            <div class="schedule-item"><span class="schedule-time">06h</span><div class="schedule-activity">Despertar</div></div>
+            <div class="schedule-item"><span class="schedule-time">06h30</span><div class="schedule-activity">Desjejum</div></div>
+            <div class="schedule-item"><span class="schedule-time">07h30</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">10h</span><div class="schedule-activity">Escola Sabatina por Clubes</div></div>
+            <div class="schedule-item"><span class="schedule-time">12h</span><div class="schedule-activity">Almoço</div></div>
+            <div class="schedule-item"><span class="schedule-time">14h</span><div class="schedule-activity">Livre</div></div>
+            <div class="schedule-item"><span class="schedule-time">16h</span><div class="schedule-activity">Desfile de fanfarras</div></div>
+            <div class="schedule-item"><span class="schedule-time">17h</span><div class="schedule-activity">Banho</div></div>
+            <div class="schedule-item"><span class="schedule-time">18h</span><div class="schedule-activity">Jantar</div></div>
+            <div class="schedule-item"><span class="schedule-time">19h30</span><div class="schedule-activity">Tô na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">20h</span><div class="schedule-activity">Programa na Arena</div></div>
+            <div class="schedule-item"><span class="schedule-time">23h59</span><div class="schedule-activity">Silêncio</div></div>
+        </div>
+
+        <div class="schedule-day" id="domingo">
+            <h3 class="schedule-day-title">Domingo</h3>
+            <div class="schedule-item"><span class="schedule-time">06h</span><div class="schedule-activity">Despertar</div></div>
+            <div class="schedule-item"><span class="schedule-time">06h30</span><div class="schedule-activity">Desjejum</div></div>
+            <div class="schedule-item"><span class="schedule-time">07h30</span><div class="schedule-activity">Programa na Arena (Encerramento)</div></div>
+            <div class="schedule-item"><span class="schedule-time">10h</span><div class="schedule-activity">Check-out / Viagem de volta para casa</div></div>
+        </div>
+
+    </div>
+</section>
+
         <!-- LOCALIZAÇÃO -->
         <section class="cp-light" id="local">
             <div class="section-wrap">
@@ -1241,6 +1450,24 @@
     </footer>
 
 </div>
+
+<script>
+document.querySelectorAll('.schedule-tab').forEach(button => {
+    button.addEventListener('click', () => {
+        document.querySelectorAll('.schedule-tab').forEach(tab => {
+            tab.classList.remove('active');
+        });
+
+        document.querySelectorAll('.schedule-day').forEach(day => {
+            day.classList.remove('active');
+        });
+
+        button.classList.add('active');
+
+        document.getElementById(button.dataset.day).classList.add('active');
+    });
+});
+</script>
 
 <script src="js/script.js" defer></script>
 
