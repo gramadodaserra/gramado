@@ -589,6 +589,46 @@
 .cp-page .schedule-day.active {
     display: block;
 }
+/* TRANSIÇÃO ENTRE OS DIAS */
+
+.cp-page .schedule-day {
+    display: none;
+}
+
+.cp-page .schedule-day.active {
+    display: block;
+}
+
+.cp-page .schedule-day.schedule-exit {
+    display: block;
+    animation: scheduleFadeOut .18s ease forwards;
+}
+
+.cp-page .schedule-day.schedule-enter {
+    animation: scheduleFadeIn .45s ease forwards;
+}
+
+@keyframes scheduleFadeOut {
+    from {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes scheduleFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
 
 .cp-page .schedule-item {
     display: grid;
@@ -1454,17 +1494,30 @@
 <script>
 document.querySelectorAll('.schedule-tab').forEach(button => {
     button.addEventListener('click', () => {
+        const diaSelecionado = document.getElementById(button.dataset.day);
+        const diaAtual = document.querySelector('.schedule-day.active');
+
+        if (diaAtual === diaSelecionado) return;
+
         document.querySelectorAll('.schedule-tab').forEach(tab => {
             tab.classList.remove('active');
         });
 
-        document.querySelectorAll('.schedule-day').forEach(day => {
-            day.classList.remove('active');
-        });
-
         button.classList.add('active');
 
-        document.getElementById(button.dataset.day).classList.add('active');
+        diaAtual.classList.remove('active');
+        diaAtual.classList.add('schedule-exit');
+
+        setTimeout(() => {
+            diaAtual.classList.remove('schedule-exit');
+
+            diaSelecionado.classList.add('active');
+            diaSelecionado.classList.add('schedule-enter');
+
+            setTimeout(() => {
+                diaSelecionado.classList.remove('schedule-enter');
+            }, 450);
+        }, 180);
     });
 });
 </script>
